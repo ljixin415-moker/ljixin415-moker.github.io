@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球移民与边境安全态势感知日报 · 2026-12-22</title>
+<style>
+:root {
+  --bg:#f4f6fa; --card:#ffffff; --ink:#16213a; --muted:#5a647c; --line:#e2e7f0;
+  --navy:#0f2e5c; --accent:#1a4f9c; --accent2:#0e7a6f; --gold:#d99114; --soft:#eaf0fa;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+.wrap { max-width:1080px; margin:0 auto; padding:0 16px 60px; }
+header { background:linear-gradient(120deg,#0a1f40 0%,#0f2e5c 55%,#1a4f9c 100%); color:#fff; padding:38px 16px 30px; }
+header h1 { margin:0 0 6px; font-size:26px; letter-spacing:1px; }
+header .sub { opacity:.9; font-size:13px; }
+.stats { display:flex; gap:12px; flex-wrap:wrap; margin:20px 0 0; }
+.stat { background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.25); border-radius:12px; padding:8px 16px; }
+.stat b { font-size:20px; display:block; }
+.stat span { font-size:12px; opacity:.9; }
+.navbar { position:sticky; top:0; z-index:9; background:rgba(255,255,255,.97); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); padding:8px 12px; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.navbar .inner { max-width:1080px; margin:0 auto; display:flex; gap:8px; flex-wrap:nowrap; }
+@media (min-width:768px) { .navbar .inner { flex-wrap:wrap; } }
+.nav-chip { font-size:12.5px; color:var(--accent); background:var(--soft); border:1px solid #cfdcf5; border-radius:999px; padding:4px 12px; text-decoration:none; white-space:nowrap; }
+.nav-chip b { color:#fff; background:var(--accent); border-radius:999px; padding:0 6px; font-size:11px; margin-left:2px; }
+.panel { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px; margin-top:24px; box-shadow:0 2px 10px rgba(15,46,92,.05); }
+.panel h2 { margin:0 0 12px; font-size:20px; border-left:5px solid var(--accent); padding-left:12px; }
+.overview-text h4 { margin:14px 0 6px; color:var(--accent); font-size:15.5px; }
+.overview-text p, .overview-text li { margin:6px 0; color:#2e3850; font-size:14.5px; }
+.top10 { list-style:none; margin:8px 0 0; padding:0; counter-reset:t10; }
+.top10 li { border-bottom:1px dashed var(--line); padding:10px 4px; counter-increment:t10; }
+.top10 li:last-child { border-bottom:none; }
+.top10 a { display:flex; gap:8px; align-items:baseline; text-decoration:none; color:var(--ink); flex-wrap:wrap; }
+.top10 a::before { content:counter(t10); min-width:24px; height:24px; border-radius:8px; background:var(--accent); color:#fff; font-size:13px; display:inline-flex; align-items:center; justify-content:center; font-weight:700; }
+.top10 li:nth-child(-n+3) a::before { background:var(--gold); }
+.t10-rate { color:var(--gold); font-size:13px; letter-spacing:1px; }
+.t10-sec { font-size:12px; color:var(--accent2); background:#e5f4f1; border-radius:999px; padding:1px 10px; }
+.t10-title { font-weight:600; font-size:14.5px; }
+.t10-reason { font-size:12.5px; color:var(--muted); margin:3px 0 0 32px; }
+/* ============ 手风琴板块 ============ */
+details.section { margin-top:16px; background:var(--card); border:1px solid var(--line); border-radius:14px; box-shadow:0 1px 6px rgba(15,46,92,.04); overflow:hidden; }
+details.section > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:16px 18px; background:linear-gradient(90deg,var(--soft),#fff); border-left:5px solid var(--accent); user-select:none; }
+details.section > summary::-webkit-details-marker { display:none; }
+details.section[open] > summary { border-bottom:1px solid var(--line); }
+.sec-title { font-size:17px; font-weight:700; }
+.sec-desc { font-size:12px; color:var(--muted); flex:1 1 100%; order:9; }
+@media (min-width:768px) { .sec-desc { flex:1; order:0; } }
+.sec-count { font-size:12px; color:#fff; background:var(--accent); border-radius:999px; padding:2px 10px; }
+.sec-arrow { color:var(--accent); transition:transform .2s; }
+details.section[open] .sec-arrow { transform:rotate(180deg); }
+.sec-body { padding:4px 14px 16px; }
+.sec-foot { text-align:center; margin-top:14px; }
+.collapse-btn { font-size:13px; color:var(--accent2); text-decoration:none; border:1px solid #c9e6e1; background:#f0faf8; border-radius:999px; padding:6px 18px; }
+.item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin-top:12px; }
+.item-head { display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+.rate { color:var(--gold); font-size:13px; letter-spacing:2px; white-space:nowrap; }
+.item h4 { margin:0; font-size:16px; }
+.item h4 a { color:var(--ink); text-decoration:none; }
+.item h4 a:hover { color:var(--accent); text-decoration:underline; }
+.title-en { color:var(--muted); font-size:12.5px; font-style:italic; margin:4px 0 8px; }
+.chips { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; }
+.chip { font-size:12px; color:var(--accent); background:var(--soft); border-radius:999px; padding:2px 10px; }
+.summary { font-size:14px; color:#2e3850; background:#f7f9fd; border-radius:10px; padding:10px 14px; margin:0 0 10px; }
+.summary b { color:var(--accent); }
+.brief { border:1px dashed #c7d6ef; border-radius:10px; padding:8px 14px; background:#fafcff; }
+.brief summary { cursor:pointer; color:var(--accent); font-weight:600; font-size:13.5px; }
+.brief p { font-size:13.8px; color:#37415a; margin:10px 0 4px; }
+.meta { display:flex; gap:14px; flex-wrap:wrap; font-size:12.5px; color:var(--muted); margin-top:10px; border-top:1px solid var(--line); padding-top:9px; }
+.meta a { color:var(--accent); text-decoration:none; }
+.meta .back { margin-left:auto; color:var(--accent2); }
+footer { text-align:center; color:var(--muted); font-size:12.5px; margin-top:40px; }
+#toTop { position:fixed; right:16px; bottom:20px; z-index:20; display:none; width:42px; height:42px; border-radius:50%; border:0; background:var(--accent); color:#fff; font-size:18px; cursor:pointer; box-shadow:0 4px 12px rgba(15,46,92,.3); }
+
+/* ============ 检索栏 ============ */
+.searchbar { display:flex; gap:8px; flex-wrap:wrap; margin:18px 0 0; align-items:stretch; }
+.searchbar input[type=search] { flex:1 1 260px; min-width:200px; border:0; border-radius:10px; padding:11px 14px; font-size:14.5px; outline:none; font-family:inherit; }
+.searchbar label.hist { font-size:12.5px; color:#fff; opacity:.95; display:flex; gap:5px; align-items:center; background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.25); border-radius:10px; padding:8px 12px; cursor:pointer; user-select:none; }
+.searchbar label.hist input { accent-color:var(--gold); }
+.searchbar button { border:0; border-radius:10px; padding:10px 18px; font-size:14px; font-weight:700; background:var(--gold); color:#fff; cursor:pointer; font-family:inherit; }
+.searchbar button:hover { filter:brightness(1.08); }
+.qres { background:#fff; color:var(--ink); border-radius:12px; margin-top:12px; padding:12px 16px; display:none; max-height:430px; overflow:auto; text-align:left; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+.qres h4 { margin:4px 0 6px; font-size:13.5px; color:var(--accent); border-left:4px solid var(--accent); padding-left:8px; }
+.qres h4 .qr-link { font-size:12px; font-weight:400; color:var(--accent2); margin-left:8px; text-decoration:none; }
+.qres .qr { border-bottom:1px dashed var(--line); padding:8px 2px; font-size:13.5px; }
+.qres .qr:last-child { border-bottom:none; }
+.qres .qr > a { color:var(--ink); text-decoration:none; font-weight:600; }
+.qres .qr > a:hover { color:var(--accent); }
+.qres mark { background:#ffe9b3; padding:0 1px; border-radius:3px; }
+.qres .qr-meta { font-size:12px; color:var(--muted); margin-top:2px; display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+.qres .qr-meta a { color:var(--accent2); text-decoration:none; }
+.qres .qhint { font-size:12.5px; color:var(--muted); padding:6px 2px; }
+
+</style>
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0f2e5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="态势感知日报">
+<link rel="apple-touch-icon" href="../icons/icon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../icons/icon.svg">
+</head>
+<body data-date="2026-12-22">
+<header>
+  <div class="wrap">
+    <h1>🛡️ 全球移民与边境安全态势感知日报</h1>
+    <div class="sub">2026-12-22 · 每日全球移民管理与边境安全情报智能体 · 八大板块 / 政府官网 · 国际组织 · 权威媒体 · 智库 · 学术 · 数据库</div>
+    <div class="stats">
+      <div class="stat"><b>51</b><span>今日情报条数</span></div>
+      <div class="stat"><b>8</b><span>覆盖板块</span></div>
+      <div class="stat"><b>44</b><span>信息来源机构</span></div>
+      <div class="stat"><b>4.2</b><span>平均推荐指数</span></div>
+    </div>
+
+<div class="searchbar">
+  <input id="q" type="search" autocomplete="off" placeholder="🔍 输入关键词检索今日情报（标题 / 摘要 / 关键词 / 来源）…">
+  <label class="hist"><input type="checkbox" id="qHist" checked> 含历史日期</label>
+  <button id="qGo">检索</button>
+</div>
+<div id="qResults" class="qres"></div>
+
+  </div>
+</header>
+<div class="navbar"><div class="inner"><a class="nav-chip" href="#overview">⭐ 总体态势</a><a class="nav-chip" href="#sec-global_migration">🌍 全球移民管理热点 <b>5</b></a><a class="nav-chip" href="#sec-border_security">🛡️ 全球边境安全热点 <b>7</b></a><a class="nav-chip" href="#sec-usa">🗽 美国移民与边境管理 <b>6</b></a><a class="nav-chip" href="#sec-eu">🇪🇺 欧盟移民与边境管理 <b>6</b></a><a class="nav-chip" href="#sec-china_neighbors">🧭 中国周边国家动态 <b>6</b></a><a class="nav-chip" href="#sec-global_south">🌏 全球南方国家动态 <b>5</b></a><a class="nav-chip" href="#sec-tech">🤖 移民与边境技术 <b>7</b></a><a class="nav-chip" href="#sec-research">📚 移民与边境研究 <b>9</b></a></div></div>
+<div class="wrap">
+  <div class="panel" id="overview">
+    <h2>⭐ 每日总体关键态势简报</h2>
+    <div class="overview-text"><h4>今日核心研判</h4>
+<p><strong>一、欧美边境治理同步进入「扩权与问责」并行的制度化阶段，法律程序的窄缝正在成为焦点。</strong> 美国国土安全部12月22日将依据1996年《非法移民改革与移民责任法》（Illegal Immigration Reform and Immigrant Responsibility Act，IIRIRA）第102条作出的边境设施豁免裁定送交《联邦公报》（Federal Register）公开检查，定于次日刊登，摘要所引 DATES 栏仍为占位符，尚未生效（5★）；同日西雅图西区联邦地区法官批准一名在机场登机桥被捕女子的人身保护令申请并命令释放（5★），司法部则公布得州七人走私案与纽约南区十二名帮派成员43项罪名起诉书（5★/4★）。欧盟一侧，欧洲数据保护监督员（European Data Protection Supervisor，EDPS）12月22日就《欧洲边境与海岸警卫局条例》（European Border and Coast Guard Regulation）修订提案发表正式意见，认可强化欧洲边境与海岸警卫局（Frontex）授权但要求配套基本权利保障（4★）；欧盟委员会同日通报入境出境系统（Entry/Exit System，EES）已累计登记2.7亿次通行、近10万次拒入境，其中逾4300人因内部安全理由被拒（5★）；《欧盟官方公报》（Official Journal of the European Union）刊登边境署第2号修正预算，净增5354.5万欧元全部投向遣返活动（4★）。执法权的扩张与司法、数据保护、预算监督的制衡在同一天集中呈现。</p>
+<p><strong>二、移民治理的「外部化」成本向第三国与发展中地区外溢，人道与安全风险叠加放大。</strong> 美国依第三国遣返安排送往中非共和国的拉美籍人员已逾200人，受访者反映证件缺失、行动受限与住所火灾致至少4人受伤（4★）；美国疾病控制与预防中心（Centers for Disease Control and Prevention，CDC）要求赴美航班人员签署未赴刚果民主共和国证明的命令继续有效至2027年3月18日（3★）。肯尼亚要求埃塞俄比亚难民腾出莫亚莱学校避难所、限10日内撤离，涉及逾6万越境者（5★）；人权观察（Human Rights Watch）与萨赫尔观察站指尼日尔军方对马哈米德社群实施集体驱逐、已迫使至多1.4万人逃往尼日利亚和乍得（5★）。欧洲方向，兰佩杜萨沉船遇难人数升至20人（5★），西班牙称近4000名无人陪伴未成年人滞留休达（4★），欧盟针对移民走私的制裁机制生效五日仍无列名对象（4★）。第三国安置、边境外推与海上搜救的压力正相互传导。</p>
+<p><strong>三、亚太与我国口岸呈现「流量高位、查验智能化」的另一条曲线，周边国家同步收紧签证与身份核验。</strong> 上海浦东国际机场口岸年内出入境人员突破3650万人次，超2025年全年总量并提前十天达到该规模，入境外籍人员中免签及过境免签占比68%（4★）；希思罗机场四个航站楼全面启用免刷证电子闸机（4★），广西爱店口岸智能查验助生鲜货运货值突破2000亿元（4★）。与此同时，印度内政部发布《2026年移民与外国人第二次修正令》，禁止外国人与海外印度公民卡持有人参与反政府抗议（5★）；斯里兰卡严查旅游签证违规经营（4★），马来西亚查处芯片制造厂冒用身份证非法务工（4★），韩国自七国遣返146名境外嫌犯、其中自柬埔寨遣返46人（4★/5★），孟加拉国就无人机越境向印度提出抗议（4★）。人员往来便利化与身份合规趋严并行，构成周边跨境流动管理的双重底色。</p>
+<h4>涉我风险待研（内参选题参考）</h4>
+<p><strong>1. 美国「第三国遣返」链条扩围对海外公民与劳务人员的连带风险。</strong> 拉美籍人员经中非共和国滞留案例显示，第三国安置缺乏证件与救济渠道；叠加美国移民与海关执法局（Immigration and Customs Enforcement，ICE）与得州审计长签署首个州级「政府与雇主移民合作协议」（IMAGE），就业资格核查由私营雇主延伸至州政府机构。建议跟踪第三国转运安排的法律依据、接收国承载能力及对我公民和第三国劳务人员的适用边界。（需阅板块：全球南方国家动态、美国移民与边境管理）</p>
+<p><strong>2. 欧盟边境署扩权、数据保护制衡与遣返预算加码的制度走向。</strong> 欧洲数据保护监督员意见、EES运行数据、5354.5万欧元遣返追加预算与偷渡制裁名单空转构成一组相互牵制的信号。建议梳理欧盟在「强化执法—基本权利保障—外部化遣返」之间的立法与预算取向，为我与欧盟在人员往来、反偷渡合作中的合规对话提供参照。（需阅板块：欧盟移民与边境管理、全球边境安全热点）</p>
+<p><strong>3. 周边国家签证与身份核验趋严下的我公民出境与劳务合规。</strong> 印度限制外国人及海外公民卡持有人参与政治活动并强化雇主与住宿提供者核验义务，斯里兰卡打击旅游签证违规经营，马来西亚查处冒用身份证务工，印尼巴厘岛年度遣返16人。建议汇总南亚、东南亚身份与签证执法新规，评估对我出境旅游、商务与劳务人员的提示价值。（需阅板块：中国周边国家动态、全球移民管理热点）</p>
+<p><strong>4. 智慧口岸技术路线与通关数据规则的国际比较。</strong> 浦东机场3650万人次客流、爱店口岸智能查验、上海机场外自助备案设备、希思罗免刷证电子闸机与泰国人工智能护照采购举报同期出现。建议比较生物识别、无接触通关与机场外前置备案的技术路线、采购合规与数据治理规则，研判我国智慧边境经验对外推广与标准竞争的空间。（需阅板块：移民与边境技术、全球移民管理热点）</p>
+<p><strong>5. 美国移民遣返统计口径混乱对全球流动研究的扰动。</strong> 布鲁金斯学会（Brookings Institution）12月16日研究指出，美国遣返统计存在98.5万、83.9万、约98万等多种口径，且强制报告自2026年7月20日后停更。建议评估官方数据断供对跨国移民趋势研判与政策评估的影响，作为涉我相关研究的数据校核依据。（需阅板块：移民与边境研究、美国移民与边境管理）</p>
+<h4>分板块要点</h4>
+<p><strong>全球移民管理热点（5条）</strong>：逾百名英国学者联名警告无限期居留新规损害科研人才吸引力（5★）；联合国难民事务高级专员公署（United Nations High Commissioner for Refugees，UNHCR）就英国《移民与庇护法案》修正版发布更新意见、建议删除第59条（5★）；浦东机场口岸年内出入境超3650万人次（4★）；加拿大新斯科舍省自12月1日起暂停多数国际护士执照申请至2027年5月4日（3★）；媒体披露ICE在特朗普第二任期头18个月拘捕逾6800名美国公民（3★）。</p>
+<p><strong>全球边境安全热点（7条）</strong>：尼日利亚关闭部分对尼日尔边境口岸（5★）；泰国逮捕甲米离岛人口贩运涉案女子（5★）；欧委会通报EES运行一年余登记2.7亿次通行、近10万次拒入境（5★）；乌克兰破获向罗马尼亚非法偷渡团伙（4★）；韩国从七国遣返146名境外嫌犯（4★）；欧盟检察署查处波兰96吨制冷剂走私（4★）；美要求赴美航班人员签署未赴刚果（金）证明（3★）。</p>
+<p><strong>美国移民与边境管理（6条）</strong>：国土安全部送交IIRIRA第102条边境设施豁免裁定、定于12月23日刊登（5★）；司法部公布得州七人走私移民起诉书（5★）；司法部指控十二名帮派成员涉43项罪名（4★）；西雅图法官令释放机场登机桥被捕女子（5★）；ICE与得州审计长签署首个州级IMAGE就业核验协议（4★）；ICE通报37岁墨西哥籍被拘者在田纳西死亡（3★）。</p>
+<p><strong>欧盟移民与边境管理（6条）</strong>：塞浦路斯公布非正常抵达1708人、较2022年峰值降逾九成（5★）；兰佩杜萨沉船遇难人数升至20人（5★）；西班牙称近4000名无人陪伴未成年人滞留休达（4★）；欧盟偷渡制裁生效五日仍无列名对象（4★）；欧洲数据保护监督员就边境署修法提正式意见（4★）；《欧盟官方公报》公布边境署5354.5万欧元遣返追加预算（4★）。</p>
+<p><strong>中国周边国家动态（6条）</strong>：斯里兰卡严查外国人违反旅游签证条件经营（4★）；印度发布第二次修正令限制外国人及海外公民卡参议（5★）；韩国自柬埔寨遣返46名涉毒与网络诈骗嫌疑人（5★）；印尼巴厘岛移民局通报全年遣返16人（4★）；马来西亚查处芯片制造厂冒用身份证非法务工（4★）；孟加拉国边防就无人机越境向印度抗议（4★）。</p>
+<p><strong>全球南方国家动态（5条）</strong>：肯尼亚要求埃塞俄比亚难民腾出莫亚莱学校避难所（5★）；法新社调查拉美被遣送者滞留中非共和国（4★）；人权观察指尼日尔大规模驱逐马哈米德人（5★）；也门萨那流离失所者营地遇袭致至少17死（4★）；挪威难民理事会等18家组织促保护也门平民（4★）。</p>
+<p><strong>移民与边境技术（7条）</strong>：希思罗机场四航站楼启用免刷证电子闸机（4★）；爱店口岸智能查验助生鲜货运货值破2000亿元（4★）；上海设机场外快捷通关自助备案设备（4★）；长春大冬会口岸新增智能查验通道（3★）；长沙机场三号航站楼查验系统建设提速（3★）；欧洲旅行授权系统拟延至2027年第二季度（4★）；泰国人工智能护照项目采购遭举报（3★）。</p>
+<p><strong>移民与边境研究（9条）</strong>：布鲁金斯学会剖析美国遣返数据统计口径混乱（5★）；《国际移民》（International Migration）刊文剖析国际秩序碎片化对移民研究政策接口冲击（4★）；《流动性》（Mobilities）刊发海湾劳务走廊算法边境景观研究（5★）；《欧洲移民与法律杂志》比较欧洲无人陪伴移民儿童监护制度（4★）；《移民与人类安全杂志》阐释留守迁移返乡自由权伦理框架（4★）；欧盟委员会发布内部劳务流动年度报告（4★）；《国际移民》专刊导论探讨亚洲赴欧迁移目的地社会吸引力（4★）；《前沿社会学》再检视移民女性化与年轻化命题（3★）；《族裔与移民研究杂志》研究土耳其高学历者感知必要性迁移（4★）。</p>
+<h4>追踪信号</h4>
+<p>1. <strong>美国边境设施豁免裁定正式刊登与司法反应</strong>：关注12月23日《联邦公报》正式文本DATES栏效力及亚利桑那州图森区段项目区后续诉讼。</p>
+<p>2. <strong>西雅图登机桥案与移民执法程序争议</strong>：关注法院对「除非紧急情形须经听证」标准的后续适用，以及ICE对州级IMAGE协议与拘押死亡通报的问责进展。</p>
+<p>3. <strong>欧盟边境署立法与预算执行</strong>：关注欧洲议会与理事会就修法中的基本权利保障条款协商，以及5354.5万欧元遣返追加预算的支出去向与偷渡制裁首批列名时点。</p>
+<p>4. <strong>地中海与休达未成年人态势</strong>：兰佩杜萨沉船搜救与死亡数字更新、休达近4000名无人陪伴未成年人安置安排，以及塞浦路斯申根准备进度。</p>
+<p>5. <strong>第三国遣返与非洲之角/萨赫勒外溢</strong>：中非共和国拉美被遣送者待遇、肯尼亚莫亚莱学校1月4日复课前难民腾退执行、尼日尔12月31日离境期限与马哈米德社群申诉。</p>
+<p>6. <strong>也门平民伤亡与人道通道</strong>：萨那营地遇袭死伤核实、18家组织联合声明后的降级外交努力与塔伊兹燃料粮价走势。</p>
+<p>7. <strong>周边签证与身份执法</strong>：印度第二次修正令执法细则、斯里兰卡旅游签证专项执法、马来西亚「纳米行动」后续与韩国—柬埔寨遣返协作机制。</p>
+<p>8. <strong>智慧口岸与AI护照采购合规</strong>：希思罗免刷证闸机覆盖范围扩展、泰国国家反腐败委员会对人工智能护照采购的调查，以及我国口岸智能化设备落地节奏。</p>
+<p>9. <strong>移民数据与方法论</strong>：布鲁金斯学会所提美国遣返统计三项改革建议的采纳前景，以及2026年12月新上线DOI论文对算法边境、儿童监护与迁移自由权议题的持续讨论。</p></div>
+    <h2 style="margin-top:24px">🔥 今日关键情报 Top 8<small style="font-size:12.5px;color:var(--muted);font-weight:400;margin-left:10px">按推荐指数排序 · 点击自动展开对应板块</small></h2>
+    <ol class="top10"><li><a href="#item-global_migration-1"><span class="t10-rate">★★★★★</span><span class="t10-sec">🌍 全球移民管理热点</span><span class="t10-title">英学者警告永居新规危及科研</span></a><div class="t10-reason">涉及英国高技能移民与定居制度重大调整，百余名学者及多位诺奖得主联署，权威媒体首发，政策与人才流动影响显著。</div></li><li><a href="#item-global_migration-2"><span class="t10-rate">★★★★★</span><span class="t10-sec">🌍 全球移民管理热点</span><span class="t10-title">难民署就英庇护法案提更新意见</span></a><div class="t10-reason">联合国难民署以国际公约标准直接评估英国核心庇护立法，涉及定居年限、归化权与上诉机制，政策分量重且有一手文本支撑。</div></li><li><a href="#item-border_security-1"><span class="t10-rate">★★★★★</span><span class="t10-sec">🛡️ 全球边境安全热点</span><span class="t10-title">尼日利亚关闭部分对尼日尔边境口岸</span></a><div class="t10-reason">路透社一手报道，涉及两国元首级边境管制决定与超过两万人的跨境流动，兼具边境安全与人道风险，时效与影响突出。</div></li><li><a href="#item-border_security-2"><span class="t10-rate">★★★★★</span><span class="t10-sec">🛡️ 全球边境安全热点</span><span class="t10-title">泰国逮捕甲米离岛人口贩运涉案女子</span></a><div class="t10-reason">路透社独家细节披露跨国人口贩运与海上偷渡拘禁链条，逮捕行动为当日新增进展，涉及逾240名受害者，安全与治理意义高。</div></li><li><a href="#item-border_security-3"><span class="t10-rate">★★★★★</span><span class="t10-sec">🛡️ 全球边境安全热点</span><span class="t10-title">欧委会通报出入境系统运行与拒入境数据</span></a><div class="t10-reason">欧盟委员会官方记者会一手披露2.7亿次登记与拒入境安全数据，直接反映申根外部边境数字化管控成效与短板。</div></li><li><a href="#item-usa-1"><span class="t10-rate">★★★★★</span><span class="t10-sec">🗽 美国移民与边境管理</span><span class="t10-title">国土安全部送交边境设施豁免裁定</span></a><div class="t10-reason">一手联邦公报文书，时间与文号经原文核验，明确区分送交公开检查与正式刊登，对边境建设政策具直接指标意义。</div></li><li><a href="#item-usa-2"><span class="t10-rate">★★★★★</span><span class="t10-sec">🗽 美国移民与边境管理</span><span class="t10-title">司法部公布得州七人走私移民起诉书</span></a><div class="t10-reason">司法部一手通报，事件发生与公布均在窗口内，含未成年人风险与边境走私手法细节，情报价值高。</div></li><li><a href="#item-usa-4"><span class="t10-rate">★★★★★</span><span class="t10-sec">🗽 美国移民与边境管理</span><span class="t10-title">西雅图法官令释放机场登机桥被捕女子</span></a><div class="t10-reason">窗口内新裁决与实际释放结果，一手司法进展明确，涉及机场执法与正当程序争议，关注度高。</div></li></ol>
+  </div>
+  
+<details class="section" id="sec-global_migration">
+  <summary>
+    <span class="sec-title">🌍 全球移民管理热点</span>
+    <span class="sec-desc">各国移民政策调整、签证制度改革、国际移民治理动态</span>
+    <span class="sec-count">5 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-global_migration-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.bbc.co.uk/news/articles/c5y44dn09g93o" target="_blank" rel="noopener">英学者警告永居新规危及科研</a></h4>
+  </div>
+  <div class="title-en">Mahmood&#x27;s immigration rules threaten future of science in UK, academics warn</div>
+  <div class="chips"><span class="chip">英国</span><span class="chip">无限期居留</span><span class="chip">科研人才</span><span class="chip">学生签证</span><span class="chip">收入门槛</span><span class="chip">内政部</span><span class="chip">联名信</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22｜超过一百名英国学者联名致信内政大臣马哈茂德，警告无限期居留新规将损害英国科研人才吸引力。联名信由「工党科学家」组织发起，三位诺贝尔奖得主Paul Nurse、Richard Henderson与John Walker参与签署，批评政府计划把标准永居资格年限由五年延长至十年，且多数学生签证时长不计入定居资格累计，并拟废除允许各类签证连续居留十年后定居的长期居留路径。信中特别指出，新规收入门槛高于多数博士后及早期讲师薪酬，且追溯适用于已在英人员，将破坏对善意来英科研人员的信任。英国内政部回应称，政府始终欢迎顶尖人才参与前沿研究，但更公平的移民制度要求申请定居者满足更严格标准。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22｜英国广播公司12月22日报道，由「工党科学家」组织协调的一封公开信已递交内政大臣沙巴娜·马哈茂德，联署者逾百人，包括诺贝尔生理学或医学奖得主保罗·纳斯尔、诺贝尔化学奖得主理查德·亨德森与约翰·沃克等资深学者。信件聚焦英国政府拟对无限期居留制度实施的改革：按现行方案，技术工人等主要签证类别取得永久定居的常规年限将由五年翻倍至十年，同时多数学习类签证与毕业生签证的居留时间不再计入定居资格累计；政府还计划取消「长期居留」通道，该通道此前允许持有人以几乎任意签证组合连续合法居留十年后申请定居。新规对已在英国居住的科研人员具有追溯效力，并将于年初生效。在收入条件方面，常规十年路径要求申请前七年中至少五年年薪达到12571英镑，而五年快速通道则要求过去五年中至少三年年薪达到50271英镑或属「技术性」公共服务岗位。学者们认为，这一收入线明显超过多数博士后及高校初级教职的实际薪酬，实际上把科研职业排除在快速定居通道之外，同时将削弱英国招募和留住国际博士与研究团队的能力。联名信呼吁政府重新考虑学生与毕业生签证时长的计入规则，并以更低行政负担保障高水平科研人员留英。内政部回应强调，政府欢迎最优秀头脑为英国尖端研究作贡献，但移民制度须体现贡献与合规，任何希望长期留英者都需满足更严格标准。此前马哈茂德已在工党内部压力下调整政策，豁免外籍护理人员十五年定居要求，显示英国定居路径改革仍在持续博弈。</p></details>
+  <div class="meta">
+    <span>来源：<b>英国广播公司</b></span>
+    <span>推荐理由：涉及英国高技能移民与定居制度重大调整，百余名学者及多位诺奖得主联署，权威媒体首发，政策与人才流动影响显著。</span>
+    <a href="https://www.bbc.co.uk/news/articles/c5y44dn09g93o" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.ein.org.uk/news/unhcr-publishes-updated-detailed-observations-amended-immigration-and-asylum-bill" target="_blank" rel="noopener">难民署就英庇护法案提更新意见</a></h4>
+  </div>
+  <div class="title-en">UNHCR publishes updated detailed observations on the amended Immigration and Asylum Bill</div>
+  <div class="chips"><span class="chip">联合国难民署</span><span class="chip">英国</span><span class="chip">庇护法案</span><span class="chip">第59条</span><span class="chip">直接前来</span><span class="chip">定居路径</span><span class="chip">归化</span><span class="chip">上诉机构</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22｜联合国难民署发布对英国《移民与庇护法案》修正版的更新详细意见，取代其八月版本，重点警告第59条改变《难民公约》第31条「直接前来」的解释，将把经欧洲或横渡海峡抵达者自动视为非直接前来且不允许个案反驳。难民署认为，结合政府定居改革与国籍指引，相关条款可能使获认定难民面临最长三十年的定居路径，部分人甚至终身不得归化，与公约第34条不符。文件同时评估拟设独立移民上诉机构，欢迎增加法律咨询与议会监察员调查权限的修正，但指出经费与容量不足、对裁决员不当行为投诉缺乏处理机制，建议删除第59条。文件全文约37页，替代难民署八月提交的初版意见，并结合政府十一月「挣得定居」咨询回应一并评估。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22｜英国移民新闻网12月22日刊载联合国难民署对英国《移民与庇护法案》修正版的更新意见全文及摘要。该法案由下议院提交上议院，编号HL Bill 65，旨在为政府「恢复秩序与控制」政策声明提供法律基础，对英国庇护、上诉与移民框架作系统性重构。难民署新版意见更新并取代2026年八月就最初法案发布的评述，纳入下议院审议期间通过的修正与条款重排，并结合政府十一月对「挣得定居」咨询的回应一并评估。难民署最强烈的关切集中在下议院阶段新增的第59条：该条修改《2022年国籍与边境法》及《1999年移民与庇护法》关于「直接前来」的认定，规定被列入《2004年庇护与移民（申请人待遇等）法》附表3第2部分名单的国家自动视为生命或自由不受威胁之地。难民署警告，这将以刚性法定规则取代个案事实评估，使经欧洲辗转或非法横渡英吉利海峡的难民无法举证反驳，进而与定居改革及2025年国籍指引叠加，导致获保护者最长需三十年方可定居，部分人面临终身禁止归化，违背1951年《难民公约》第34条，故建议删除该条。对于拟设独立移民上诉机构，难民署欢迎新增第12条授权国务大臣提升法律咨询与代理可及性、第18条允许议会专员调查部分行政职能，但提醒若无资金与能力配套，服务扩充难以兑现，且第17条检查与第18条均未覆盖对裁决员行为投诉的调查路径。文件还就庇护申请审理程序、安全第三国适用及进一步提交新证据机制提出技术性意见，构成英国议会下一阶段辩论的重要国际法参照。</p></details>
+  <div class="meta">
+    <span>来源：<b>英国移民新闻网（刊载联合国难民署意见）</b></span>
+    <span>推荐理由：联合国难民署以国际公约标准直接评估英国核心庇护立法，涉及定居年限、归化权与上诉机制，政策分量重且有一手文本支撑。</span>
+    <a href="https://www.ein.org.uk/news/unhcr-publishes-updated-detailed-observations-amended-immigration-and-asylum-bill" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.chinanews.com/sh/2026/12-22/10752798.shtml" target="_blank" rel="noopener">浦东机场口岸年内出入境超三千六百万人次</a></h4>
+  </div>
+  <div class="title-en">Shanghai Pudong airport records over 36.5 million cross-border trips so far this year</div>
+  <div class="chips"><span class="chip">上海</span><span class="chip">浦东机场</span><span class="chip">出入境</span><span class="chip">边检</span><span class="chip">免签</span><span class="chip">过境免签</span><span class="chip">外籍旅客</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22｜上海机场边检站12月22日披露，截至12月21日，上海浦东国际机场口岸年内出入境人员总量突破3650万人次，超过2025年全年总量，较去年提前十天达到该规模并连续二十四年居全国空港口岸首位。其中出入境外籍人员达1280万人次，占总量35%、同比增长21%；入境外籍人员630万人次，免签及过境免签入境者占比达68%。此外，边检站为超400万人次中外旅客提供24小时直接过境免办边检手续便利，同比增长11%，通过分区分类查验与智能验证台将外国人入境候检时间稳定在约三十分钟。该站还与地方公安机关建立跨部门协同机制，展前共享外籍展商身份与行程信息，并推行入境外国人精准分区分类查验，将平均排队时长稳定在约三十分钟。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22｜中国新闻网12月22日报道，上海机场边检站当日发布统计，截至12月21日，上海浦东国际机场口岸年内出入境人员总量突破3650万人次，已超过2025年全年总量，较去年提前十天达到这一规模，并连续二十四年稳居全国空港口岸首位。人员结构方面，出入境外籍人员达1280万人次，占总量35%，同比增长21%，成为客流增长的最大来源；其中入境外籍人员630万人次，同比增长21%，十月十日起曾连续十五天单日查验入境外籍人员超过2.5万人次。边检部门分析，免签政策持续扩容是重要推力，目前中国已对50国实施单方面免签、同29国互免签证，240小时过境免签适用国家增至57个，今年经免签及过境免签入境的外籍人员占比达68%。在这3650万人次之外，上海机场边检站今年还为超过400万人次中外旅客办理24小时直接过境免办边检手续，同比增长11%；作为全国首个实施该政策的空港口岸，该站参与研发直接过境手续办理系统、协同搭建跨航司中转平台并推动过境专区建设，过境旅客可经快捷通道实现自助快速通行。为应对上海国际会展密集带来的集中客流，边检站与地方公安机关建立跨部门联动机制，展前共享外籍展商身份与行程信息，提前制定勤务预案、前置警力开台引导分流；同时在全国口岸率先推行入境外国人精准分区分类查验，将排队时长稳定控制在三十分钟左右，并依托精准勤务辅助系统与空港态势感知系统调配勤务，在T2航站楼列装新一代智能验证台、增设快捷通道。下一步将与机场及航司协作简化快捷通道信息核验流程，提升中转便利化水平。</p></details>
+  <div class="meta">
+    <span>来源：<b>中国新闻网</b></span>
+    <span>推荐理由：以官方边检数据呈现中国枢纽空港口岸客流与免签政策成效，时效明确、数据详实，具有移民管理态势指标意义。</span>
+    <a href="https://www.chinanews.com/sh/2026/12-22/10752798.shtml" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://ircc.com/news/nova-scotia-pauses-most-international-nurse-licence-applications-until-may-2027" target="_blank" rel="noopener">新斯科舍省暂停多数国际护士执照申请</a></h4>
+  </div>
+  <div class="title-en">Nova Scotia pauses most international nurse licence applications until May 4, 2027</div>
+  <div class="chips"><span class="chip">加拿大</span><span class="chip">新斯科舍省</span><span class="chip">国际护士</span><span class="chip">执业许可</span><span class="chip">工作授权</span><span class="chip">医疗人力</span><span class="chip">移民劳工</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-01、报道12-22｜加拿大新斯科舍省护理与助产监管机构自12月1日起要求所有护理执照申请者先证明具备加拿大合法居留与工作授权，导致多数国际护士申请通道暂停至明年五月四日。相关报道于12月22日发布，指出在美国受训的注册护士及已获新斯科舍省明确注册护士或执业护士工作邀约的国际护士仍可在有限条件下申请。该机构表示，缺少工作授权证明的申请将被拒绝并结案，重开后多数国际申请需提交北美护理协会评估报告及过渡期实践教育证明，意在把国际医疗人力引入与本地岗位和合法用工相衔接。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-01、报道12-22｜加拿大移民资讯网12月22日刊文称，新斯科舍省护理与助产监管机构已收紧国际护理人员执业准入，自2026年12月1日起要求所有申请护士执照者先证明拥有加拿大合法居留身份及工作授权。由于多数境外受训护士尚不具备这一前置条件，该省暂停受理大多数国际护士执照申请，暂停期延续至明年五月四日。报道说明，政策并非全面切断国际申请：在美国完成培训并持有相应资格的注册护士，以及已取得新斯科舍省注册护士或执业护士明确聘用邀约的国际护士，仍可依有限通道提交材料并接受审核；监管机构在暂停期间继续处理已完成身份与工作授权核验的案件。按照安排，申请通道重开后，多数国际申请人还须提供北美护理协会咨询报告，并完成过渡到本地实践所需的教育培训，方可进入正式注册程序。此轮调整与加拿大近年来对国际医疗人力依赖度上升、同时加强用工合规审查的趋势一致：一方面各省以执照发放作为调节医护人力供给的闸门，另一方面把合法工作授权前置，防止无授权人员在等待执业资格期间进入本地劳动力市场。对拟经省提名或工作许可渠道赴加的国际护士而言，聘用合同与身份路径的匹配度由此成为决定因素；对省内医疗机构而言，短期内填补护理岗位空缺的难度可能上升。文章提醒申请者关注监管机构的后续指引，并提前准备学历认证、工作邀约及授权证明等材料。</p></details>
+  <div class="meta">
+    <span>来源：<b>加拿大移民资讯网</b></span>
+    <span>推荐理由：反映加拿大省级职业准入与移民工作授权挂钩的持续性制度变化，对国际医疗劳工流动有实际影响，报道发布于时间窗内。</span>
+    <a href="https://ircc.com/news/nova-scotia-pauses-most-international-nurse-licence-applications-until-may-2027" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://www.democracynow.org/2026/12/22/headlines/roll_call_ice_arrested_6_800_us_citizens_in_first_18_months_of_trumps_second_term" target="_blank" rel="noopener">美报告称移民执法局拘捕逾六千八百名公民</a></h4>
+  </div>
+  <div class="title-en">Roll Call: ICE Arrested 6,800 U.S. Citizens in First 18 Months of Trump&#x27;s Second Term</div>
+  <div class="chips"><span class="chip">美国</span><span class="chip">移民执法局</span><span class="chip">美国公民</span><span class="chip">拘捕数据</span><span class="chip">拘留死亡</span><span class="chip">国会监督</span><span class="chip">执法透明</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22｜美国媒体12月22日援引《点名报》披露的数据报道，联邦移民与海关执法局在特朗普第二任期头十八个月内逮捕超过6800名美国公民，远高于该机构公开数据库此前显示的数量。报道称，这一数字是在众议院民主党人持续追问后由联邦移民官员提供的，引发对大规模执法行动中身份核验与数据公开机制的质疑。报道同时提及，一名墨西哥移民在田纳西州医院死亡，据称距其被拘留仅四天，墨西哥方面要求调查；自特朗普本届任期开始以来，已有至少六十人在移民执法拘留期间死亡，其中今年超过三十人。报道称该数据由联邦移民官员在众议院民主党人持续追问后提供，与机构公开数据库记录存在明显落差；截至目前，相关机构尚未逐项披露全部个案案情与后续处理结果。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22｜美国新闻节目「今日民主」12月22日头条汇总《点名报》最新调查报道称，联邦移民与海关执法局在特朗普第二任期最初十八个月内共逮捕逾6800名美国公民，这一规模显著高于该机构公开数据库所披露的数字。报道称，真实数据是在众议院民主党议员持续施压后由联邦移民官员向国会提供，反映出执法统计公开与内部记录之间存在落差，也再次引发围绕大规模街头执法中身份误判、程序保障与监督机制的争论。同一报道还提到另一起争议事件：一名墨西哥籍移民在田纳西州一家医院死亡，据称其在被移民执法部门拘留仅四天后送医，墨西哥当局已要求就此展开调查。报道援引的统计称，自特朗普本届任期开始至今，至少有六十人在移民执法拘留期间死亡，其中仅今年就超过三十人，为该机构近年最高水平。这两组数据分别涉及执法对象边界与拘留期间健康安全，均属于美国移民治理中受到国会、媒体与民间组织持续审视的议题。需要说明的是，上述数字来自《点名报》依据联邦官员披露所作的汇总，相关机构尚未就全部个案逐项发布完整说明，报道亦未列出每名被捕公民的具体案情与后续处理结果。对态势跟踪而言，该消息的核心价值在于揭示美国移民执法数据透明度争议与拘留死亡风险，而非单一案件结论，后续需关注国会听证、监察长报告及墨西哥方面的交涉进展。</p></details>
+  <div class="meta">
+    <span>来源：<b>今日民主</b></span>
+    <span>推荐理由：披露美国移民执法拘捕美国公民规模与拘留死亡数据，属当日新公开信息，涉及执法监督与移民治理透明度。</span>
+    <a href="https://www.democracynow.org/2026/12/22/headlines/roll_call_ice_arrested_6_800_us_citizens_in_first_18_months_of_trumps_second_term" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-global_migration" class="collapse-btn" data-collapse="sec-global_migration">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-border_security">
+  <summary>
+    <span class="sec-title">🛡️ 全球边境安全热点</span>
+    <span class="sec-desc">边境冲突、非法越境、边境管控措施、跨境犯罪治理</span>
+    <span class="sec-count">7 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-border_security-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.thestar.com.my/news/world/2026/12/22/nigeria-shuts-some-niger-border-crossings-over-refugee-influx" target="_blank" rel="noopener">尼日利亚关闭部分对尼日尔边境口岸</a></h4>
+  </div>
+  <div class="title-en">Nigeria shuts some Niger border crossings over refugee influx</div>
+  <div class="chips"><span class="chip">尼日利亚</span><span class="chip">尼日尔</span><span class="chip">边境口岸</span><span class="chip">关闭</span><span class="chip">游牧民</span><span class="chip">跨界安全</span><span class="chip">难民涌入</span><span class="chip">特别工作组</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22｜尼日利亚内政部长通吉-奥乔12月21日晚间宣布，总统蒂努布在听取安全简报后下令立即关闭与尼日尔之间的部分边境口岸，以阻止被尼日尔驱逐的马哈米德阿拉伯游牧民涌入。部长称约贝州与博尔诺州已甄别登记超过2万人，较上周的1.3万人明显上升；情报显示乍得湖周边武装与犯罪组织试图利用人口流动渗透，尼方已设立特别跨部门边境安全工作组，并正与尼日尔、乍得、联合国及非盟磋商外交解决方案。尼日利亚与尼日尔共享约1500公里边界，横跨七个州。此次关闭属定向措施而非全面封边，官方未公布具体涉及哪些通道及数量；尼日尔方面暂未回应路透社置评请求，马哈米德社群亦称迪法阿拉伯人，广泛分布于萨赫勒地区。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-21、报道12-22｜路透社12月22日自尼日利亚迈杜古里与阿布贾发出报道，引述内政部长奥卢本米·通吉-奥乔12月21日晚的表态称，总统博拉·蒂努布已下令立即关闭尼日利亚与尼日尔之间的部分边境通道。此前尼日尔当局要求马哈米德阿拉伯社群在年底前离开，数千名该社群成员随后涌入尼日利亚东北部约贝州。部长披露，约贝州与博尔诺州累计完成身份甄别与登记的人数已超过2万，而一周前为1.3万，增幅显著。他强调，安全情报显示活跃于乍得湖区域的犯罪与武装团体正试图利用这批流动人口实施渗透，促使联邦政府收紧边境管控并组建专门安全工作组。两国边界长约1500公里，跨越尼日利亚七个州，管控压力长期存在；尼日利亚同时仍在应对持续多年的伊斯兰主义武装叛乱，北部防线安全形势本已紧张。尼日尔方面指控马哈米德社群成员涉及军火贩运与威胁和平；人权观察组织12月22日发表评论称，尼日尔自四月起拒绝向该群体提供教育、饮水与公共医疗保障并没收身份证件，呼吁立即停止驱逐。通吉-奥乔表示，尼日利亚正就局势与尼日尔、乍得、联合国及非洲联盟保持沟通，寻求外交途径化解。此次定向关闭部分口岸而非全面封边，体现尼日利亚试图在人道接纳压力与跨境安全风险控制之间取得平衡，也为萨赫勒地区因气候与族群冲突引发的人口移动及其安全外溢提供了最新观察样本。</p></details>
+  <div class="meta">
+    <span>来源：<b>路透社（The Star 转载）</b></span>
+    <span>推荐理由：路透社一手报道，涉及两国元首级边境管制决定与超过两万人的跨境流动，兼具边境安全与人道风险，时效与影响突出。</span>
+    <a href="https://www.thestar.com.my/news/world/2026/12/22/nigeria-shuts-some-niger-border-crossings-over-refugee-influx" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.thestar.com.my/news/world/2026/12/22/thai-authorities-arrest-suspect-tied-to-island-trafficking-camps" target="_blank" rel="noopener">泰国逮捕甲米离岛人口贩运涉案女子</a></h4>
+  </div>
+  <div class="title-en">Thai authorities arrest suspect tied to island trafficking camps</div>
+  <div class="chips"><span class="chip">泰国</span><span class="chip">甲米</span><span class="chip">人口贩运</span><span class="chip">离岛拘禁</span><span class="chip">罗兴亚人</span><span class="chip">孟加拉国</span><span class="chip">勒索赎金</span><span class="chip">跨国执法</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22｜泰国甲米府当局12月21日晚发布通报，警方逮捕涉嫌参与人口贩运网络的女子米纳·帕克迪，另两名在逃嫌疑人分别是柴瓦特·伊安昌与维拉武特·奇秋亚。三人被控共谋人口贩运、非法拘禁与勒索赎金，涉嫌监管甲米府外海离岛上的拘禁营地并采购物资；至少240名孟加拉国与罗兴亚移民被以赴马来西亚务工为诱饵囚禁于营地，每日仅获一餐，逃跑者遭殴打。事件源于两名孟加拉国男子泅渡逃生后报案，泰国警方随后展开搜救并分批安置获救者。警方内部文件显示，营地以铁丝网与竹篱分隔，被拘者每日仅获一餐，试图逃跑者遭殴打、部分遇难者尸体被抛入海中；获救人员经体检后将移交地方当局甄别是否属贩运受害者。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-21、报道12-22｜路透社12月22日报道，泰国南部甲米府官员于12月21日晚间发表声明，确认警方已逮捕一名涉嫌参与跨国人口贩运网络的女性米纳·帕克迪。该网络共涉及三名被通缉者，另外两名嫌疑人柴瓦特·伊安昌与维拉武特·奇秋亚仍在逃。三人被控共谋人口贩运、非法拘禁及扣押人质索取赎金等罪名，警方认为他们在「监管拘禁营地与筹措营地运营资产」方面扮演角色。路透社查阅的泰国警方内部文件显示，米纳涉嫌为甲米外海岛屿上的营地采购食品，这些营地多为简易露天设施，部分区域以铁丝网和竹篱分隔，至少关押了240名孟加拉国公民与罗兴亚移民。幸存者此前供称，蛇头以到马来西亚就业为诱饵招揽偷渡客，上岛后每日只提供一餐，试图逃脱者会遭到殴打，部分死亡者尸体被抛入海中；内部文件未载明死亡人数与身份。案件起于上周两名孟加拉国男子泅水逃至甲米府村庄报警，随后泰国当局展开大规模搜救，从多个营地救出数百人。甲米公共卫生团队负责人阿提猜·诺普诺布表示，获救者身体状况总体正常，仅少数人有酸痛或感冒症状，健康检查后将移交地方当局开展背景问询，并甄别是否符合人口贩运受害者资格。泰国长期是孟加拉国与缅甸移民经陆海路线前往马来西亚的中转地，其中亦包括逃离缅甸冲突的罗兴亚人；此案显示贩运集团正向监管薄弱的海上离岛转移，跨境招募、海上运输、暴力拘禁与勒索形成完整链条。</p></details>
+  <div class="meta">
+    <span>来源：<b>路透社（The Star 转载）</b></span>
+    <span>推荐理由：路透社独家细节披露跨国人口贩运与海上偷渡拘禁链条，逮捕行动为当日新增进展，涉及逾240名受害者，安全与治理意义高。</span>
+    <a href="https://www.thestar.com.my/news/world/2026/12/22/thai-authorities-arrest-suspect-tied-to-island-trafficking-camps" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://audiovisual.ec.europa.eu/en/video/I-299845" target="_blank" rel="noopener">欧委会通报出入境系统运行与拒入境数据</a></h4>
+  </div>
+  <div class="title-en">EC Midday press briefing of 22/12/2026 (MIGRATION - Exit-entry system: Q&amp;A)</div>
+  <div class="chips"><span class="chip">欧盟</span><span class="chip">出入境信息系统</span><span class="chip">边境查验</span><span class="chip">拒绝入境</span><span class="chip">内部安全</span><span class="chip">生物识别</span><span class="chip">申根区</span><span class="chip">圣诞客流</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22｜欧盟委员会12月22日午间记者会就出入境信息系统运行情况答问，发言人称系统已运行一年有余，各成员国累计登记超过2.7亿次出入境记录，由此产生近10万次拒绝入境，其中逾4300人因对内部安全构成威胁被拒。委员会表示，几乎所有边境检查点已为圣诞季客流增配人员与自助设备，但个别口岸落实进度仍不足，将向相关成员国持续提供技术支持并督促全线与所有口岸投入完整运行，以保障申根区整体安全与生物识别查验成效。发言人回应个别成员国落实滞后问题时强调，只有在全部边境检查点完整覆盖的前提下，申根区整体安全效益才能充分释放，委员会将继续向相关国家提供技术与协调支持。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22｜欧盟委员会视听服务发布的12月22日午间记者会实录显示，委员会发言人在回答关于出入境信息系统落实情况的提问时，集中披露该系统运行一年多以来的汇总数据。他指出，系统已在多数成员国顺畅运行，以现代化登记与核查取代纸质盖章，累计登记超过2.7亿次入境与出境记录；依托系统比对，各成员国作出近10万次拒绝入境决定，其中超过4300人因被认定对欧盟内部安全构成威胁而遭拒入，凸显生物识别与出入境台账在筛查高风险人员方面的作用。发言人同时回应了个别成员国落实滞后的质疑，承认虽几乎所有边境检查点都已针对圣诞出行高峰增派人员、增设自助服务终端并由航空公司提前提示旅客，但少数口岸的推进仍不充分，委员会正与相关成员国保持密切沟通，优先目标是在全部边境检查点实现系统完整运行，因为只有在申根区整体覆盖的情况下，系统的安全效益才能充分释放。委员会强调，将向需要加快整改进度的成员国继续提供技术与协调支持，并敦促各国承担相应责任。12月22日的表态既给出总体运行规模，也确认了局部缺口，是评估欧盟外部边境数字化管控进度的重要官方口径。</p></details>
+  <div class="meta">
+    <span>来源：<b>欧盟委员会</b></span>
+    <span>推荐理由：欧盟委员会官方记者会一手披露2.7亿次登记与拒入境安全数据，直接反映申根外部边境数字化管控成效与短板。</span>
+    <a href="https://audiovisual.ec.europa.eu/en/video/I-299845" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://ua.news/en/ukraine/na-bukovini-vikrili-skhemu-nezakonnogo-perepravlennia-do-rumuniyi-za-32-tisiachi" target="_blank" rel="noopener">乌克兰破获向罗马尼亚非法偷渡团伙</a></h4>
+  </div>
+  <div class="title-en">A scheme to illegally smuggle people into Romania for $32,000 was uncovered in Bukovina</div>
+  <div class="chips"><span class="chip">乌克兰</span><span class="chip">罗马尼亚</span><span class="chip">非法偷渡</span><span class="chip">边防局</span><span class="chip">布科维纳</span><span class="chip">有组织犯罪</span><span class="chip">检查站绕行</span><span class="chip">查扣车辆</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22｜乌克兰国家边防局西部地区管理局12月22日通报，在布科维纳地区破获一起绕过边境检查站将人员非法送往罗马尼亚的偷渡案。组织者通过即时通讯软件招揽「客户」，拉拢两名切尔诺夫策州居民接应三名来自基辅、扎波罗热与伊万诺-弗兰科夫斯克的男子，三人合计支付3.2万美元。行动中两车前后配合探路并运送人员，边防人员封锁车辆拘捕同伙、查扣两辆汽车，并在「多佐尔」特种部队支援下追查主要组织者，案件由切尔诺夫策州检察院指导。通报还提到，十二月十五日在伊万诺-弗兰科夫斯克州另有三人因在战时组织将应征入伍人员偷运至欧盟国家被拘留，显示西部边境非法通道与兵役规避问题交织。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22｜乌克兰新闻网12月22日援引国家边防局西部地区管理局通报称，边防人员在布科维纳地区查获一起有组织非法越境案件，涉案团伙通过绕开官方检查站的方式，将人员偷运至邻国罗马尼亚。调查显示，主要组织者借助即时通讯工具物色有意购买偷渡服务的人员，并发展两名切尔诺夫策州居民作为同伙，负责接应三名「客户」、把他们送至边境一带并指引越境路线。三名欲非法出境者分别来自基辅、扎波罗热与伊万诺-弗兰科夫斯克，合计向团伙支付3.2万美元。行动当日，团伙分乘两辆车行动：前车负责探查沿途巡逻队与检查站位置，紧随其后的微型客车搭载偷渡人员；在边防人员实施拦截时，嫌疑人一度试图驾车逃离，但车辆被封锁，整个团伙被控制。两名同伙依据《乌克兰刑事诉讼法》第208条被拘留，两辆涉案汽车被查扣，警方正继续追查主要组织者下落。此次行动获得「多佐尔」特种部队武力支援，程序上由切尔诺夫策地区检察院指导。通报还提及，此前执法部门已于12月15日在伊万诺-弗兰科夫斯克州沃罗赫塔拘留三名男子，其涉嫌在战时状态下组织把应征入伍公民绕开检查站偷运至欧盟国家，并已收取2000美元预付款；另有一名利沃夫州男子因驾驶伪装救护车运送适龄应征人员被捕。一连串案件显示，乌克兰西部边境的非法通道与战时兵役规避、跨境劳务需求交织，边防部门正以特种力量与检方联动方式强化查堵。</p></details>
+  <div class="meta">
+    <span>来源：<b>乌克兰新闻网</b></span>
+    <span>推荐理由：乌克兰边防部门当日通报的具体偷渡破获案，金额与涉案路径清晰，反映战时西部边境管控与跨境有组织犯罪态势。</span>
+    <a href="https://ua.news/en/ukraine/na-bukovini-vikrili-skhemu-nezakonnogo-perepravlennia-do-rumuniyi-za-32-tisiachi" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.chosun.com/english/national-en/2026/12/22/M33IXG4H3BHLFIJOHF2K4JD64A" target="_blank" rel="noopener">韩国从七国遣返一百四十六名境外嫌犯</a></h4>
+  </div>
+  <div class="title-en">146 Overseas Criminal Suspects Repatriated to South Korea</div>
+  <div class="chips"><span class="chip">韩国</span><span class="chip">柬埔寨</span><span class="chip">引渡</span><span class="chip">强制遣返</span><span class="chip">跨国犯罪</span><span class="chip">毒品走私</span><span class="chip">电信诈骗</span><span class="chip">联合执法</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22｜韩国跨部门「跨国犯罪特别应对工作组」12月22日上午通报，自11月23日至12月22日已从七个国家押回146名涉毒、电诈等跨国犯罪在逃或服刑嫌疑人，其中22日晨自柬埔寨批量遣返46人，包括38人经正式引渡程序、8人强制遣返，引渡规模创历史新高。被押回者包括涉嫌2019年至2022年六次走私分发10.6公斤冰毒、在柬埔寨服刑期间仍疑似继续供毒的65岁「柬埔寨毒王」，以及涉案金额分别达422亿与591亿韩元的诈骗团伙头目。按来源国统计，除柬埔寨外还包括中国二十九人、越南二十五人、菲律宾十八人、老挝十人、泰国九人与马来西亚九人；法务部称下一步将追查关联犯罪组织并追缴犯罪所得。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22｜朝鲜日报英文版12月22日报道，韩国法务部与警察厅牵头的多部门「跨国犯罪特别应对工作组」当日上午发布通报，自11月23日至12月22日累计从七个国家将146名跨国犯罪嫌疑人遣返或引渡回韩国，其中12月22日晨经仁川国际机场第二航站楼自柬埔寨批量押回46人。这46人中，38人通过正式引渡程序移交、8人依柬埔寨法律被强制遣返，单次正式引渡人数为历次最大规模；此前同类批量押解仅见于去年十月与今年一月。韩方透露，此次押回的核心人物包括65岁的A某，外号「柬埔寨毒王」与「第二个朴王烈」，涉嫌2019年至2022年间六次向韩国走私并分发共10.6公斤冰毒，2020年已在柬埔寨被判处二十二年监禁，仍涉嫌在服刑期间向韩国境内供货，韩方经与柬方谈判以临时引渡方式将其带回，其同案40岁同伙亦一并押回。同时被遣返的还有涉嫌以投资咨询聊天室与恋爱诈骗骗取220名受害人约422亿韩元的团伙头目B某，以及涉嫌冒充检察机关与金融监督院等机构、从433名受害人处窃取约591亿韩元并拘禁女性实施性剥削的C某。按来源国统计，除柬埔寨46人外，中国29人、越南25人、菲律宾18人、老挝10人、泰国9人、马来西亚9人。法务部此前邀请柬埔寨司法部官员赴韩磋商，并以部长名义致函推动合作，行动由法务部与警察厅联合指挥。韩国政府表示，下一步将追查与押回人员关联的犯罪组织，并追踪追缴藏匿于境内外的犯罪所得。</p></details>
+  <div class="meta">
+    <span>来源：<b>朝鲜日报</b></span>
+    <span>推荐理由：涉及六国以上跨境司法协作与单批46人遣返，含毒品与电诈重点案件，是东亚边境与跨境执法的重要当日进展。</span>
+    <a href="https://www.chosun.com/english/national-en/2026/12/22/M33IXG4H3BHLFIJOHF2K4JD64A" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.eppo.europa.eu/media/news/poland-eppo-investigates-suspected-smuggling-more-96-tonnes-refrigerant-gases-2026-12-22_en" target="_blank" rel="noopener">欧盟检察署查处波兰九十六吨制冷剂走私</a></h4>
+  </div>
+  <div class="title-en">Poland: EPPO investigates suspected smuggling of more than 96 tonnes of refrigerant gases</div>
+  <div class="chips"><span class="chip">欧盟检察署</span><span class="chip">波兰</span><span class="chip">制冷剂走私</span><span class="chip">海关监管</span><span class="chip">跨境有组织犯罪</span><span class="chip">增值税欺诈</span><span class="chip">斯洛伐克</span><span class="chip">查扣</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22｜欧盟检察署12月22日通报，其卡托维兹办公室就涉嫌向波兰走私逾96吨制冷剂气体开展调查行动，与斯洛伐克方面正在办理的660万欧元海关与增值税欺诈案直接关联。上周执法人员在克拉科夫与热舒夫七处场所搜查，拘留一名嫌疑人，普热梅希尔海关税务部门查扣138只装有制冷剂的钢瓶、41只空瓶及电子设备、文件与现金。涉案货物市值逾180万欧元，被指脱离海关监管后非法投放欧盟市场，估算造成约54万欧元公共预算损失。调查同时涵盖涉嫌参与跨多个欧盟成员国活动的有组织犯罪集团；上游线索来自斯洛伐克一起虚报复出口案，涉案货物自中国进口后滞留欧盟市场销售，估算损失达六百六十万欧元。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22｜欧盟检察署12月22日于卢森堡发布新闻稿，通报其波兰卡托维兹办公室针对涉嫌走私超过96吨制冷剂气体的案件采取调查措施。该案与检察署斯洛伐克办公室正在办理的一起涉案金额660万欧元的海关与增值税欺诈案密切相关。上周，调查人员依据司法许可对克拉科夫与热舒夫两市七处相关场所实施搜查，这些场所关联两名自然人与两家在波兰注册的公司，行动中拘留一名嫌疑人；负责边境与内陆查缉的普热梅希尔喀尔巴阡海关税务办公室查扣138只装有制冷剂气体的钢瓶、41只空钢瓶，以及笔记本电脑、手机、账簿文件与现金。检方估算，涉案制冷剂市场价值超过180万欧元（约770万兹罗提），被怀疑先将货物非法移出海关监管，再未经申报投入欧盟内部市场流通，由此造成公共预算约54万欧元损失，其中关税约11.7万欧元、增值税约42.3万欧元。调查同时涵盖涉嫌参与跨多个欧盟成员国活动的有组织犯罪集团。波兰案件的上游线索来自斯洛伐克调查：该案涉及自中国进口的制冷剂被虚报为复出口至欧盟以外国家，实际却滞留欧盟境内销售，相关损失估计达660万欧元。欧盟检察署强调，所有涉案人员在波兰法院作出有罪判决前均享有无罪推定，案件由波兰司法机关与海关部门协同推进。此案显示欧盟外部边境海关监管与内部市场增值税稽核正通过跨国检察机制联动，针对受配额管制的氟化温室气体非法贸易形成闭环打击。</p></details>
+  <div class="meta">
+    <span>来源：<b>欧盟检察署</b></span>
+    <span>推荐理由：欧盟独立检察机构一手通报，揭示跨波兰与斯洛伐克的海关监管逃避与走私网络，兼具边境管控与跨国执法价值。</span>
+    <a href="https://www.eppo.europa.eu/media/news/poland-eppo-investigates-suspected-smuggling-more-96-tonnes-refrigerant-gases-2026-12-22_en" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-7">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://www.federalregister.gov/documents/2026/12/22/2026-26019/notice-of-order-continuing-requirement-for-attestation-by-all-persons-arriving-in-the-united-states" target="_blank" rel="noopener">美要求赴美航班人员签署未赴刚果（金）证明</a></h4>
+  </div>
+  <div class="title-en">Notice of Order Continuing Requirement for Attestation by All Persons Arriving in the United States From Any Foreign Country Via Transportation by Aircraft</div>
+  <div class="chips"><span class="chip">美国</span><span class="chip">联邦公报</span><span class="chip">入境证明</span><span class="chip">刚果（金）</span><span class="chip">航空口岸</span><span class="chip">疾病防控</span><span class="chip">边境管控</span><span class="chip">疫情监测</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-17、报道12-22｜美国疾病控制与预防中心12月17日签署、12月22日刊登于《联邦公报》的命令继续要求，所有自外国乘机抵达美国的人员须签署证明，声明过去二十一天内未到过刚果民主共和国。命令于12月18日生效，生效期延续至明年三月十八日，覆盖旅客、机组及货运航班相关人员；航空公司须核验并保存证明至少四十二天，个人作虚假声明可依美国法典第十八编第1001条被起诉。背景为该国本迪布焦病毒病疫情，截至十二月十五日已报告一万二千三百四十六例确诊，属进行中的入境卫生与边境管控措施。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-17、报道12-22｜美国《联邦公报》12月22日刊载美国疾病控制与预防中心签发的命令通知（编号2026-26019，91 FR 84662），继续维持针对所有自任何外国经航空运输抵达美国人员的旅行证明要求。该命令由疾控中心于12月17日签署，12月18日23时59分（美国东部时间）起生效，有效期延续至明年三月十八日同一时刻。依命令规定，无论是美国公民、永久居民还是外籍旅客，以及机组人员和货运航班相关人员，均须在登机或抵达环节签署书面证明，声明自己在过去二十一天内未曾到过刚果民主共和国；对未能按要求签署者，航空公司不得允许其登机或须依指引处置。承运航空公司负有核验义务，并须将签署完成的证明保存至少四十二天以备主管部门查验；个人如作出虚假陈述，可依据《美国法典》第十八编第1001条被追究刑事责任。疾控中心在说明中指出，措施依据为刚果民主共和国持续的本迪布焦病毒病疫情，截至12月15日当地已报告12346例确诊与6678例死亡，存在经国际航空口岸输入的公共卫生风险。该命令系对既有入境卫生要求的延续与更新，体现美国把公共卫生筛查嵌入航空边境查验流程的做法，对相关航线旅客、航空公司合规操作及西非与中非方向的人员流动形成持续约束。后续执行效果与是否调整适用范围，需关注疾控中心在公报上发布的后续通知。</p></details>
+  <div class="meta">
+    <span>来源：<b>美国联邦公报</b></span>
+    <span>推荐理由：美国官方公报发布的航空入境卫生证明延期命令，属进行中边境管控措施，规则明确、对航空口岸运行有直接影响。</span>
+    <a href="https://www.federalregister.gov/documents/2026/12/22/2026-26019/notice-of-order-continuing-requirement-for-attestation-by-all-persons-arriving-in-the-united-states" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-border_security" class="collapse-btn" data-collapse="sec-border_security">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-usa">
+  <summary>
+    <span class="sec-title">🗽 美国移民与边境管理</span>
+    <span class="sec-desc">DHS/CBP/ICE/USCIS 动态、国会立法、司法裁决、美墨边境态势</span>
+    <span class="sec-count">6 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-usa-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.federalregister.gov/public-inspection/2026-26175/determination-illegal-immigration-reform-and-immigrant-responsibility-act" target="_blank" rel="noopener">国土安全部送交边境设施豁免裁定</a></h4>
+  </div>
+  <div class="title-en">Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended</div>
+  <div class="chips"><span class="chip">国土安全部</span><span class="chip">边境设施</span><span class="chip">法律豁免</span><span class="chip">亚利桑那州</span><span class="chip">联邦公报</span><span class="chip">移民改革法</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22。美国国土安全部于美东时间12月22日上午将一份依据1996年《非法移民改革与移民责任法》第102条的裁定送交《联邦公报》公开检查，文号2026-26175，尚未正式刊登，定于次日刊登。直读原文可见，裁定涉及亚利桑那州图森区段163号至140号界碑之间的边境屏障与配套道路建设，拟豁免美国法典第25编第324条及联邦法规第25编第169部分等法律限制。DATES栏仍为占位符，明确写明自《联邦公报》刊登之日起生效，故只能表述为送交公开检查、定于次日刊登，不得视作已刊登或已生效。此举延续联邦政府在西南边境加快补齐物理屏障与巡逻通道的做法，其对部落土地审批程序及地方司法争议的影响需继续跟踪。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。美国国土安全部部长办公室于美东时间12月22日8时45分向《联邦公报》提交公开检查文件，文号2026-26175，共4页，标注的预定刊登日为次日，目前仍处于未刊登状态。文件标题为依据1996年《非法移民改革与移民责任法》（经修订）第102条作出的裁定。该条授权国土安全部部长在认定必要且符合公共利益时，可豁免阻碍边境屏障、道路及相关设施建设的现行法律要求。经核对公开检查版原文，本项目位于亚利桑那州图森区段，范围为163号至140号边境界碑之间，涉及边境设施及通行道路的修建与改善；明确列出的豁免对象包括美国法典第25编第324条以及联邦法规第25编第169部分，均与印第安部落土地使用许可相关。原文DATES栏保留「自《联邦公报》刊登之日起生效」的占位表述，页脚亦注明文件已归档、定于次日刊登，因此本条严格按「送交《联邦公报》公开检查、定于次日刊登」记录，不写「已刊登」，也不把公开检查等同于正式生效。从态势看，西南边境的物理屏障补建与相关行政豁免仍是联邦移民与边境管理的核心抓手；此类豁免裁定通常伴随部落权益、环境影响与土地审批方面的法律争议，后续正式刊登文本及可能引发的诉讼值得关注。</p></details>
+  <div class="meta">
+    <span>来源：<b>美国联邦公报</b></span>
+    <span>推荐理由：一手联邦公报文书，时间与文号经原文核验，明确区分送交公开检查与正式刊登，对边境建设政策具直接指标意义。</span>
+    <a href="https://www.federalregister.gov/public-inspection/2026-26175/determination-illegal-immigration-reform-and-immigrant-responsibility-act" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children" target="_blank" rel="noopener">司法部公布得州七人走私移民起诉书</a></h4>
+  </div>
+  <div class="title-en">7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers</div>
+  <div class="chips"><span class="chip">美国司法部</span><span class="chip">人口走私</span><span class="chip">得克萨斯州</span><span class="chip">未成年人</span><span class="chip">边境检查站</span><span class="chip">起诉书</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22。美国司法部于美东时间12月21日宣布，得克萨斯州西区联邦法院当日解封一份起诉书，指控七名被告合谋运输、藏匿并掩护非法移民躲避执法，受害人中包含未成年人。检方称，该走私网络自2026年5月至少持续至12月16日，将移民从拉雷多藏匿点送往圣安东尼奥再转运至美国内陆，累计实施或试图实施二十余次运输；嫌犯把人员藏在跑车后备箱内，再将车辆装上汽车运输拖车伪装成合法商品车货运，并安排望风车在35号州际公路拉雷多北侧边境巡逻检查站附近通报执法动态、指引通关车道，专挑车流高峰或换班时段过关。若定罪，每名被告最高可判十年监禁。案件由国土安全调查局与边境巡逻队等联合侦办，属国土安全特遣队行动；起诉书仅为指控，被告推定无罪。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-21、报道12-22。美国司法部发言人办公室于美东时间12月21日发布第26-1521号新闻稿，宣布得克萨斯州西区联邦地区法院当日解封一份针对七名被告的联邦起诉书。控罪为合谋运输、藏匿及掩护非法移民以躲避执法部门发现，具体案情显示该组织至少自2026年5月运作至12月16日，把非法移民（含未成年人）从拉雷多藏匿屋送往圣安东尼奥，再向美国内陆转运，累计实施或试图实施二十余次运输。起诉书披露的作案手法包括：将移民塞进跑车后备箱，把载人的跑车置于汽车运输平板拖车上，使整车外观看似合法的商品车运输；同时在拉雷多北侧35号州际公路边境巡逻检查站附近踩点，专挑车流高峰或巡逻人员换班时段通过，并派出望风车辆提前通报执法动向、建议走哪条检查车道。文中列举多起具体事件，包括8月17日两起拖车藏人、8月22日一辆车驾驶座与后排座之间脚踏板上藏匿一名14岁少年、9月26日拖车内四名移民中有三名未成年人，以及11月18日嫌疑人在高速追逐并穿越牧场铁丝网后弃车逃逸，警方在车内发现五名移民（含两名未成年人）。案件由国土安全调查局圣安东尼奥办事处牵头，联合边境巡逻队、海关与边境保护局国家定位中心及得州公共安全部门侦办，属国土安全特遣队行动与阿尔法联合特遣队支持范围。七名被告包括拉雷多居民与一名达拉斯居民，若被定罪每项合谋罪最高可处十年监禁；司法部同时强调起诉书仅为指控，被告在依法证明有罪前推定无罪。</p></details>
+  <div class="meta">
+    <span>来源：<b>美国司法部</b></span>
+    <span>推荐理由：司法部一手通报，事件发生与公布均在窗口内，含未成年人风险与边境走私手法细节，情报价值高。</span>
+    <a href="https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.justice.gov/opa/pr/12-tren-de-aragua-members-charged-racketeering-sex-trafficking-and-committing-over-25" target="_blank" rel="noopener">司法部指控十二名帮派成员涉走私移民</a></h4>
+  </div>
+  <div class="title-en">12 Tren de Aragua Members Charged with Racketeering, Sex Trafficking, and Committing Over 25 Robberies Across the United States Following Homeland Security Task Force Investigation</div>
+  <div class="chips"><span class="chip">美国司法部</span><span class="chip">跨国帮派</span><span class="chip">走私移民</span><span class="chip">敲诈勒索</span><span class="chip">国土安全特遣队</span><span class="chip">起诉书</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22。美国司法部于美东时间12月21日宣布，纽约南区联邦地区法院解封一份43项罪名的起诉书，指控12名非法入境的「阿拉瓜列车」帮派成员涉敲诈勒索共谋、抢劫共谋、跨州运输赃物共谋、性贩运共谋，以及为不道德目的合谋走私移民入境与枪支犯罪。检方称该团伙在2023年11月前后至2026年8月间在全美实施约28起抢劫或未遂抢劫，主要针对珠宝店、餐馆、酒吧等商业场所的经营者与顾客；约10名被告已在州或联邦羁押中，另有2人在逃。司法部长称被告均在前一届政府任内非法入境。该案由国土安全特遣队跨部门调查，体现联邦将跨国犯罪组织与非法移民执法合并打击的趋势。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-21、报道12-22。美国司法部于美东时间12月21日公布，纽约南区联邦地区法院解封了一份43项罪名的起诉书，起诉12名被认定为非法移民且属于「阿拉瓜列车」组织的成员。控罪涵盖敲诈勒索共谋、抢劫共谋、跨州运输赃物共谋、性贩运共谋、为不道德目的合谋走私移民入境以及枪支犯罪等。根据司法部披露，被告及其同伙在2023年11月前后至2026年8月前后，在全美多地实施约28起抢劫或试图抢劫，目标多为珠宝店、餐馆、酒吧及其他商业场所的经营者与顾客。司法部长在通报中称，这12名被告均在前一届政府任内非法入境，并强调国土安全特遣队正持续拆解跨国犯罪组织；目前约10名被告处于州或联邦羁押状态，另外2人仍在逃。起诉书还列明多项具体抢劫与枪支指控及各被告对应的最高刑期，其中多项涉暴力重罪可判最高终身监禁并附强制最低刑期。本案是国土安全特遣队机制的又一执法成果，也反映出美方将边境非法入境、帮派暴力与有组织经济犯罪纳入同一司法打击链条的政策取向。司法部按惯例注明，起诉书仅载指控，所有被告在被依法证明有罪前推定无罪，案件后续审理与在逃人员追捕仍需跟踪。</p></details>
+  <div class="meta">
+    <span>来源：<b>美国司法部</b></span>
+    <span>推荐理由：司法部一手起诉通报，涉及非法入境与移民走私共谋，反映跨国犯罪与移民执法联动趋势。</span>
+    <a href="https://www.justice.gov/opa/pr/12-tren-de-aragua-members-charged-racketeering-sex-trafficking-and-committing-over-25" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece" target="_blank" rel="noopener">西雅图法官令释放机场登机桥被捕女子</a></h4>
+  </div>
+  <div class="title-en">U.S. Judge orders release of woman arrested by ICE on the jet bridge at Seattle&#x27;s airport</div>
+  <div class="chips"><span class="chip">联邦法院</span><span class="chip">移民与海关执法局</span><span class="chip">人身保护令</span><span class="chip">正当程序</span><span class="chip">西雅图机场</span><span class="chip">释放</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22。西雅图西区联邦地区法官金伯莉·埃文森于12月21日批准一名25岁女子的人身保护令申请，命令移民与海关执法局释放被羁押的索菲娅·拉龙多·埃尔南德斯·梅希亚，律师证实她已于当晚从塔科马移民处理中心获释。她与父亲于11月21日在西塔国际机场登机桥被便衣执法人员带走，现场视频曾广泛传播，父亲上周已缴保释金获释。法官认定，执法局在无逮捕令、无事先通知与听证的情况下羁押逾一月，且移民法官以勾选表格拒绝保释却未说明理由，违反宪法第五修正案正当程序条款；并裁定除非出现紧急情形，不得在未举行听证、由政府证明其属潜逃风险或社区威胁前再次拘押。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-21、报道12-22。据美联社报道并由《印度教徒报》于北京时间12月22日刊发，美国华盛顿西区联邦地区法院法官金伯莉·埃文森于当地时间12月21日裁定，移民与海关执法局对索菲娅·拉龙多·埃尔南德斯·梅希亚（25岁）的羁押违反宪法正当程序，批准其人身保护令申请并命令立即释放；代理律师奥尔加·卡塔拉证实，她已于12月21日晚间从塔科马西北移民处理中心获释，得以在圣诞节前与家人团聚。母女与父亲里卡多·拉龙多·门多萨（56岁）于11月21日在西塔国际机场登机前往加州参加洗礼时，在阿拉斯加航空登机桥上被便衣、蒙面的执法人员带走，现场手机视频在社交媒体广泛传播；父亲上周经移民法官批准缴纳1.5万美元保释金获释，女儿的保释申请则被以涉嫌妨碍执法人员逮捕其父为由拒绝，执法局另指其向执法人员泼热咖啡，当事人予以否认。法庭记录显示，执法局承认逮捕时未持逮捕令，且是在羁押后才将其认定为不予准入；当事人提交带时间戳的收据证明咖啡购于被捕前一小时以上，且并未向执法人员投掷。法官在裁定中指出，无犯罪记录、持有效工作许可、移民案件待决却被无理由羁押的现象「太过常见」，尽管全国法院已作出数以千计认定此类做法违宪的裁定，此类案件仍在发生，政府执行移民法律亦必须遵守宪法。裁定同时禁止除非出现紧急情形，在未给予充分通知并举行听证、由政府以明确且令人信服的证据证明其属潜逃风险或社区威胁前再次拘押。当事人2015年抵美，系父亲庇护申请受益人，2016年获移民局书面告知可在庇护申请裁定前停留，2025年与美国公民结婚，丈夫提交的亲属移民请愿在羁押期间获批、为后续取得永久居民身份铺路，绿卡调整身份申请仍待审，刑事指控则仍待联邦检察官决定是否提起。</p></details>
+  <div class="meta">
+    <span>来源：<b>印度教徒报（转引美联社）</b></span>
+    <span>推荐理由：窗口内新裁决与实际释放结果，一手司法进展明确，涉及机场执法与正当程序争议，关注度高。</span>
+    <a href="https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.ice.gov/news/releases/ice-and-texas-comptroller-sign-historic-agreement-strengthen-employment-eligibility" target="_blank" rel="noopener">移民执法局与得州审计长签就业核验协议</a></h4>
+  </div>
+  <div class="title-en">ICE and Texas comptroller sign historic agreement to strengthen employment eligibility compliance</div>
+  <div class="chips"><span class="chip">移民与海关执法局</span><span class="chip">得克萨斯州</span><span class="chip">就业资格</span><span class="chip">工作场所执法</span><span class="chip">合作协议</span><span class="chip">I-9表</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-17、报道12-22。美国移民与海关执法局于美东时间12月21日发布通报（北京时间12月22日），代理局长戴维·文图雷拉与得克萨斯州审计长唐·赫芬斯于12月17日签署首个州级机构加入「政府与雇主移民合作协议」（IMAGE）的协议。该协议源于审计长对州审计长办公室合规情况的内部绩效审查，审查发现此前数届任期内联邦I-9就业资格表执行疑似存在系统性缺陷，审计长据此以正式举报线索形式致函国土安全部长与执法局，请求联邦审计得州所有政府机构与政府雇员的I-9合规情况。这是移民执法局首次与州级行政机关达成此类合作，标志工作场所移民合规核查由私营雇主向州政府部门延伸，为进行中的联邦与州协作提供新框架。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-17、报道12-22。美国移民与海关执法局于美东时间12月21日发布新闻稿（北京时间12月22日），公布代理局长戴维·J·文图雷拉与得克萨斯州审计长唐·赫芬斯于12月17日签署「政府与雇主移民合作协议」（IMAGE）协议，这是该局首次与州级政府机构签署此类协议。IMAGE项目原为联邦与私营雇主之间的自愿合作机制，旨在通过一个已知雇主与联邦执法部门之间的信息沟通与自查框架，提升联邦I-9就业资格核验表的合规水平、防范身份与就业文件欺诈。通报称，此次签约的直接背景是赫芬斯上任后对得州审计长办公室自身合规状况发起的内部绩效审查，审查认为在此前几届管理层的执行中存在明显的系统性缺陷，未能严格落实联邦I-9要求。赫芬斯在致文图雷拉及国土安全部长马克韦恩·马林的信中，将有关可能违反联邦I-9法的情况作为正式线索提交，并请求联邦动用资源对州政府机构及政府雇员的就业资格开展审计。协议签署后，双方将围绕联邦就业资格法律的执行、政府雇员与政府雇主的文件核验以及合规整改建立协作。该安排既反映得州州级行政机关主动向联邦移民执法开放合规审查，也显示工作场所移民执法正从传统私营雇主扩展至州政府部门，后续其他州是否跟进及具体审计结果值得观察。</p></details>
+  <div class="meta">
+    <span>来源：<b>美国移民与海关执法局</b></span>
+    <span>推荐理由：移民执法局一手通报，为首个州级IMAGE协议，属进行中的联邦与州就业资格合规协作新进展。</span>
+    <a href="https://www.ice.gov/news/releases/ice-and-texas-comptroller-sign-historic-agreement-strengthen-employment-eligibility" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://www.ice.gov/news/releases/illegal-alien-mexico-passes-away-tennessee" target="_blank" rel="noopener">移民执法局通报墨西哥籍被拘者死亡</a></h4>
+  </div>
+  <div class="title-en">Illegal alien from Mexico passes away in Tennessee</div>
+  <div class="chips"><span class="chip">移民与海关执法局</span><span class="chip">被拘押人员死亡</span><span class="chip">田纳西州</span><span class="chip">墨西哥籍</span><span class="chip">死因调查</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-18、报道12-22。美国移民与海关执法局新奥尔良外勤办公室于美东时间12月21日发布被拘押人员死亡通报（北京时间12月22日），称37岁墨西哥籍男子里卡多·罗哈斯-莫拉莱斯于12月18日在田纳西州诺克斯维尔田纳西大学医疗中心死亡，初步死因为高血压性脑出血，正式死因仍待进一步医学检验。通报称他于12月14日经287(g)联合执法行动被拘押并移交诺克斯县拘留设施等待遣返，12月17日设施医护发现其疑似癫痫发作后送医，12月18日由主治医生与近亲决定撤除生命支持。墨西哥方面已要求就此展开调查，事件仍在处理中。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-18、报道12-22。美国移民与海关执法局新奥尔良外勤办公室于美东时间12月21日发布死亡通知（北京时间12月22日），通报37岁墨西哥籍男子里卡多·罗哈斯-莫拉莱斯于12月18日在田纳西州诺克斯维尔的田纳西大学医疗中心去世。执法局称，初步医学判断死因为高血压性脑出血，正式死因需等待进一步医学检验完成。按通报时间线，当事人于12月14日在一项287(g)联合执法任务伙伴参与的执法行动中被拦查，因非法居留被捕并移交诺克斯县拘留设施，等待遣返程序处理；12月17日设施医护人员在例行观察中发现其出现明显癫痫症状，由救护车转送田纳西大学医疗中心；12月18日，现场主治医生与其近亲属共同作出撤除生命维持设备的决定，随后宣告死亡。执法局记录还显示，当事人曾于2007年2月与2016年11月两次因未经检查非法越境被边境巡逻队逮捕，两次均获自愿遣返并离境，其后再次入境的日期与地点不详。据12月22日相关媒体报道，墨西哥方面已就其在羁押期间死亡要求调查，人权与移民权益团体亦持续关注羁押医疗与死亡通报机制。该案属进行中的后续核查事项，最终死因认定、医疗记录复核与墨美双边交涉仍需跟踪，本条按官方通报如实表述，不对责任归属作预判。</p></details>
+  <div class="meta">
+    <span>来源：<b>美国移民与海关执法局</b></span>
+    <span>推荐理由：官方死亡通报与外交交涉仍在进行，具人权和羁押管理监测价值，但核心死亡事件早于窗口。</span>
+    <a href="https://www.ice.gov/news/releases/illegal-alien-mexico-passes-away-tennessee" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-usa" class="collapse-btn" data-collapse="sec-usa">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-eu">
+  <summary>
+    <span class="sec-title">🇪🇺 欧盟移民与边境管理</span>
+    <span class="sec-desc">欧盟委员会/Frontex/EUAA 动态、移民与庇护公约执行、申根区管控、成员国政策</span>
+    <span class="sec-count">6 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-eu-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://cyprus-mail.com/2026/12/22/irregular-migrant-arrivals-fall-30-as-cyprus-steps-up-schengen-preparations" target="_blank" rel="noopener">塞浦路斯公布非正常抵达较峰值降九成</a></h4>
+  </div>
+  <div class="title-en">Irregular migrant arrivals fall 30% as Cyprus steps up Schengen preparations</div>
+  <div class="chips"><span class="chip">塞浦路斯</span><span class="chip">非正常抵达</span><span class="chip">遣返</span><span class="chip">绿线</span><span class="chip">申根准备</span><span class="chip">打击走私</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22。塞浦路斯警察外国人及移民局12月22日举行年度通报会，公布2026年非正常抵达为1708人，较2025年的2444人下降约30%，较2022年的17434人下降逾90%；其中仅2人经海路抵达，1706人自绿线以北进入政府管制区。全年自愿与强制遣返合计9579人，其中自愿7044人、强制2535人，2022年至2026年累计遣返48376人；因非法居留被捕2709人，同比增约5%，另在12起走私案中逮捕16名嫌疑人。司法部长同时宣布将增补人员与技术装备以筹备加入申根区，移民局官员称正落实申根内部边界取消后的补偿性管控措施。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。塞浦路斯警察外国人及移民局在12月22日的新闻发布会上提交2026年度工作数据，司法与公共秩序部长科斯塔斯·菲蒂里斯出席。副局长佩特罗斯·泽尼乌通报，2026年非正常抵达共1708人，较2025年的2444人下降约30%，较2022年峰值17434人降幅超过90%；历年数字依次为2022年17434人、2023年10994人、2024年6109人、2025年2444人。年内仅2人经海路抵达，远低于2025年的152人和2024年的2859人，其余1706人系从绿线以北越入政府管制区。遣返方面，2026年共有9579人返回原籍国，其中自愿7044人、强制2535人，低于2025年的11500人；2022年至2026年累计遣返48376人，2024至2026年遣返数超出非正常抵达数20910人，警方称2024年为转折点。执法方面，全年因非法居留逮捕2709人，较2025年的2581人增加约5%；共记录12起移民走私案件、逮捕16名嫌疑人，并遣返17名涉嫌走私者，过去一周还与英国基地当局合作捣毁两个在基地范围内活动的走私网络。警方抽查中检出非法居留者的比例已由此前的4%至7%降至1%至1.5%。部长表示，为筹备加入申根区，将在人员招聘与技术装备采购上按需要推进；移民局官员称两座国际机场此前被欧盟边境管理局评估指出的警力配置缺口已补齐，并正加紧落实申根内部边界取消后的补偿性管控措施，包括升级接收中心与扩容拘留设施。</p></details>
+  <div class="meta">
+    <span>来源：<b>塞浦路斯邮报</b></span>
+    <span>推荐理由：成员国主管机关当日发布会数据，经多家当地媒体交叉印证，对东地中海航线态势有较高指示价值。</span>
+    <a href="https://cyprus-mail.com/2026/12/22/irregular-migrant-arrivals-fall-30-as-cyprus-steps-up-schengen-preparations" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-eu-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.yahoo.com/news/world/articles/another-body-found-off-italys-120040397.html" target="_blank" rel="noopener">兰佩杜萨沉船遇难人数升至二十人</a></h4>
+  </div>
+  <div class="title-en">Italy&#x27;s Lampedusa migrant shipwreck death toll rises to 20</div>
+  <div class="chips"><span class="chip">意大利</span><span class="chip">兰佩杜萨</span><span class="chip">沉船</span><span class="chip">搜救</span><span class="chip">地中海航线</span><span class="chip">遇难人数</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22。意大利海岸警卫队12月22日通报，搜救潜水员在兰佩杜萨岛附近海域找到一名6至8岁女童遗体，使上周移民船触礁事故的遇难人数由19人升至20人。事故发生在上周四夜间至周五凌晨，一艘自利比亚出发的橡皮艇在接近兰佩杜萨时撞上礁石；约32人在海上与岸上获救，此前周五至周六已寻获19具遗体，遇难者多为妇女和儿童。幸存者向当局表示仍有3人下落不明，其中一人渡海时落水、两人于触礁时失踪，搜救仍在继续。这是持续搜救行动出现的新进展。国际移民组织统计称，该航线今年死亡或失踪人数已超过1200人。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。路透社12月22日援引意大利海岸警卫队消息报道，潜水员当天在兰佩杜萨岛附近海域打捞起一名年龄约6至8岁女童的遗体，使上周发生的移民船触礁事故死亡人数由19人升至20人。海岸警卫队发言人说，事故发生在上周四夜间至周五凌晨，一艘从利比亚启航的橡皮艇在驶近兰佩杜萨时撞上礁石；事发后约32人在海上和岸上获救，周五至周六期间共寻获19具遗体，其中多数为妇女和儿童。幸存者向当局表示，仍有3人下落不明，其中一人在渡海途中落水、另两人在触礁时失踪，搜救与身份确认工作仍在持续。兰佩杜萨位于突尼斯、马耳他与西西里岛之间，地处中地中海移民航线要冲。国际移民组织统计显示，上周五这场灾难已使该航线今年死亡或失踪人数超过1200人，凸显这条航线的高致死风险。此前相关报道已记录事故造成14人、15人及19人遇难的不同阶段数字，本次为搜救持续推进后出现的新进展，故按进行中事件的最新节点予以收录，不去重复此前已采集的阶段性伤亡通报。</p></details>
+  <div class="meta">
+    <span>来源：<b>路透社（雅虎新闻刊载）</b></span>
+    <span>推荐理由：路透社报道意大利海岸警卫队当日新发现遗体，属持续搜救的明确新进展，中地中海风险指标性强。</span>
+    <a href="https://www.yahoo.com/news/world/articles/another-body-found-off-italys-120040397.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-eu-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.thehindu.com/news/international/nearly-4000-unaccompanied-minors-stranded-in-spains-ceuta-government-says/article71843625.ece" target="_blank" rel="noopener">西班牙称近四千无人陪伴未成年人滞留休达</a></h4>
+  </div>
+  <div class="title-en">Nearly 4,000 unaccompanied minors stranded in Spain&#x27;s Ceuta, government says</div>
+  <div class="chips"><span class="chip">西班牙</span><span class="chip">休达</span><span class="chip">无人陪伴未成年人</span><span class="chip">安置分流</span><span class="chip">遣返请求</span><span class="chip">人道主义</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22。西班牙看守领土政策部长安赫尔·维克托·托雷斯12月21日表示，今年7月至少8万名移民集中越境进入休达后，仍有近4000名无人陪伴未成年人滞留这座北非飞地，其他自治区不愿按2025年移民法改革承担接收义务，摩洛哥亦未回应遣返198人的请求。目前仅460人已转往本土，另有3152名成年人及随行未成年人在国家收容中心，警方工会估计还有数千人藏匿民宅或街头规避遣返。托雷斯呼吁人民党在上台后改变立场，称这已构成人道主义局面；摩洛哥内政部则称自8月2日起已有534名未成年人经围栏返回，其中400人为无人陪伴者。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-21、报道12-22。据《印度教徒报》北京时间12月22日上午刊发的报道，西班牙看守政府领土政策部长安赫尔·维克托·托雷斯于当地时间12月21日在马德里与拉巴特同步表态称，今年7月至少8万名移民集中越境进入休达之后，仍有近4000名无人陪伴未成年人留在这座北非飞地，安置与遣返均陷入停滞。托雷斯披露，依据2025年生效的西班牙移民法改革，各自治区有义务接收来自承压地区的无人陪伴未成年人，但目前仅460人已转往本土，由人民党执政的多数自治区以该事件属安全危机、应由中央政府承担责任为由抵制执行；同时，西班牙向摩洛哥提出的遣返另外198名未成年人的请求至今未获答复，他并指出过去十余年摩方对类似请求亦未积极回应，提醒新政府若不调整口径，这些孩子将继续滞留飞地，并称当前是「人道主义局面」。统计数据显示，除无人陪伴未成年人外，另有3152名成年人及随行未成年人留在休达国家收容中心；警方工会估计还有数千人藏匿于民宅或街头以规避强制遣返。摩洛哥内政部则称，自8月2日起已有534名未成年人经休达与菲尼德克之间的围栏返回摩洛哥，其中400人为无人陪伴者，且返回仍在持续。此事与12月21日西班牙宣布休达急性移民紧急状态结束属不同议题，焦点在未成年人保护与地方分担争议，后续新政府上台后的安置安排值得跟踪。</p></details>
+  <div class="meta">
+    <span>来源：<b>印度教徒报</b></span>
+    <span>推荐理由：政府高层当日就休达未成年人滞留与安置僵局发声，与已采的紧急状态结束条目属不同事件维度。</span>
+    <a href="https://www.thehindu.com/news/international/nearly-4000-unaccompanied-minors-stranded-in-spains-ceuta-government-says/article71843625.ece" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-eu-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://brusselssignal.eu/2026/12/eu-sanctions-regime-against-migrant-smugglers-starts-with-no-one-on-the-list/" target="_blank" rel="noopener">欧盟偷渡制裁生效五日仍无列名对象</a></h4>
+  </div>
+  <div class="title-en">EU sanctions regime against migrant smugglers starts with no one on the list</div>
+  <div class="chips"><span class="chip">欧盟理事会</span><span class="chip">偷渡制裁</span><span class="chip">名单空缺</span><span class="chip">一致同意</span><span class="chip">资产冻结</span><span class="chip">人口贩运</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22。布鲁塞尔信号12月21日报道，欧盟针对移民走私与人口贩运的制裁机制自12月16日生效五天后，名单上仍无任何个人或实体被列名。该框架由欧盟外长理事会12月14日通过、次日刊登于《欧盟官方公报》，覆盖源自欧盟境外的有组织移民走私（含伪造旅行证件）、人口贩运、毒品与轻武器活动，允许冻结资产、禁止入境或过境；但每一项列名均须理事会27国一致同意，且列名理由不予公开，洗钱仅作为考量因素而非独立列名罪目。个人列名有效期至2027年12月17日（除非续期），框架本身有效至2029年12月17日。此前已采集框架设立消息，本条追踪生效后名单仍空这一新进展。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-21、报道12-22。布鲁塞尔信号于12月21日（北京时间12月22日）报道，欧盟新设的移民走私与人口贩运制裁机制虽已于12月16日正式生效，但截至报道时尚无一名个人或一家实体被列入制裁名单。报道回顾，欧盟外交事务理事会于12月14日在欧盟外交与安全政策高级代表卡娅·卡拉斯主持下批准该法律框架，文本于次日刊登在《欧盟官方公报》，12月16日生效；机制覆盖源自欧盟境外、具普遍、系统或有组织性质并严重威胁欧盟安全的移民走私（含伪造旅行与身份证件）、人口贩运、毒品及轻武器活动，可冻结被列名者资金、禁止其进入或过境成员国，并禁止欧盟境内任何方向其提供资金。关键约束在于每一项列名均须由成员国或高级代表提案并获理事会27国一致同意；出于避免损害刑事侦查的考虑，列名理由不予公布；洗钱罪未列入可触发列名的罪目，仅作为考量因素。个人列名除非理事会决定续期，否则于2027年12月17日失效；框架本身有效至2029年12月17日。报道将其与英国先行机制对比指出，英国全球非正规移民与人口贩运制裁机制于2025年7月生效时即一次性列名20名个人与5家实体，而欧盟因一致同意门槛，首轮名单迟迟难产。该报道系对12月14日已记录之框架设立的后续进展追踪，核心新信息是生效五日后名单仍为空，反映欧盟在把制裁权力转化为实际执法工具上的内部协调难度。</p></details>
+  <div class="meta">
+    <span>来源：<b>布鲁塞尔信号</b></span>
+    <span>推荐理由：追踪已采制裁框架生效后的新进展（名单仍空与27国一致同意门槛），具政策落地监测价值。</span>
+    <a href="https://brusselssignal.eu/2026/12/eu-sanctions-regime-against-migrant-smugglers-starts-with-no-one-on-the-list/" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-eu-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation" target="_blank" rel="noopener">欧数据保护官就边境署修法提意见</a></h4>
+  </div>
+  <div class="title-en">EDPS publishes Opinion on proposed recast of the Frontex Regulation</div>
+  <div class="chips"><span class="chip">欧洲数据保护监督员</span><span class="chip">欧盟边境与海岸警卫局</span><span class="chip">条例修订</span><span class="chip">基本权利</span><span class="chip">数据保护</span><span class="chip">外部边界</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：欧盟独立数据保护监管机关欧洲数据保护监督员12月22日发布正式意见，就欧盟委员会《欧洲边境与海岸警卫局条例》修订提案作出评估。意见认可强化欧洲边境与海岸警卫局授权、提升其行动效能与保护欧盟外部边界能力的必要性，同时强调扩权必须配套清晰而完备的法律框架，提供充分的基本权利保障。该意见属欧盟立法审议中的独立咨询性评估，聚焦边境执法权力扩大与基本权利保护之间的平衡，不代表修订案已获通过，文本仍须经欧洲议会与理事会协商确定。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。欧洲数据保护监督员官网12月22日发布消息，宣布已就欧盟委员会提出的《欧洲边境与海岸警卫局条例》修订案（recast）发表意见。欧洲数据保护监督员是欧盟独立的数据保护监管机关，依欧盟条例在欧盟机构与机关立法提案审议中提供独立性意见，重点审查相关数据处理安排是否符合欧盟数据保护与基本权利规范。此次意见的核心判断有两层：其一，承认强化欧洲边境与海岸警卫局（即欧盟边境管理局）授权的现实需要，以确保其行动效能以及保护欧盟外部边界的能力；其二，明确主张更强大的授权必须伴随清晰、全面的法律框架，提供足以保护基本权利的保障，避免权限扩张缺乏明确边界与可问责机制。意见与当前欧盟围绕外部边界管理、遣返和边境机构职能扩大的立法讨论直接相关，是欧洲议会和欧盟理事会后续审议该修订案的重要参考文件之一。需要说明的是，监督员意见属于咨询性评估，并非具有约束力的裁决，也不代表修订案已获通过；立法文本仍须经欧洲议会与理事会协商确定。该发布正值欧盟同期推进边境与遣返制度数字化和机构强化的背景之下，体现欧盟内部在提升边境执法效率与守住基本权利底线之间的制度性平衡尝试。</p></details>
+  <div class="meta">
+    <span>来源：<b>欧洲数据保护监督员</b></span>
+    <span>推荐理由：欧盟独立数据保护监管机构当日就边境署扩权发布正式意见，为后续立法博弈提供权利保障参照。</span>
+    <a href="https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-eu-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026B06298" target="_blank" rel="noopener">欧盟公报公布边境署追加遣返预算</a></h4>
+  </div>
+  <div class="title-en">Statement of revenue and expenditure for the 2026 financial year – European Border and Coast Guard Agency (Frontex) – amending budget No 2</div>
+  <div class="chips"><span class="chip">欧盟官方公报</span><span class="chip">欧盟边境与海岸警卫局</span><span class="chip">修正预算</span><span class="chip">遣返活动</span><span class="chip">预算拨款</span><span class="chip">外部边界</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：《欧盟官方公报》C系列12月22日刊登欧洲边境与海岸警卫局2026年度第2号修正预算（文号C/2026/6298）。文件显示，该局年度收入与支出总额均由1205768071欧元增至1259313071欧元，净增53545000欧元；唯一变动科目为第3标题第2章「遣返活动」，由142722679欧元增至196267679欧元，对应第9标题第0章补贴与缴款同额增加，其余科目维持不变。该文件属机构内部预算报表而非新立法，但显示新增资源集中投向遣返业务。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。欧盟委员会法律数据库欧洲法规检索系统载明的《欧盟官方公报》C系列文件C/2026/6298，于2026年12月22日刊登，标题为「2026财政年度收支报表——欧洲边境与海岸警卫局——第2号修正预算」。报表以欧元列示，收入与支出两端保持平衡：总收入与总支出均由1205768071欧元上调53545000欧元，至1259313071欧元。收入端唯一增量来自第9标题第0章「补贴与缴款」，由1205768071欧元增至1259313071欧元；第9标题第1章「其他收入」与第9标题第4章「专项收入」仍记为备忘项。支出端唯一变动为第3标题「业务活动」下的第3 2章「遣返活动」，由142722679欧元增加53545000欧元至196267679欧元，带动第3标题合计由813695749欧元增至867240749欧元。其余科目均未调整，包括第1标题人员支出312894596欧元、第2标题其他行政支出79177726欧元，以及第3标题下的欧洲常备军302243154欧元、机构自有设备249660013欧元、数字化45463883欧元、基本权利活动2381092欧元、能力建设11026672欧元、信息与分析8418643欧元、横向业务支持35471006欧元、业务储备13500000欧元与欧洲旅行信息与授权系统2808607欧元；第4标题专款支出仍为备忘项。该公报文件系欧盟机构年度内部预算报表，并非新立法，但明确反映欧盟在2026年内把新增资源集中投向遣返业务，与同期外部边界管控和遣返政策强化的方向一致。</p></details>
+  <div class="meta">
+    <span>来源：<b>欧盟官方公报</b></span>
+    <span>推荐理由：官方公报一手预算文件，量化显示欧盟当年遣返支出获大幅追加，对边境管理资源投向有直接指示意义。</span>
+    <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026B06298" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-eu" class="collapse-btn" data-collapse="sec-eu">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-china_neighbors">
+  <summary>
+    <span class="sec-title">🧭 中国周边国家动态</span>
+    <span class="sec-desc">东南亚、南亚、中亚、东北亚国家移民管理与边境安全要闻</span>
+    <span class="sec-count">6 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-china_neighbors-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://english.news.cn/20261222/b5725f7a4ae24826ac93934c6a957e0c/c.html" target="_blank" rel="noopener">斯里兰卡严查旅游签证违规</a></h4>
+  </div>
+  <div class="title-en">Sri Lanka launches crackdown on illegal tourism businesses, visa violations</div>
+  <div class="chips"><span class="chip">斯里兰卡</span><span class="chip">旅游签证</span><span class="chip">联合执法</span><span class="chip">非法务工</span><span class="chip">导游监管</span><span class="chip">移民合规</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：斯里兰卡外交、劳务与旅游部12月22日宣布启动协调执法计划，针对外国人违反签证条件经营旅游相关业务及提供导游服务的行为展开查处。该计划依据本月早些时候总统旅游工作组会议决定实施，将通过联合检查识别未按规定注册或申领执照的经营主体，以及以旅游相关就业或商业活动违反签证条件的外国公民。主管部门表示，行动旨在加强监管、保护合法旅游企业与持证导游免受不公平竞争，并确保旅游与移民法律得到遵守。斯方预计2026年接待国际游客超过240万人次，高于2025年236万人次的历史纪录，客流增长与签证合规监管同步升温。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>新华社科伦坡12月22日电称，斯里兰卡外交、劳务与旅游部当天表示，已启动一项协调执法计划，重点查处外国人在旅游领域违反签证条件的经营与从业行为。消息说，该计划是为落实本月早些时候总统旅游工作组会议所作决定而实施，检查对象包括未按规定注册或申领执照的旅游商户，以及凭旅游签证或其他签证条件从事旅游相关就业、商业活动的外国公民。主管部门强调，联合检查旨在加强监管、维护合法经营者与持证导游的公平竞争环境，并督促遵守旅游及移民法规。报道指出，斯里兰卡旅游业增长强劲，2026年预计接待国际游客超过240万人次，将超过2025年236万人次的既有纪录。就治理逻辑而言，此轮行动把签证条件核验与行业准入监管结合，反映南亚旅游目的地在客流回升背景下对非法从业与签证滥用的执法趋严；报道未披露被查人数、具体处罚尺度、行动期限或已立案数量，后续执行情况仍待观察。从政策延续性看，总统旅游工作组此前的决定为部门协同执法提供了依据，而监管重点落在旅游经营资质与外国人从业资格两条线，对持证导游和合规商户构成直接保护。</p></details>
+  <div class="meta">
+    <span>来源：<b>新华社英文版</b></span>
+    <span>推荐理由：来源权威、时间与政策要素清晰，反映南亚旅游签证合规监管新动向，但与直接边境管控关联度中等。</span>
+    <a href="https://english.news.cn/20261222/b5725f7a4ae24826ac93934c6a957e0c/c.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece" target="_blank" rel="noopener">印度限制外国人及海外公民参议</a></h4>
+  </div>
+  <div class="title-en">Home Ministry bars foreigners/OCIs from taking part in anti-government protests</div>
+  <div class="chips"><span class="chip">印度</span><span class="chip">内政部</span><span class="chip">移民修正令</span><span class="chip">海外公民</span><span class="chip">非法移民</span><span class="chip">抗议限制</span><span class="chip">罚则</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22：印度内政部12月21日发布《2026年移民与外国人第二次修正令》，修订《2025年移民与外国人命令》，明文禁止在印外国公民及印度海外公民参加针对政府或其发展项目的抗议、示威、罢工或煽动活动。新规同时增设严格条款，禁止个人明知对方为非法移民仍予雇用或提供住所，并按每名非法移民处以5万卢比罚金。内政部指出，外国人按签证条件本不得参与政治活动，此次是将相关限制明确写入移民法令文本，并同步强化对非法就业与容留链条的追责；报道于12月22日见报，尚未披露执法细则。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>《印度教徒报》12月22日报道，印度内政部于12月21日通过政府通知发布《2026年移民与外国人第二次修正令》，对《2025年移民与外国人命令》作出修订。按通知内容，居留在印度的外国公民，包括印度海外公民，不得参加反对政府或政府发展项目的抗议、示威、罢工或煽动活动；虽然既有签证条件已禁止外国人从事政治活动，但相关限制此次被明确列入移民法令文本，使禁令从签证条款上升为移民命令的明文规定。通知还新增条款，禁止任何人明知对方为非法移民仍予以雇用或提供住宿，并设定每名非法移民5万卢比的罚金标准，形成按人头计算的处罚口径。报道所配图片为资料图，文中未列出该修正令的编号、执法细则或已据此采取的具体行动。该调整显示印度在移民管理中同时收紧政治活动边界与非法就业、容留链条的责任，对在印外籍人员、雇主及房屋提供者合规提出更高要求，后续执行口径与可能的司法审查值得持续跟踪。报道由新德里12月22日0时31分发布、14时05分更新，文中配图注明为资料照片。</p></details>
+  <div class="meta">
+    <span>来源：<b>印度教徒报</b></span>
+    <span>推荐理由：涉及具体法规名称与罚则，属南亚移民管理重要制度变化，原文细节可逐项核验。</span>
+    <a href="https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.ajupress.com/view/20261222083115775" target="_blank" rel="noopener">韩国自柬埔寨遣返四十六名嫌疑人</a></h4>
+  </div>
+  <div class="title-en">Korea repatriates 46 drug, scam suspects from Cambodia</div>
+  <div class="chips"><span class="chip">韩国</span><span class="chip">柬埔寨</span><span class="chip">引渡</span><span class="chip">遣返</span><span class="chip">网络诈骗</span><span class="chip">贩毒</span><span class="chip">跨国犯罪</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：韩国政府联合专案组12月22日表示，已从柬埔寨遣返46名涉嫌贩毒与网络诈骗的人员，其中38人经正式引渡程序移交、8人被遣返，正式引渡人数创单批纪录。人员于当地时间7时17分抵达仁川国际机场，包括一名65岁涉嫌在2019年至2022年间分六次走私贩运10.6公斤冰毒、并在柬埔寨服22年刑期间仍涉嫌向韩供货的头目，以及两名涉嫌以投资诈骗、恋爱诈骗和冒充政府机构骗取653名受害者合计1013亿韩元的诈骗网络头目。此次行动是历时一个月、自七国带回146名嫌疑人的专项收官，韩方将追查隐匿资金为受害者追损。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>韩国亚洲经济新闻社12月22日援引政府联合专案组消息称，46名涉贩毒与在线诈骗嫌疑人当天自柬埔寨被带回韩国，抵达仁川国际机场时间为7时17分；其中38人走正式引渡程序，为有记录以来单批最大规模，另外8人经遣返程序移交。被遣返者中有一名65岁嫌疑人，被控2019年至2022年分六批走私并分销10.6公斤甲基苯丙胺，据称在柬埔寨服22年刑期期间仍继续向韩国供货；同批还包括两家诈骗网络的疑似头目，被控通过投资骗局、恋爱骗局及冒充政府机构，从653名受害者处骗取合计1013亿韩元（约7500万美元）。专案组称，此次遣返是持续一个月、从七个国家带回146名嫌疑人的专项行动组成部分，规模为单次行动之最。韩方表示将调查嫌疑人境内外犯罪网络并追查隐匿资金，以向受害者追回损失。该案显示东南亚涉诈涉毒人员遣返与正式引渡并行推进，跨境执法协作正由单点抓捕转向链条追责。报道援引专案组说法称，正式引渡38人系有记录以来最大单批规模，后续调查将覆盖嫌疑人的境内与国际犯罪网络及隐匿收益。</p></details>
+  <div class="meta">
+    <span>来源：<b>韩国亚洲经济新闻社</b></span>
+    <span>推荐理由：数字、时间与案件细节完整，体现东南亚涉诈涉毒人员跨境遣返与引渡协作新进展。</span>
+    <a href="https://www.ajupress.com/view/20261222083115775" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.detik.com/bali/hukum-dan-kriminal/d-8809215/imigrasi-buleleng-deportasi-16-wna-setahun-terbanyak-asal-bangladesh" target="_blank" rel="noopener">印尼巴厘岛移民局年度遣返十六人</a></h4>
+  </div>
+  <div class="title-en">Imigrasi Buleleng Deportasi 16 WNA Setahun, Terbanyak Asal Bangladesh</div>
+  <div class="chips"><span class="chip">印尼</span><span class="chip">巴厘岛</span><span class="chip">移民局</span><span class="chip">遣返</span><span class="chip">逾期居留</span><span class="chip">入境禁令</span><span class="chip">巡查</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：印尼巴厘岛布勒伦二级移民局12月22日通报，2026年全年共遣返16名外国公民，其中孟加拉国籍5人最多，俄罗斯、澳大利亚与捷克各3人，法国2人。同期还拘留20名外国人并作出16项入境禁令决定。局长阿纳克·阿贡·格德·库苏马·普特拉表示，滥用居留许可是最常见违规情形，逾期居留占26%、扰乱公共秩序占7.7%；该局管辖布勒伦、杰姆布拉纳与卡朗阿森三县，全年实施315次移民巡查，并同外国人监督小组开展联合行动与5场登记宣导。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>印尼Detik新闻网巴厘频道12月22日报道，布勒伦二级移民局负责人阿纳克·阿贡·格德·库苏马·普特拉当天向媒体公布2026年度执法数据：全年遣返16名外国公民，其中孟加拉国公民5人，为被遣返人数最多的国籍；俄罗斯、澳大利亚、捷克公民各3人，法国公民2人。同期，该局在移民局办公室或移民拘留所拘留20名外国人，并对16人实施禁止入境的行政措施。就违规类型而言，滥用居留许可最为多见，报道同时列出逾期居留占26%、扰乱公共秩序占7.7%。库苏马说，该局管辖布勒伦、杰姆布拉纳与卡朗阿森三县，全年共开展315次移民监督活动，并联合外国人监督小组开展行动，另有5场外国人登记报告制度宣导。报道未说明被遣返者离境的具体日期与执行方式，但年度数据反映出印尼旅游重点地区对签证与居留合规的常态化监管，也显示南亚籍人员在遣返对象中占比最高。库苏马强调，该局将加大对外国人居留与活动情况的监督力度，并与外国人监督小组保持联合巡查，同时持续开展外国人登记报告制度宣导。</p></details>
+  <div class="meta">
+    <span>来源：<b>印尼Detik新闻网巴厘频道</b></span>
+    <span>推荐理由：地方移民执法年度数据详实、来源为当地媒体一手采访，可作东南亚签证合规治理样本。</span>
+    <a href="https://www.detik.com/bali/hukum-dan-kriminal/d-8809215/imigrasi-buleleng-deportasi-16-wna-setahun-terbanyak-asal-bangladesh" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.bernama.com/en/crime_courts/news.php?id=2650766" target="_blank" rel="noopener">马来西亚查处冒用身份证非法务工</a></h4>
+  </div>
+  <div class="title-en">Two Indonesian Women Held For Using Others&#x27; MyKad To Secure Factory Jobs</div>
+  <div class="chips"><span class="chip">马来西亚</span><span class="chip">纳米行动</span><span class="chip">非法移民</span><span class="chip">身份证冒用</span><span class="chip">芯片厂</span><span class="chip">突检</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22：马来西亚国民登记局12月21日晚会同移民局与半岛劳工局，在吉隆坡武吉加里尔一家芯片制造厂开展「纳米行动」联合突检，共核查142人，其中69名疑似无证移民移交移民局，两名46岁与47岁印尼女性因涉嫌使用他人身份证复印件求职被扣查。执法处处长马扎德·阿卜杜勒·阿齐兹说，行动经一个月情报摸排、约20时30分开始并于次日约1时结束；47岁女子承认花200林吉特购买假身份证，案件依1990年国民登记条例相关条款调查，最高可处三年监禁或罚款。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>马来西亚国家通讯社12月22日报道，国民登记局执法处处长马扎德·阿卜杜勒·阿齐兹在行动后的记者会上表示，国民登记局会同移民局与半岛劳工局，于12月21日晚约20时30分在武吉加里尔一家芯片制造厂实施「纳米行动」联合突检，行动历时约四个半小时、至次日约1时结束，此前已开展一个月情报工作。此次共核查142人，69名疑似无证移民被移交移民局进一步处理，另有两名分别46岁和47岁的印尼女性因涉嫌持他人身份证复印件应聘并被录用而被国民登记局扣留协助调查。初步调查显示，47岁女子承认经由一名疑似中介的熟人取得伪造身份证，支付200林吉特，并自去年起在该厂工作。案件依据1990年国民登记条例（2007年修订）第25条第1款第e项调查，定罪后最高可判处三年监禁、罚款或两者并罚。报道未披露另一名女子的供述细节，事件显示制造业外籍用工身份核验仍是马来西亚执法重点。马扎德在记者会上区分了两类处理路径：69名疑似无证移民移交移民局作后续处置，两名涉冒用证件的女子则由国民登记局扣留协助调查。</p></details>
+  <div class="meta">
+    <span>来源：<b>马来西亚国家通讯社</b></span>
+    <span>推荐理由：执法部门发布会一手信息、数字与法条清晰，反映东南亚制造业外籍劳工身份核验重点。</span>
+    <a href="https://www.bernama.com/en/crime_courts/news.php?id=2650766" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://en.prothomalo.com/bangladesh/local-news/u1hucki06o" target="_blank" rel="noopener">孟加拉国边防就无人机越境向印抗议</a></h4>
+  </div>
+  <div class="title-en">Indian drone enters Bangladesh&#x27;s airspace along Darshana border, BGB opens fire</div>
+  <div class="chips"><span class="chip">孟加拉国</span><span class="chip">印度</span><span class="chip">边境无人机</span><span class="chip">边防部队</span><span class="chip">旗帜会议</span><span class="chip">领空越境</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21、报道12-22：孟加拉国边防部队12月21日20时40分至45分许，在朱阿丹加县达尔沙纳约纳加尔国际移民检查站附近，向一架自印度方向越境的无人机开火三枪，无人机随即折返印方。第6边防营指挥官纳兹穆尔·哈桑中校12月22日约13时45分向媒体证实，无人机在77号主界碑附近短暂进入孟加拉国领空；孟方已向印度边境安全部队提出正式抗议，并致函请求举行连级指挥官旗帜会议，同时加强边境各点警戒与巡逻。报道配发边防巡逻照片（图源标注为孟加拉国边防部队），无人机型号与飞行目的尚未获说明。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>孟加拉国Prothom Alo报12月22日更新报道说，事件发生在12月21日20时40分至45分之间，地点为朱阿丹加县达尔沙纳的约纳加尔国际移民检查站一带。孟加拉国边防部队第6营指挥官兼主任纳兹穆尔·哈桑中校12月22日约13时45分向该报表示，这架来自印度方向的无人机在77号主界碑附近短暂越入孟加拉国领空，边防人员随即发射三发子弹，无人机迅速返回印度一侧。他说，孟方已正式通报印度边境安全部队并致函要求举行连级指挥官旗帜会议，同时命令边境各点加强警戒与巡逻。报道配发的边防巡逻图片来源标注为孟加拉国边防部队，图说所称无人机越境日期为12月22日，与正文所述12月21日晚间存在出入。截至发稿，报道未提及印方对此次事件的回应，也未说明无人机型号与飞行目的；后续旗帜会议的协调结果将影响两国边境一线管控节奏。报道以边防人员在达尔沙纳边境巡逻的现场照片配发，图片来源标注为孟加拉国边防部队；文中同时强调，开火后边境各点警戒与巡逻已有所加强，印方则尚未就此次事件公开发表回应。</p></details>
+  <div class="meta">
+    <span>来源：<b>孟加拉国Prothom Alo报</b></span>
+    <span>推荐理由：事件与报道时间明确、边防指挥官具名证实，属南亚边境安全即时动态，但细节为单一来源。</span>
+    <a href="https://en.prothomalo.com/bangladesh/local-news/u1hucki06o" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-china_neighbors" class="collapse-btn" data-collapse="sec-china_neighbors">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-global_south">
+  <summary>
+    <span class="sec-title">🌏 全球南方国家动态</span>
+    <span class="sec-desc">拉美、非洲、中东等地区移民治理与边境管理动态</span>
+    <span class="sec-count">5 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-global_south-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting" target="_blank" rel="noopener">肯尼亚要求埃塞难民腾出学校避难所</a></h4>
+  </div>
+  <div class="title-en">Ethiopian refugees fleeing fighting told to leave school shelters in Kenya</div>
+  <div class="chips"><span class="chip">肯尼亚</span><span class="chip">埃塞俄比亚</span><span class="chip">难民</span><span class="chip">学校避难所</span><span class="chip">莫亚莱</span><span class="chip">自愿返乡</span><span class="chip">安置</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：肯尼亚马萨比特郡专员斯坦利·卡曼德12月22日经《卫报》披露，政府要求避入莫亚莱各学校的埃塞俄比亚难民腾出校舍，以便翻修并在1月4日复课；郡专员此前通报给予10天期限，不愿在年底前自愿返乡者可选择迁往肯尼亚境内两处既有难民营，融入当地社区者仍可获得人道援助。自10月埃塞南部博拉纳与加雷社区冲突爆发以来，逾6万名埃塞俄比亚人越境进入肯尼亚，部分栖身于包括学校在内的七处保护点，联合国难民署已识别约759名无人陪伴及失散儿童；联合国人道协调厅数据显示，冲突还在肯尼亚造成9人死亡、27人受伤，多数受访难民因担心战火重燃而不愿返乡。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>《卫报》12月22日刊发驻莫亚莱与内罗毕记者联合报道，马萨比特郡专员斯坦利·卡曼德此前在莫亚莱通报，政府给予栖身学校的难民10天时间返回或另行安置，以便开展修缮、确保学习者1月4日复课；他随后向该报表示，营地内流离失所者获准在年底前自愿返回埃塞俄比亚，不愿返乡者可选择迁往肯尼亚其他地区两处已建成的难民营，融入当地社区的难民仍可继续获得人道援助。报道说，10月埃塞俄比亚南部博拉纳与加雷两族因边界与资源争议爆发冲突，超过6万人逃入肯尼亚，七处保护点收容部分人员；难民署在莫亚莱七处流离失所点识别出约759名无人陪伴及与家人失散儿童。联合国人道协调厅数据显示，冲突还在肯尼亚造成9人死亡、27人受伤。报道回溯说，冲突于10月18日因索马里州在争议化的莫亚莱埃塞一侧开设行政办公室并升州旗而引爆，11月17日与23日两次停火均未能稳固；肯尼亚一侧的流离失所者中，30岁女性哈比巴·登格说「我们宁愿在难民营里挨饿求生，也不愿回去死在家乡的枪口下」。校舍腾退与复课安排之间的时间压力成为突出难题。</p></details>
+  <div class="meta">
+    <span>来源：<b>卫报</b></span>
+    <span>推荐理由：一手采访与多组可核验数字兼备，呈现东非跨境流离与校舍腾退的民生风险。</span>
+    <a href="https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_south-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.yahoo.com/news/us/articles/bad-film-latin-americans-deported-033451204.html" target="_blank" rel="noopener">拉美被遣送者滞留中非共和国</a></h4>
+  </div>
+  <div class="title-en">&#x27;Like a bad film&#x27;: Latin Americans deported by Trump to the CAR rage at plight</div>
+  <div class="chips"><span class="chip">中非共和国</span><span class="chip">第三国遣返</span><span class="chip">古巴籍</span><span class="chip">拉美移民</span><span class="chip">移民组织</span><span class="chip">安置困境</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：法新社12月22日刊发调查报道，披露美国依第三国遣返安排送往中非共和国的拉美籍移民处境。报道称，自6月底以来已有逾200名被美国拘留并遣送的非美籍人员抵达中非，人数居非洲各国之首；10月23日与12月4日最近两班抵达班吉的航班中多人来自古巴。受访者称被安置在守卫看管的住所内，缺乏证件、行动受限，12月初一处住所火灾致至少4人受伤；国际移民组织在首批人员抵达前获美方8500万美元资金，中非外长仅称合作属「双边合作」，受访者还反映盗窃与索贿风险，美国国务院本身亦警示中非存在恐怖主义、绑架与地雷危险。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>法新社12月22日发布对中非共和国班吉的实地采访，报道由雅虎新闻全文转发。40岁古巴籍受访者亚里斯莱迪斯·托斯卡诺·戈麦斯2021年入境美国，因文件不全被拘，后因交通检查发现自2025年起已有遣返令；她称10月23日被手脚捆绑强行送上飞机，抵班吉时除手机外一无所有，并与留在古巴的13岁女儿保持联系。美国移民律师阿尔玛·戴维说，10月23日与12月4日两班抵达班吉的航班上有多名古巴公民；44岁古巴人埃里克·冈萨雷斯·佩尼亚称自己早上班时被移民执法部门逮捕，与妻子和六岁孩子分离。报道援引「第三国遣返观察」监测项目称，国际移民组织在首批被遣送者抵达前不久获得美国8500万美元用于中非活动；国际移民组织回应称每日在场并提供个体筛查与咨询，但受访者表示接触有限。中非外长西尔维·巴伊波-特蒙仅称此事属「双边合作」。12月初一处安置住所火灾致至少4人受伤，当地盗窃与索贿投诉亦有出现。报道并回顾，法新社7月调查曾披露华盛顿以援助和签证限制施压非洲等第三国接收被遣送者；受访者中有人患糖尿病与高血压，担忧当地缺药，且因无护照、无资金、不懂当地语言而难以离开中非。</p></details>
+  <div class="meta">
+    <span>来源：<b>法新社</b></span>
+    <span>推荐理由：法新社实地调查含新增航班、火灾与资金细节，属第三国遣返政策的持续追踪报道。</span>
+    <a href="https://www.yahoo.com/news/us/articles/bad-film-latin-americans-deported-033451204.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_south-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://thenewsintel.com/niger-arab-community-faces-mass-expulsion" target="_blank" rel="noopener">人权观察指尼日尔大规模驱逐马哈米德人</a></h4>
+  </div>
+  <div class="title-en">Niger: Arab Community Faces Mass Expulsion</div>
+  <div class="chips"><span class="chip">尼日尔</span><span class="chip">马哈米德阿拉伯人</span><span class="chip">集体驱逐</span><span class="chip">证件没收</span><span class="chip">无国籍风险</span><span class="chip">人权观察</span><span class="chip">萨赫勒</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：人权观察与萨赫尔观察站12月22日在内罗毕联合发布调查，指尼日尔军方自4月起对马哈米德阿拉伯游牧社群实施歧视性措施，并已开始非法集体驱逐，要求立即停止。报告称，当局关闭学校与水井、撤回国家医疗与身份证件，11月中旬限令12月31日前离境，已迫使至多1.4万人逃往尼日利亚和乍得；调查于11月17日至12月13日远程访谈40人，12月15日致函总统特别顾问未获回应。报告援引《非洲人权和民族权宪章》第12条第5款禁止集体驱逐的规定，警告任意剥夺国籍与无国籍风险。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。人权观察与萨赫尔观察站联合发表的声明（由新闻情报网全文刊载）称，尼日尔军方已开始对东南部的马哈米德阿拉伯游牧社群实施非法集体驱逐。报告按时间线还原：4月16日，内政部长通过广播指令迪法与津德尔两省省长识别马哈米德人、安排其「遣返原籍国」并收回身份证件；10月7日又指令关闭「专供」该群体的学校和水井、调走教师、停止国家资助医疗并暂停或撤销民事身份文件。受访社群成员称，此后数十所学校关闭、数十处供水设施受损或停用，至多2000张身份证被没收；11月18日起，25名部落酋长提出两项申诉，指控措施违反尼日尔重建宪章与国际人权条约。11月14日至21日，两省当局向社群代表传达12月31日前离境的最后期限；内政部秘书长12月1日称该群体构成「日益增长的国家安全关切」，指责其非法占地、加剧资源压力、证件造假及与博科圣地和伊斯兰国西非省有关联，社群方面否认集体归罪。人权观察于11月17日至12月13日远程访谈40人，包括25名马哈米德社群成员和15名尼日尔人权捍卫者、记者、律师、学者及国际记者与援助人员，12月15日致函总统特别顾问未获回复。声明指出，尼日尔已批准《非洲人权和民族权宪章》与《公民权利和政治权利国际公约》，前者第12条第5款明文禁止针对民族、种族、族裔或宗教群体的集体驱逐，国籍存疑者须逐案审查并防止无国籍；非洲人权和民族权委员会11月25日已呼吁暂停集体或歧视性移除措施。人权观察萨赫勒高级研究员伊拉里亚·阿莱格罗齐与萨赫尔观察站主席宾塔·西迪贝·加斯孔均要求尊重基本权利、暂停集体驱逐并保障正当程序。</p></details>
+  <div class="meta">
+    <span>来源：<b>人权观察（新闻情报网刊载）</b></span>
+    <span>推荐理由：一手远程访谈与官方广播指令时间线完整，对萨赫勒集体驱逐及无国籍风险具高指标价值。</span>
+    <a href="https://thenewsintel.com/niger-arab-community-faces-mass-expulsion" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_south-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.thestar.com.my/news/world/2026/12/22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame" target="_blank" rel="noopener">也门萨那流离失所者营地遇袭十七死</a></h4>
+  </div>
+  <div class="title-en">Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame</div>
+  <div class="chips"><span class="chip">也门</span><span class="chip">萨那</span><span class="chip">流离失所者营地</span><span class="chip">平民伤亡</span><span class="chip">胡塞武装</span><span class="chip">沙特</span><span class="chip">归属争议</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：路透社12月22日报道，也门胡塞武装控制的萨那市班尼哈里斯区一处收容贫困家庭的阿赫法德·比拉勒营地当天遇袭，胡塞方面卫生部门经萨巴通讯社通报至少17人死亡、30人受伤，妇女和儿童在伤亡者之列，死亡人数预计上升。胡塞方面指责沙特发动空袭；也门国际公认的沙特支持政府军发言人马吉德·阿卜杜拉·努扎伊利称，政府军监测到胡塞从扎马尔省发射一枚弹道导弹并落入班尼哈里斯区。路透社表示无法独立核实袭击来源。当地媒体当天另报出13死18伤、18死34伤等不同阶段性数字，伤亡统计仍在更新。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。路透社12月22日自萨那发出报道，援引胡塞武装控制的萨巴通讯社引述胡塞方面卫生部门的通报称，萨那市郊班尼哈里斯区一处名为阿赫法德·比拉勒、收容贫困家庭的营地当天遭到袭击，至少17人死亡、30人受伤，妇女和儿童在伤亡者之列；由于伤情严重且搜救与身份辨认仍在进行，卫生部门预计死亡人数将进一步上升。胡塞方面将袭击归咎于沙特，称系「沙特敌人」实施空袭；也门国际公认、受沙特支持的政府军发言人马吉德·阿卜杜拉·努扎伊利则在社交平台表示，政府军探测到胡塞武装从扎马尔省发射一枚弹道导弹，该导弹坠落在班尼哈里斯区，并指责胡塞将导弹发射装置部署在人口密集区及周边、把武器与无人机储存在居民区；胡塞方面否认相关指控。路透社称，已通过胡塞旗下马西拉电视台发布的影像核实班尼哈里斯区马杰利医院的位置，画面显示包括儿童在内的人员死伤，但无法独立核实这次袭击的来源。沙特国际传播中心未立即回应置评请求。值得注意的是，新华社当天早些时候援引胡塞卫生部门官员称该营地遭袭致13名平民死亡、18人受伤，胡塞控制的马西拉电视台则报称萨那空袭共致至少18人死亡、34人受伤，其中营地至少17人死亡、30人受伤；各方统计口径存在差异，需以后续核实为准。此次事件发生在沙特与胡塞武装互袭升级的背景下，直接击中流离失所者营地，凸显也门境内流离失所人群面临的高风险。</p></details>
+  <div class="meta">
+    <span>来源：<b>路透社（星报转载）</b></span>
+    <span>推荐理由：当日发生在流离失所者营地的重大伤亡事件，归属说法相左且数字仍变动，具持续跟踪价值。</span>
+    <a href="https://www.thestar.com.my/news/world/2026/12/22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_south-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.nrc.no/news/2026/yemen-ngos-call-for-urgent-action-to-protect-civilians-as-casualties-reach-highest-levels-in-9-years" target="_blank" rel="noopener">十八家援救组织促保护也门平民</a></h4>
+  </div>
+  <div class="title-en">Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years</div>
+  <div class="chips"><span class="chip">也门</span><span class="chip">平民伤亡</span><span class="chip">挪威难民理事会</span><span class="chip">联合声明</span><span class="chip">台儿兹</span><span class="chip">人道准入</span><span class="chip">国际人道法</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22：挪威难民理事会等18家国际人道与和平建设组织12月22日发表联合声明，援引平民影响监测项目数据指出，也门2026年11月有1117名平民死伤（373人死亡、744人受伤），为2018年启动监测以来单月最高，较2026年月均水平高247%；12月3日至9日又有379名平民死伤，含79名儿童，为2022年1月以来最高周数，同期影响民用基础设施的事件由32起升至58起。1月至11月累计3546名平民死伤，为2018年以来第二高年度数字。声明敦促各方遵守国际人道法、保障人道救援畅通，并关注塔伊兹战事引发的燃料与粮价飙升。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。挪威难民理事会12月22日发布由18家机构共同签署的联合声明，标题为「也门：平民伤亡升至九年来最高水平，各组织呼吁紧急行动保护平民」。声明援引平民影响监测项目统计称，2026年11月也门共记录1117名平民死伤，其中373人死亡、744人受伤，为该机制自2018年开始监测以来单月最高，比2026年月均值高247%；12月3日至9日一周内又有379名平民死伤，包括79名儿童，较前一周增加61%，为2022年1月以来最高周记录；同期影响民用基础设施的事件由32起增至58起。1月至11月累计3546名平民死伤，尚未计入12月，已是2018年以来第二高年度数字。声明强调上述数字只反映部分伤害：燃料短缺导致停电，中断医院诊疗并使整片街区断水，依赖保温箱的新生儿尤其危险；道路遭战事阻断后，前往医院可能耗时数小时，而同一条道路也是食品、燃料和药品进入社区的命脉。塔伊兹周边战斗限制通行并扰乱供应，一家监测当地价格的人道组织发现，2026年9月9日至12月13日汽油价格上涨270%、液化气上涨300%、面粉价格翻倍。签署方包括挪威难民理事会、丹麦难民理事会、国际救援委员会、乐施会、关怀国际、波兰人道行动等18家机构。声明呼吁冲突各方遵守国际人道法的区分原则与预防义务，特别保护妇女、儿童和医务人员，允许并便利中立人道救援迅速无障碍通行，及时公正调查涉嫌违法行为，并促请国际社会加大外交降级努力、捐助方维持灵活资金。</p></details>
+  <div class="meta">
+    <span>来源：<b>挪威难民理事会</b></span>
+    <span>推荐理由：18家机构联合援引多年监测数据，量化呈现也门冲突对平民与流离失所群体的累积冲击。</span>
+    <a href="https://www.nrc.no/news/2026/yemen-ngos-call-for-urgent-action-to-protect-civilians-as-casualties-reach-highest-levels-in-9-years" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-global_south" class="collapse-btn" data-collapse="sec-global_south">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-tech">
+  <summary>
+    <span class="sec-title">🤖 移民与边境技术</span>
+    <span class="sec-desc">生物识别、智慧边境、AI 审查、电子签证、边境监控技术应用与争议</span>
+    <span class="sec-count">7 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-tech-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.aol.co.uk/articles/heathrow-rolls-contactless-e-gate-130029000.html" target="_blank" rel="noopener">希思罗机场四航站楼启用免刷证通关</a></h4>
+  </div>
+  <div class="title-en">Heathrow rolls out contactless e-gate tech across whole airport to cut queues</div>
+  <div class="chips"><span class="chip">希思罗机场</span><span class="chip">无接触电子闸机</span><span class="chip">人脸比对</span><span class="chip">边境部队</span><span class="chip">入境查验</span><span class="chip">电子旅行授权</span><span class="chip">英国机场</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22。希思罗机场12月22日确认，无接触式电子闸机已覆盖全部四个航站楼，符合资格的入境旅客无须再把护照放上阅读器，由边境部队以人脸比对核验身份，供内政部核对移民、旅行及护照信息。机场称测试显示该闸机较传统电子闸机最快可提速25%。英国政府12月18日更新的指引显示，希思罗为当时提供该服务的12座英国机场之一，伦敦城市机场与卢顿机场于12月11日加入。旅客仍须随身携带有效护照，核验失败时须放上护照或转人工柜台；爱尔兰公民及已登记旅客会员目前不能使用无接触版本。适用对象包括英国、欧盟成员国及澳大利亚、加拿大、日本、新加坡、韩国、美国等11国公民，其余11座英国机场已提供该服务，斯坦斯特德预计2027年启用。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。据伦敦标准晚报12月22日报道，希思罗机场完成无接触式电子护照闸机在四个航站楼的全面部署，成为圣诞出行高峰前英国边境数字化的重要一步。系统通过人脸比对确认旅客身份，供内政部核对移民、旅行及护照记录，机场测试结果显示较需将护照置于扫描器的传统闸机最快快25%，但这一数字为测试结果，并非对每位旅客的承诺。英国政府12月18日更新的指引将希思罗列入12座提供无接触电子闸机的机场，更新记录显示希思罗、伦敦城市及卢顿于12月11日加入；其余为布里斯托尔、伯明翰、卡迪夫、东米德兰兹、爱丁堡、盖特威克、格拉斯哥、曼彻斯特和纽卡斯尔，斯坦斯特德预计2027年前后启用。可使用人群包括英国、欧盟成员国以及澳大利亚、加拿大、冰岛、日本、列支敦士登、新西兰、挪威、新加坡、韩国、瑞士和美国公民；爱尔兰公民与登记旅客会员暂不能走无接触通道。希思罗边境部队关系经理乔·伯利称该部署体现了机场与边境部队在边境转型计划下的协作。无接触仅省去常规放证步骤，旅客仍须持有效护照，非英国及爱尔兰公民仍需满足电子旅行授权、电子签证或豁免数字记录等入境条件，识别失败则转回放证核验或人工柜台。该机制与欧盟针对非欧盟旅客的出境系统相互独立。</p></details>
+  <div class="meta">
+    <span>来源：<b>伦敦标准晚报</b></span>
+    <span>推荐理由：英国最大航空枢纽完成四航站楼全覆盖，人脸比对免刷证通关进入规模化应用，兼具时效性与实务参考价值。</span>
+    <a href="https://www.aol.co.uk/articles/heathrow-rolls-contactless-e-gate-130029000.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.chinanews.com/aseaninfo/2026/12-22/10753141.shtml" target="_blank" rel="noopener">爱店口岸智能查验助生鲜货运提速</a></h4>
+  </div>
+  <div class="title-en">Guangxi Aidian border inspection station smart clearance boosts trade value past 200 billion yuan</div>
+  <div class="chips"><span class="chip">爱店口岸</span><span class="chip">快捷通系统</span><span class="chip">人脸识别</span><span class="chip">指纹核验</span><span class="chip">智能查验</span><span class="chip">越南陆路</span><span class="chip">生鲜冷链</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22。广西爱店出入境边防检查站12月22日提供信息显示，截至12月21日，今年爱店口岸出入境车辆17.2万辆次、同比增长3.3%，出入境人员49.5万人次，进出口货值突破2000亿元、同比增长40%以上，已超去年全年总量。该站今年1月启用的「快捷通」智能查验系统，让备案货车司机经扫描证件、识别人脸、按压指纹后十几秒即可完成查验，此前单车人工验放需3至5分钟；经测算，榴莲等水果经该口岸入境运抵国内一级批发市场全程缩短至少8小时，每柜货物平均减少损耗近万元。该站还开通生鲜「全天候预约、随到随检」绿色通道，推广边检申报备案系统，今年已助力30万吨鲜货高效顺畅通关。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。中新网12月22日报道，广西爱店出入境边防检查站当日发布的数据显示，截至12月21日爱店口岸今年出入境车辆达17.2万辆次、同比增长3.3%，出入境人员49.5万人次，进出口货值突破2000亿元人民币、同比增长40%以上，总量已超过去年全年。爱店口岸是中越陆路热带水果运输通道，榴莲、菠萝蜜、荔枝等生鲜冷链车辆往来密集。今年1月启用的「快捷通」智能查验系统将备案货车司机的证件扫描、人脸识别和指纹按压整合为十几秒完成的流程，替代此前单车3至5分钟的人工验放；测算显示生鲜运抵国内一级批发市场全程缩短至少8小时，每柜平均减少损耗近万元。该站今年累计延时服务100余天、超800小时，开通生鲜「全天候预约、随到随检」绿色通道，助力30万吨鲜货顺畅通关，并推广边检申报备案系统使企业可线上申报。8月下旬台风「紫檀」引发强降雨致供电通信中断时，应急电源、应急专线与北斗信号接收器支撑查验设备运转，8月23日供电恢复后当日验放货车503辆，为客商挽回经济损失2亿多元。12月20日五家外贸货运企业送来锦旗，一年来该站累计收到锦旗、感谢信21件次。</p></details>
+  <div class="meta">
+    <span>来源：<b>中国新闻网</b></span>
+    <span>推荐理由：生物识别智能查验在陆路口岸货运场景的量化成效清晰，附带灾害应急保障细节，具较强实证价值。</span>
+    <a href="https://www.chinanews.com/aseaninfo/2026/12-22/10753141.shtml" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.ifnews.com/article/2026/12/22/896302.html" target="_blank" rel="noopener">上海设机场外快捷通关自助备案设备</a></h4>
+  </div>
+  <div class="title-en">Shanghai installs first airport-outside self-service enrollment device for fast-track border clearance</div>
+  <div class="chips"><span class="chip">快捷通关备案</span><span class="chip">自助备案设备</span><span class="chip">人像采集</span><span class="chip">指纹录入</span><span class="chip">电子口岸签证</span><span class="chip">上海边检</span><span class="chip">静安国际会客厅</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22。国际金融报12月22日报道，上海静安国际会客厅运行满一年披露，大厅内设有全国首台落地于机场以外区域的外国人快捷通关自助备案设备，护照感应、人像采集、指纹录入约30秒完成，备案审核通过后旅客下次出入境可在机场口岸走快捷通道。报道同时披露，上海首创的电子口岸签证今年累计签发6671证次、同比增长274.1%，11月单月签发1880证次，是去年同期的6.9倍；今年以来上海口岸入境外籍人员超663万人次、同比增长18.4%，其中免签及240小时过境免签入境448.6万人次、占近七成。会客厅一年累计接待38.54万人次、办理业务18.46万件，黄浦区外滩国际人才服务中心今年也新增外国人快捷通关自助设备。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。国际金融报12月22日刊发的静安国际会客厅运行一周年报道显示，位于南京西路1600号的大厅内配置一台「外国人快捷通关自助备案设备」，将原本需专程前往浦东或虹桥机场办理的快捷通关备案前移至中心城区：护照感应、人像采集、指纹录入约30秒完成，审核通过后旅客下次出入境可在机场口岸使用快捷通道实现「秒级通关」，为全国首台落地于机场以外区域的同类设备。会客厅于2025年9月28日开放，一年间累计接待38.54万人次、办理业务18.46万件、举办活动784场。报道披露，上海在全国首创的电子口岸签证实行全程网上办理、无需纸质材料、免交护照原件、免贴纸质签证，今年已签发6671证次、同比增长274.1%，11月签发1880证次为去年同期的6.9倍，服务于F1中国大奖赛、上海劳力士大师赛及进博会等展客商。今年以来上海口岸入境外籍人员超663万人次、同比增长18.4%，免签及240小时过境免签入境448.6万人次、占近七成；邮轮口岸查验出入境外籍旅客超18.2万人次、同比增长46.9%。此外，黄浦区外滩国际人才服务中心今年也新增外国人快捷通关自助设备，静安会客厅计划下一步嵌入人工智能智能助手并优化多语言办事页面。</p></details>
+  <div class="meta">
+    <span>来源：<b>国际金融报</b></span>
+    <span>推荐理由：首次披露机场外生物特征备案终端与电子口岸签证年度数据，体现身份采集前置与签证全流程数字化。</span>
+    <a href="https://www.ifnews.com/article/2026/12/22/896302.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202612/t20261222_3537850.html" target="_blank" rel="noopener">长春大冬会口岸新增智能查验通道</a></h4>
+  </div>
+  <div class="title-en">Changchun upgrades border inspection smart lanes ahead of Winter Universiade</div>
+  <div class="chips"><span class="chip">长春边检</span><span class="chip">快捷通道</span><span class="chip">人像比对</span><span class="chip">智能查验设备</span><span class="chip">一次过检</span><span class="chip">智慧警务站</span><span class="chip">大冬会</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22。长春日报12月22日报道，距长春大冬会开幕不足一个月，口岸通关设备进入调试冲刺：长春出入境边防检查站新建6条快捷通道，升级智能查验设备，可自动完成证件读取、人像比对与核验放行；长春海关推出出境「一次过检」模式，单人通关时间压缩至10秒以内；长春龙嘉国际机场新增超大行李安检X光机，涉赛超长雪具一次查验；机场公安智慧警务站于11月26日在T2航站楼投入运行，搭载7台智能自助终端，可一站式办理22项高频业务。抵离服务中心统筹机场、边检、海关、公安出入境等部门优化全链条流程，机场还设「吉便利」一站式综合服务窗口集成签证办理等六大功能；全市已完成背景审查155批次，观众购票背景审查前置。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。长春市政府网站12月22日转载长春日报报道，长春大冬会抵离服务中心统筹机场、边检、海关、公安出入境及机场公安等部门优化入境全链条流程。长春出入境边防检查站新建6条快捷通道并升级智能查验设备，可自动完成证件读取、人像比对与核验放行；长春海关推出出境「一次过检」模式，单人通关时间压缩至10秒以内；长春龙嘉国际机场新增超大行李安检X光机，涉赛超长雪具一次查验；市公安局出入境管理支队在机场打造「吉便利」一站式综合服务窗口，集成签证办理、临时机动车驾驶许可申请、外币兑换、手机卡开通、冰雪旅游线路定制六大功能；机场公安智慧警务站于11月26日在T2航站楼运行，搭载7台智能自助终端，可办理22项高频业务。安全保障方面，全市完成背景审查155批次，观众购票背景审查前置，报道称这在全国各类国际性赛事中尚属首次；网络安全保障专班已实现人工智能场景落地，安小云对接30家酒店APT系统拓展监测覆盖。赛事注册制证专班建立4个注册中心，实现代表团注册「一条龙」办理，目前注册工作已接近尾声。</p></details>
+  <div class="meta">
+    <span>来源：<b>长春日报</b></span>
+    <span>推荐理由：大型国际赛事前口岸智能查验与多部门协同的具体配置披露，反映核验设备与安检流程的集成应用。</span>
+    <a href="http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202612/t20261222_3537850.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://gov.rednet.cn/content/646056/66/16596947.html" target="_blank" rel="noopener">长沙机场三号航站楼查验系统建设提速</a></h4>
+  </div>
+  <div class="title-en">Changsha airport T3 terminal border inspection IT systems enter implementation phase</div>
+  <div class="chips"><span class="chip">长沙黄花机场</span><span class="chip">口岸查验设施</span><span class="chip">出入境人脸识别</span><span class="chip">智能识别拦截</span><span class="chip">登机口核验</span><span class="chip">信息化系统</span><span class="chip">航站楼扩建</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22。红网12月22日报道，湖南省商务厅日前召开长沙机场改扩建工程口岸查验设施建设工作调度会议，明确以2027年6月底口岸查验设施具备验收条件、10月28日平稳转场投运为节点，实行任务清单化、销号式管理。根据此前招标公告，T3口岸查验系统涉及国际查验及业务用房面积逾1.45万平方米，海关与边检两大标段涵盖旅客智能识别与拦截、行李物品智能监管、出入境人脸识别及登机口核验等系统，边检标段已于11月完成招标；会议同时提及边检标段行政复议进展情况。T3航站楼按年旅客吞吐量4000万人次、货邮60万吨标准建设，建筑面积53.36万平方米，现有两座航站楼设计容量约2000万人次而2024年实际吞吐量已突破3000万人次，同步推进的国际卫生机场创建目标为2027年底通过海关总署验收。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。红网12月22日报道，湖南省商务厅日前召开长沙机场改扩建工程口岸查验设施建设工作调度会议，标志长沙黄花机场T3航站楼从主体建设转入口岸功能落地阶段，明确2027年6月底口岸查验设施具备验收条件、10月28日平稳转场投运的节点安排。此次调度聚焦海关、边检配套设备与信息化系统：T3口岸查验系统涉及国际查验及业务用房面积逾1.45万平方米，两大标段包含旅客智能识别与拦截、行李物品智能监管、出入境人脸识别及登机口核验等系统，边检标段已于11月完成招标，会议还提及该标段行政复议进展。T3航站楼按年旅客吞吐量4000万人次、货邮吞吐量60万吨标准建设，建筑面积53.36万平方米，是现有两座航站楼总和的两倍多；长沙机场现有T1、T2设计年容量约2000万人次，2024年实际吞吐量已突破3000万人次。长沙海关数据显示，2026年前11个月湖南进出口总值5441亿元、同比增长11.4%，有进出口实绩企业首次突破1万家、同比增加20.2%，跨境电商出口前11个月累计增长84.3%。与查验设施同步推进的国际卫生机场创建目标为2027年底通过海关总署验收、2028年获世卫组织认证。</p></details>
+  <div class="meta">
+    <span>来源：<b>红网</b></span>
+    <span>推荐理由：披露在建枢纽口岸的人脸识别与智能拦截系统规划及采购进度，属边境查验基础设施建设前沿动态。</span>
+    <a href="https://gov.rednet.cn/content/646056/66/16596947.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://globaltravelpost.com/article/europe-etias-pre-travel-screening-system-delay-mid-2027" target="_blank" rel="noopener">欧洲旅行授权系统拟延至次年二季度</a></h4>
+  </div>
+  <div class="title-en">Europe&#x27;s Pre-Travel Screening System Faces Further Delay, Now Targeting Mid-2027</div>
+  <div class="chips"><span class="chip">欧洲旅行授权</span><span class="chip">申根区</span><span class="chip">欧盟委员会</span><span class="chip">电子旅行许可</span><span class="chip">入境前审查</span><span class="chip">出入境系统</span><span class="chip">上线延期</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-01、报道12-22。全球旅行邮报12月22日报道，欧盟委员会在评估塞浦路斯加入申根区准备情况的2026年12月通讯文件COM(2026) 682 final脚注中披露，欧洲旅行信息与授权系统投入运行的目前计划时间为2027年第二季度，尚未确定正式启动日期，期间不受理申请。该系统原拟2022年上线，适用于约60个免签国家及地区公民，涉及30个欧洲国家，线上申请费20欧元，批准后可多次使用、有效期最长三年或至所用护照到期；18岁以下、70岁以上及欧盟公民特定亲属免费。系统启用后将先设六个月自愿过渡期，随后再有六个月宽限期。欧盟大型信息系统管理机构eu-LISA已确认在必要条件满足前提下推进2027年启动，全面系统测试须在上线前完成，多次推迟与出入境系统推广及多套边境信息技术系统互操作性有关。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-01、报道12-22。全球旅行邮报12月22日刊文梳理欧盟电子旅行授权系统的最新时间表。欧盟委员会在致欧洲议会和欧盟理事会的17页评估通讯COM(2026) 682 final脚注中写明，该系统投入运行目前计划于2027年第二季度，但未设定最终启动日，时间表仍可能变动，官方将在启动前数月公布正式日期，且现阶段不接受申请。该计划覆盖约60个目前可免签短期停留的国家及地区公民，包括美国、英国、加拿大、澳大利亚、日本和巴西等，可在官方网站或移动应用申请，费用20欧元，未成年人、70岁以上人士及欧盟公民部分亲属免收；授权有效期三年或至申请所用护照到期，覆盖多次行程，适用于30个参与国。按欧盟第2018/1240号条例，系统开放后先经历六个月自愿申请过渡期，再进入六个月强制执行宽限期（针对过渡期结束以来首次跨越外部边界者除外），两阶段均可延长；若时间表不变且无延期，全面强制执行约在2028年4月至6月。欧盟大型信息系统管理机构eu-LISA于12月初确认在必要条件满足的前提下推进2027年启动，执行主任蒂尔曼·凯伯12月3日向内政部长通报并将于2027年第一季度审查信息系统路线图，其管理委员会已在11月认可2027年时间表。报道称，多次推迟与出入境系统推广进度及多套边境信息技术系统互操作性有关，而全面系统测试须在上线前完成。</p></details>
+  <div class="meta">
+    <span>来源：<b>全球旅行邮报</b></span>
+    <span>推荐理由：从欧盟官方评估文件脚注核实电子旅行授权最新时间窗口，对跨境旅行与边境IT规划具有较高参考价值。</span>
+    <a href="https://globaltravelpost.com/article/europe-etias-pre-travel-screening-system-delay-mid-2027" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-7">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://jen.jiji.com/partners/nation/20261222NATION-40074926" target="_blank" rel="noopener">泰国人工智能护照项目采购遭举报</a></h4>
+  </div>
+  <div class="title-en">Rukchanok briefs NACC on TH-AI Passport bid-rigging claims</div>
+  <div class="chips"><span class="chip">泰国人工智能护照</span><span class="chip">数字身份平台</span><span class="chip">采购争议</span><span class="chip">串标举报</span><span class="chip">反腐委员会</span><span class="chip">技术方案元数据</span><span class="chip">公共采购</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-22、报道12-22。泰国《民族报》12月22日报道，人民党名单制议员鲁卡诺克·西诺当日向国家反腐败委员会提交关于16.2亿泰铢「泰式人工智能护照」项目的补充证据，指称三家竞标企业的技术方案均由同一台电脑制作，其中两份投标文件的元数据出现同一计算机标识「sarancha.po」。她称相关方案外观排版有别但底层数据结构高度相似，并要求Plan B Media解释为何其前员工据称协助三家企业编写技术方案。该项目拟向500万名15岁及以上民众提供免费专业人工智能工具与培训，她还质疑部长在周六紧急签字送审且项目在政府政策声明前已启动筹备；数字经济与社会部长猜查诺·奇德乔布否认存在不当行为，称采购与资金安排透明，相关指控仍待核查，她表示后续还将向中央调查局和特别调查厅提交材料。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-22、报道12-22。泰国《民族报》经时事通讯社12月22日发布报道，人民党名单制议员鲁卡诺克·西诺当日应国家反腐败委员会要求，提交并说明「泰式人工智能护照」项目涉嫌围标的补充材料，启动该党称为「撒盐行动」第一阶段的法律与监管追责。她指出，三家竞标企业的技术方案虽经外观排版处理，却由同一台电脑制作，其中两份文件元数据出现计算机标识「sarancha.po」，底层代码与数据结构高度相近；在12月10日国会不信任辩论中，她曾指出TH与DA联合体文件注册信息及间距一致、DA与United Information Highway方案工具栏标签和图标相同，并要求Plan B Media就前员工涉嫌为三家投标方制作方案展开内部调查。她另质疑数字经济与社会部长猜查诺·奇德乔布在周六紧急签字送交周二内阁经济会议，且项目在政府政策声明提交国会前已启动筹备；中标的TH联合体由Human Intelligence与Turnkey Communication Services组成，合同额16.21亿泰铢，据她称同一企业还涉及总计逾100亿泰铢的13个项目。部长在12月10日辩论中否认谋利，称采购与资金安排透明，并称截至12月10日全国注册人数近250万，8月合同修订已改为按实际使用情况付款。她表示后续还将向中央调查局和特别调查厅提交材料，有关指控尚未经独立机构最终认定。</p></details>
+  <div class="meta">
+    <span>来源：<b>民族报</b></span>
+    <span>推荐理由：数字化身份与人工智能平台公共采购争议进入反腐调查程序，文件元数据比对提供技术监督视角。</span>
+    <a href="https://jen.jiji.com/partners/nation/20261222NATION-40074926" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-tech" class="collapse-btn" data-collapse="sec-tech">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-research">
+  <summary>
+    <span class="sec-title">📚 移民与边境研究</span>
+    <span class="sec-desc">全球智库报告、学术论文、研究数据：移民治理与边境安全前沿研究成果</span>
+    <span class="sec-count">9 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-research-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.brookings.edu/articles/the-deportation-tracking-problem/" target="_blank" rel="noopener">布鲁金斯学会剖析美国遣返数据统计乱象</a></h4>
+  </div>
+  <div class="title-en">The deportation tracking problem</div>
+  <div class="chips"><span class="chip">遣返统计</span><span class="chip">数据透明度</span><span class="chip">移民执法</span><span class="chip">布鲁金斯学会</span><span class="chip">美国移民政策</span><span class="chip">公共问责</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-16｜布鲁金斯学会经济安全与机会中心发布研究，梳理美国遣返统计口径混乱与官方数据断供问题。作者指出，不同来源统计对象不一，国土安全部公开表述与移民执法局双周拘留管理报告存在巨大落差，而关键的驱逐出境报表与月度法律程序表已停更多年，现存法定双周报告亦滞后近五个月。研究以可得数据估算，自2025年1月20日至2026年7月31日，国土安全部遣返与返回约83.9万人，其中约44.5万人源自境内逮捕。报告建议常规公开移民执法局微观数据、严格执行双周报告发布义务并恢复国土安全统计办公室月度表格，以提升执法透明度与人口估算可靠性。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-16｜布鲁金斯学会研究员乔纳森·扎尔斯、塔拉·沃森与德博拉·阿吉雷共同撰写此文，副题为「理解数据扰动时代的美国移除统计」。文章首先强调，及时、准确且可核查的遣返人数既是公众理解执法优先事项与监督问责的基础，也是净移民、人口与财政经济预测的关键输入，但当前美国官方统计体系出现明显断裂。2026年8月初，国土安全部称截至7月12日已遣返逾98.5万人，而移民执法局双周移除报告在同期仅隐含约59.9万人，研究团队基于全部可得来源的最优估计约为83.9万人，移民政策研究所按宽口径估算则约98万人。作者逐一拆解差异：正式移除、执法性返回（自愿离境、撤回入境申请）与行政性返回（船员、被拒登岸者等）口径不同，叠加执法局驱逐行动办公室仪表盘自2024年12月起未更新、法律程序月度表止于2024年11月，导致时间序列难以延续。唯一法定例行的双周拘留管理报告自2026年7月20日后亦未更新，且每次发布覆盖旧数据，需人工归档差分才能还原节奏，缺乏逮捕机构、犯罪记录与国籍细分。研究据此提出三项优先改革：常规发布目前仅靠诉讼信息公开取得的执法局微观数据、依法强制履行双周拘留管理报告公开义务、恢复国土安全统计办公室月度法律程序表。文章主张，无论数字高低，统计口径的清晰与可复核本身就是移民治理可信度的前提。</p></details>
+  <div class="meta">
+    <span>来源：<b>布鲁金斯学会</b></span>
+    <span>推荐理由：权威智库最新一手政策研究，直击美国移民执法数据缺口，口径辨析详实，对净迁移与人口研判具有基础参考价值。</span>
+    <a href="https://www.brookings.edu/articles/the-deportation-tracking-problem/" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1111/imig.70260" target="_blank" rel="noopener">国际秩序碎片化冲击移民研究政策接口</a></h4>
+  </div>
+  <div class="title-en">Migration Research, Knowledge and Power in a Fragmenting International Order: The Global Research‐Policy Interface Under Pressure</div>
+  <div class="chips"><span class="chip">移民研究</span><span class="chip">研究政策接口</span><span class="chip">联合国体系</span><span class="chip">经费削减</span><span class="chip">生成式人工智能</span><span class="chip">循证治理</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-22｜《国际移民》刊发移民政策研究所资深研究员玛丽·麦考利夫评论文章，剖析地缘政治碎片化、经费削减与机构重组如何削弱全球移民研究与政策之间的知识接口。文章以联合国系统内的移民研究为重点，指出研究能力持续萎缩将收窄移民治理视野，并侵蚀跨越不同迁移类别整合证据所需的专业能力。作者明确区分业务性数据收集与批判性学术研究，认为二者不可相互替代，并警示生成式人工智能在缺乏严谨验证时可能放大分析短板。文章主张，在加速变化的全球环境中，维持严谨且独立的迁移研究与机构知识积累，是循证移民治理的必要条件。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-22｜《国际移民》期刊当日上线这篇由玛丽·麦考利夫（Marie McAuliffe）撰写的评论。作者长期关注全球移民治理与研究体系，本文把观察焦点放在「知识—政策接口」的制度性承压上。文章认为，地缘政治对立加剧、官方与基金会研究经费收缩以及国际组织内部重组，正在同时削弱知识的生产端与转化端：一方面，长期田野调查、比较法研究与跨类别数据整合因周期长、资金不稳而难以为继；另一方面，政策部门在应急压力下更倾向采用即时可用的行政统计，进一步压缩独立分析的空间。作者特别指出，业务性数据收集（如边境流量登记、签证与遣返台账）虽对日常管理不可或缺，却不能等同于能够检验因果机制、识别结构性风险与评估政策副作用的批判性研究；若把两者混同，治理决策容易陷入以指标替代判断的误区。文章还讨论了生成式人工智能的双重面向：在训练语料偏颇、引用溯源薄弱与机构知识流失的背景下，自动化摘要与政策简报可能放大既有分析偏差，而非弥补研究缺口。结论强调，跨越劳工迁移、难民保护、境内流离与非正规流动等类别的整合性证据能力，是国际移民体系应对复合危机的公共品，需要通过稳定投入、学术独立与制度记忆保护加以维系。</p></details>
+  <div class="meta">
+    <span>来源：<b>国际移民</b></span>
+    <span>推荐理由：由知名移民研究学者撰写的当日新刊评论，对研究能力与人工智能风险的制度反思具有方法论启发。</span>
+    <a href="https://doi.org/10.1111/imig.70260" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://doi.org/10.1080/17450101.2026.2779089" target="_blank" rel="noopener">海湾劳务走廊算法边境景观研究</a></h4>
+  </div>
+  <div class="title-en">Algorithmic borderscapes: platform logistics, migration brokers, and the automation of mobility in the Gulf Migration Corridor</div>
+  <div class="chips"><span class="chip">算法边境</span><span class="chip">劳务迁移</span><span class="chip">数字平台</span><span class="chip">生物识别</span><span class="chip">移民中介</span><span class="chip">海湾国家</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-21｜《流动性》期刊上线文莱达鲁萨兰大学与朱拉隆功大学学者阿赫桑·乌拉研究，考察南亚至海湾合作委员会国家劳务迁移物流中的算法治理。基于在孟加拉国、印度与阿联酋对移民、中介及官员的民族志田野与访谈，文章分析数字平台、生物识别、电子签证与数字筛查如何把传统中介主导的迁移改造为数字化监管体系。作者提出「算法边境景观」概念，用以描述招募门户、手机应用、生物识别检查点、薪资监测与居留平台构成的分散式技术政治基础设施：它们不固定于领土边界，而是对人员流动进行分类、排序、路由、延迟与授权，并在效率叙事下嵌入种族化、性别化与阶层化等级。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-21｜《流动性》期刊正式上线，作者为文莱达鲁萨兰大学移民与国际研究学者、朱拉隆功大学亚洲研究所迁移与发展卓越中心合作研究者 AKM Ahsan Ullah。研究以孟加拉国、印度和阿联酋三地的民族志田野与半结构访谈为基础，访谈对象涵盖劳务移民、招募中介与政府官员，追踪南亚劳动力赴海湾合作委员会（GCC）国家过程中数字基础设施的扩张。文章的核心贡献是提出「算法边境景观」（algorithmic borderscapes）概念：边境不再只是可辨识的地理界线，而是由招募门户、移动应用、生物识别关卡、电子签证系统、工资监测工具与居留管理平台共同编织的分散式技术政治网络，持续对迁移者进行分类、评级、导流、搁置与放行。作者认为，数字化常被宣传为提高透明度与效率的改革，但实际运作中却把既有的种族、性别与阶层等级固化进系统参数与界面设计，形成新型不透明、排斥与可弃置性。例如，身份核验失败或平台算法误判可能直接阻断合法务工通道，而薪酬与雇主绑定机制进一步限制议价能力。与此同时，移民并非被动承受，而是在与中介、平台和官僚机构的日常互动中不断适应、协商与抵制。文章将迁移重新框定为受算法理性与管控政治经济支配的争议性物流过程，为理解全球南方劳务走廊的边境技术化提供了细致经验材料。</p></details>
+  <div class="meta">
+    <span>来源：<b>流动性</b></span>
+    <span>推荐理由：一手民族志支撑的前沿理论概念，直击劳务输出走廊的数字化边境管控，与边境技术板块高度互补。</span>
+    <a href="https://doi.org/10.1080/17450101.2026.2779089" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1163/15718166-12340232" target="_blank" rel="noopener">欧洲无人陪伴移民儿童监护制度比较</a></h4>
+  </div>
+  <div class="title-en">Protecting or Policing Childhood? A Comparative Analysis of Guardianship in Migration Contexts</div>
+  <div class="chips"><span class="chip">无人陪伴儿童</span><span class="chip">法定监护</span><span class="chip">儿童保护</span><span class="chip">欧洲移民法</span><span class="chip">比较法研究</span><span class="chip">边境安全</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-15｜《欧洲移民与法律杂志》刊发纳塔莱·塞龙-阿里斯门迪研究，比较意大利、荷兰与西班牙三种无人陪伴移民儿童法定监护模式。文章指出，随着欧洲无人陪伴未成年人抵达增加，公共讨论常以边境安全议程压倒儿童权利，且「移民」标签往往盖过「儿童」身份。作者跳出既有权利宣言式讨论，转而把监护人制度视为落实儿童保护的关键机制，逐一分析意大利志愿监护人、荷兰全国性监护机构尼多斯（Nidos） 以及西班牙以公共行政为主导的体系，评估何种安排更能保障未成年人的有效保护与程序参与。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-15｜《欧洲移民与法律杂志》上线该篇比较法论文，作者为纳塔莱·塞龙-阿里斯门迪（Natale Serón-Arizmendi）。文章以欧洲境内无人陪伴移民儿童数量上升为背景，指出相关法律与舆论争论日益被边境安全话语主导，致使「移民」身份压过「儿童」身份，保护议题被简化为管控议题。作者认为，既有文献已较充分讨论移民儿童权利的法理基础，但权利条文能否落地，关键取决于监护（guardianship）这一中介机制的设计与运行：监护人既要在庇护、安置、教育、医疗与法律代理程序中代表儿童最佳利益，也承担识别人口贩运、年龄评估争议与防止任意拘留的现实职责。为此，文章选取三种代表性制度展开横向比较：意大利依赖志愿监护人，优势在于灵活性与民间动员，但面临培训、连续性与责任边界不均；荷兰由专门机构尼多斯（Nidos）承担法定监护，体现出专业化与制度化优势；西班牙则以公共行政直接管理为主，强调国家责任但可能受制于官僚负荷与地方执行差异。研究通过比较三类模式在独立性、资源保障、儿童参与和问责机制上的表现，讨论哪一种更能在安全化压力下维持以保护为中心的处理标准，并为欧洲协调立法提供参照。文章对边境执法与儿童保护之间的制度张力给出了具体的法律技术视角。</p></details>
+  <div class="meta">
+    <span>来源：<b>欧洲移民与法律杂志</b></span>
+    <span>推荐理由：比较法视角新颖，聚焦监护机制这一实操环节，对未成年人保护与边境治理平衡具有政策参考意义。</span>
+    <a href="https://doi.org/10.1163/15718166-12340232" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1177/23315024261511582" target="_blank" rel="noopener">留守迁移返乡自由权伦理框架阐释</a></h4>
+  </div>
+  <div class="title-en">Instantiating the Freedom/Right to Stay, Migrate, and Return</div>
+  <div class="chips"><span class="chip">移民伦理</span><span class="chip">留守权</span><span class="chip">返乡权</span><span class="chip">庇护权</span><span class="chip">纽约移民研究中心</span><span class="chip">人类安全</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-16｜《移民与人类安全杂志》刊发纽约移民研究中心执行主任唐纳德·克尔温主编专刊导论，系统阐释「留守、迁移与返乡自由／权利」伦理框架。该框架以人的尊严为根基，主张个体应享有在社区中安居发展的自由与权利，在无法安顿时得以迁移，并在条件允许时返回原籍社区，核心是让迁移相关决定免于胁迫。文章作为该刊第二辑同名专刊的导论，汇总两期共十九篇论文，结合宗教教义、国际法与移民研究检验框架的理论基础与适用边界，并将其应用于被剥夺庇护权者、乌干达难民定居点妇女、旅美阿尔巴尼亚裔及严苛执法环境下的美国移民等群体。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-16｜《移民与人类安全杂志》发表唐纳德·克尔温（Donald Kerwin）撰写的专刊导论，系统展开「留守、迁移与返乡的自由／权利」这一规范性框架。作者指出，该框架以人的尊严为出发点，把迁移理解为一系列相互关联的选择而非单向的跨境事件：人们应有能力在原地安居并谋求发展，若因冲突、迫害、气候或生计崩溃而无法留守，则应有权安全迁移，并在条件恢复时有权返乡；政策评价的核心标准在于相关决定是否自由、是否免于胁迫。文章说明，这一概念最直接适用于自由与权利已受威胁或剥夺的人群，文中「移民」涵盖可能或已经被迫离乡者。作为两期专刊的导论，本文梳理了共十九篇论文如何检验、细化并充实该框架，涵盖其优势、局限与理论贡献，以及宗教教义、国际法与移民学术中的支撑资源。第二辑具体案例包括被拒之于庇护程序之外的寻求庇护者、乌干达纳卡瓦莱难民定居点妇女、已定居美国的科索沃阿尔巴尼亚人，以及处于高强度执法环境中的佛罗里达移民；另收录基于肯尼亚卡库马难民营强迫迁移经验的庇护伦理研究、从亚伯拉罕诸教出发的庇护权辩护，以及把该框架视为「完整人类发展」在人口流动中应用的理论论文。文章为在执法优先趋势下重估移民权利标准提供了系统的伦理坐标。</p></details>
+  <div class="meta">
+    <span>来源：<b>移民与人类安全杂志</b></span>
+    <span>推荐理由：系统化的移民伦理框架与多学科专刊导论，为评估强制迁移、庇护限制与返乡政策提供规范基准。</span>
+    <a href="https://doi.org/10.1177/23315024261511582" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://employment-social-affairs.ec.europa.eu/annual-report-intra-eu-labour-mobility-2026-edition_en" target="_blank" rel="noopener">欧盟发布内部劳务流动年度报告</a></h4>
+  </div>
+  <div class="title-en">Annual report on intra-EU labour mobility 2026 edition</div>
+  <div class="chips"><span class="chip">欧盟内部流动</span><span class="chip">劳务迁移</span><span class="chip">就业质量</span><span class="chip">社会保障协调</span><span class="chip">欧盟委员会</span><span class="chip">第三国国民</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-18｜欧盟委员会就业、社会事务与包容总司发布《2026年欧盟内部劳务流动年度报告》，基于2024与2025年数据更新欧盟及欧洲自由贸易联盟国家劳动力流动图景，覆盖20至64岁全部劳动年龄欧盟公民。报告第一章呈现流动人口的规模与结构特征，第二章分析欧盟流动者的劳动力市场参与和融入，第三章比较欧盟流动者与第三国国民的就业质量及市场位置，第四章评估欧盟社会保障体系协调对内部流动的支撑状况。该报告为研判欧盟单一劳动力市场整合、技能配置与社会保障可携带性提供了官方年度基准。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-18｜欧盟委员会就业、社会事务与包容总司正式发布2026年版欧盟内部劳务流动年度报告，采用2024与2025年统计数据，分析对象涵盖欧盟与欧洲自由贸易联盟（EFTA）范围内20至64岁的全部劳动年龄欧盟公民，而非仅限登记跨境工作者。报告按四个章节展开：第一章描述欧盟与欧洲自由贸易联盟内部流动人口的数量变化、年龄结构、教育程度与主要流向国别，勾勒后疫情时期内部迁移格局的延续与调整；第二章聚焦流动者在目的国的劳动参与率、就业率、行业分布与融入障碍，关注资格认证、语言与住房等现实因素；第三章把欧盟内部流动者与第三国国民并列比较，从合同类型、工时、收入水平、职业匹配度与失业风险等维度对照就业质量与劳动力市场定位，揭示不同法律身份下的机会分层；第四章评估欧盟社会保障协调规则（含社会保险权利携带、养老金与医疗待遇衔接）在实际执行中的成效与剩余堵点。作为欧盟官方年度基准文件，该报告既服务于人员自由流动条款的监测，也为成员国优化劳动力配置、缩小制度摩擦与改善移民融入提供可比数据支撑，并可与同期关于区域内迁移与第三国劳务招聘的研究形成互证。</p></details>
+  <div class="meta">
+    <span>来源：<b>欧盟委员会就业、社会事务与包容总司</b></span>
+    <span>推荐理由：欧盟官方年度权威统计研究，四章结构覆盖流动规模、就业融入、身份分层与社保协调，基准价值高。</span>
+    <a href="https://employment-social-affairs.ec.europa.eu/annual-report-intra-eu-labour-mobility-2026-edition_en" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-7">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1111/imig.70271" target="_blank" rel="noopener">亚洲赴欧迁移目的地的社会吸引力</a></h4>
+  </div>
+  <div class="title-en">Social Desirability of the EU as a Mobility Destination: Perspectives of Meso‐Level Actors in Selected Asian and EU Countries</div>
+  <div class="chips"><span class="chip">亚洲赴欧迁移</span><span class="chip">社会吸引力</span><span class="chip">移民中介</span><span class="chip">中观行动者</span><span class="chip">流动基础设施</span><span class="chip">信息不平等</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-21｜《国际移民》刊发专刊导论，由阿松西翁·弗雷斯诺扎-弗洛特、保拉·博尼佐尼与法比奥·德布拉西斯合著，以「人性化」迁移决策框架考察欧盟对亚洲民众持续保持吸引力的社会机制。专刊汇集11项定性案例研究，从微观层面的个体认知、期待与文化想象，中观层面的地方、跨国与数字中介行动者，以及宏观层面的流动基础设施与监管制度互动三个层次，揭示亚洲有意向移民获取官方信息、服务与机会的不平等。作者建议政策制定者既不要把中介单纯视为应被清除的残余问题，也不应在缺乏监督的情况下将迁移治理转包给中介。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-21｜《国际移民》上线该专刊导论，三位作者分别为阿松西翁·弗雷斯诺扎-弗洛特、保拉·博尼佐尼与法比奥·德布拉西斯，来自亚洲与欧洲迁移研究领域。文章提出的问题看似朴素却具解释力：在欧盟边境管控持续收紧、舆论环境趋于审慎的背景下，为什么欧洲联盟仍是许多亚洲人长期向往的迁移目的地？为回答这一问题，专刊采用「人性化」的迁移决策视角，把分析重心从单纯的经济推拉与政策限制，转向具体社会行动者如何在信息、关系与制度之间做判断。11项定性案例覆盖多个亚洲来源国与欧盟目的国，归纳出三层相互作用的因素：微观层面是个人对欧洲的文化与社会想象、地位期待及风险认知；中观层面是招募机构、亲友网络、语言培训者与社交媒体等中介在地方、跨国和数字空间中的转译作用；宏观层面则是签证规则、招聘渠道、交通与数字平台等流动基础设施同监管机构的耦合方式。研究的核心发现是，亚洲潜在移民对官方信息、合法服务与机会的获取高度不均，这种不均往往由中介能力与关系网络决定，进而塑造迁移路径与融入起点。作者据此提出双重启示：中介不是可以被简单取缔的「残余问题」，而是迁移体系中真实存在的组织节点；但把签证审核、劳务匹配或安置职责无监督地外包给中介，又会放大信息不对称与剥削风险。政策方向应是提高官方信息可及性并建立可问责的中介监管框架。</p></details>
+  <div class="meta">
+    <span>来源：<b>国际移民</b></span>
+    <span>推荐理由：11项定性案例支撑的多层次框架，超越经济推拉模型，对中介治理与信息公平具有直接政策含义。</span>
+    <a href="https://doi.org/10.1111/imig.70271" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-8">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://doi.org/10.3389/fsoc.2026.2017494" target="_blank" rel="noopener">移民女性化与年轻化命题再检视</a></h4>
+  </div>
+  <div class="title-en">Feminization and juvenilization of global migration: contested issues</div>
+  <div class="chips"><span class="chip">迁移女性化</span><span class="chip">迁移年轻化</span><span class="chip">性别与迁移</span><span class="chip">教育扩张</span><span class="chip">人口统计</span><span class="chip">理论辨析</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-11｜《前沿社会学》刊发迁移研究学者罗纳德·斯凯尔顿的争议性议题梳理，重新审视「全球迁移女性化」与「年轻化」两个广为流传的判断。作者指出，女性与青年参与跨境及国内人口流动的比例确有上升表象，且女性教育水平提升速度快于男性（尽管起点较低）似乎为女性化提供了逻辑支撑，但把教育扩张直接等同于迁移女性化、并进一步推定迁移年龄结构同步走低，需要保持审慎。文章通过辨析统计口径、家庭迁移机制与生命历程效应，主张这两个趋势应被视为有待证伪的经验命题，而非不证自明的既定事实。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-11｜《前沿社会学》发表知名迁移理论学者罗纳德·斯凯尔顿（Ronald Skeldon）的专题论述，对国际迁移研究中两个近乎常识化的命题提出系统质疑。所谓「迁移女性化」，指女性在国际与国内人口流动中的参与份额持续提高；所谓「迁移年轻化」，指迁移者平均年龄下降、青年占比上升。作者承认，在人类发展进程中女性受教育程度提升快于男性（尽管基线更低），确实可能推动更多女性进入劳动力市场并参与迁移，因此女性化看似顺理成章。但文章强调，这一推论忽略了多维机制：家庭团聚迁移往往随女性先行而后带动家属，统计上会改变性别比却不必然反映自主劳动迁移扩张；不同地区的性别就业结构、照护责任与边境政策差异，也会让「女性份额上升」呈现截然不同的成因；而关于年轻化，迁移年龄结构高度受制于来源国人口年龄构成、教育延长与退休后迁移等生命历程因素，跨国比较中容易出现合成谬误。作者进一步提示，所谓趋势常依赖特定时段的流量数据而非存量数据，若以某一时期的抵达者结构外推长期格局，容易误判。文章主张把女性化与年轻化放回发展转型、家庭策略与制度筛选的框架中检验，区分「比例变化」与「绝对数量变化」、「迁移参与」与「迁移动因」，为性别与年龄维度的迁移监测提供更严谨的概念工具。</p></details>
+  <div class="meta">
+    <span>来源：<b>前沿社会学</b></span>
+    <span>推荐理由：对流行理论命题的概念澄清与统计反思，篇幅精炼但有助于校准性别与年龄维度的迁移研判。</span>
+    <a href="https://doi.org/10.3389/fsoc.2026.2017494" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-9">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1080/1369183X.2026.2781769" target="_blank" rel="noopener">土耳其高学历者感知必要性迁移研究</a></h4>
+  </div>
+  <div class="title-en">‘This country is no longer liveable’: From aspiration to necessity in emigration under authoritarianism</div>
+  <div class="chips"><span class="chip">高技能移民</span><span class="chip">感知必要性</span><span class="chip">日常威权主义</span><span class="chip">人才流失</span><span class="chip">质性访谈</span><span class="chip">土耳其与德国</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-21｜《族裔与移民研究杂志》上线法兰克福歌德大学学者梅赫梅特·穆特卢研究，基于对18名移居德国的土耳其高学历专业人士的深度访谈，提出「感知必要性」与「威权不可居住性」概念，解释移民动机如何从「向往」转向「认为非走不可」。作者以「日常威权主义」视角追踪政治压力经由普通机构、职业生活、社会关系与未来预期产生的累积影响，指出制度可靠性与未来连续性的不确定，贯穿受访者关于情绪压力、社会摩擦、依恋侵蚀与生命历程断裂的叙述。研究同时强调，这并非客观强制或直接胁迫，也无意把移民解释为官方有意释放的政治减压阀。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-21｜《族裔与移民研究杂志》正式上线，作者为法兰克福歌德大学社会学系 Mehmet Mutlu。研究聚焦2010年代以来土耳其受过高等教育专业人士赴德迁移被称作「新浪潮」的现象：既有解释多指向经济恶化、政治压力与职业不安全，却难以说明为何离开被判定为「必要」而非仅是「向往」。作者于2024年3月至2025年10月对18名已在德国居住至少一年的土耳其高学历移民开展土耳其语深度访谈，单次约90分钟至3小时，并以解释性质性编码归纳出五个相互关联的维度：一是长期处于警觉与情绪压力之中；二是日常威权主义通过公园规训、职场霸凌、亲属监控与大学调查等普通互动弥散运作；三是对「家园世界」的职业与意义依恋被逐步侵蚀；四是教育、项目制工作与长期规划不再提供可预期的生命历程连续性；五是德国并非事先被理想化，而是在移居后对照中呈现出制度可靠性与日常自由等「相对可居住性」，同时也伴随新的职业与官僚不确定。文章据此提出「感知必要性」概念，将其界定为社会情境化的判断——留在原地已不可行，但不等同于客观强制；并以「威权不可居住性」描述支撑留守的依据被渐次瓦解的经验过程。研究挑战把高技能外流简化为「人才流失」的经济叙事，也质疑自愿与被迫的僵硬二分，同时谨慎限定样本范围，明确表示无证据表明土耳其政府有意将移民当作政治减压阀。</p></details>
+  <div class="meta">
+    <span>来源：<b>族裔与移民研究杂志</b></span>
+    <span>推荐理由：以扎实质性访谈细化自愿与被迫迁移的边界，概念创新明确且结论限定审慎，适合人才流动与庇护讨论。</span>
+    <a href="https://doi.org/10.1080/1369183X.2026.2781769" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-research" class="collapse-btn" data-collapse="sec-research">▴ 收起本板块</a></div>
+  </div>
+</details>
+  <footer>全球移民与边境安全态势感知日报 · 生成时间 2026-12-22 23:53 · 数据仅供研究参考，观点以原文为准</footer>
+</div>
+<button id="toTop" title="回到顶部">↑</button>
+<script>
+(function() {
+  var secs = Array.prototype.slice.call(document.querySelectorAll('details.section'));
+  // 手风琴：展开一个板块时，自动收起其余板块（解决移动端上方板块无法收起的问题）
+  secs.forEach(function(d) {
+    d.addEventListener('toggle', function() {
+      if (d.open) {
+        secs.forEach(function(o) { if (o !== d) o.open = false; });
+        // 收起上方板块后页面高度变化，滚动对齐当前板块头部
+        setTimeout(function() {
+          var top = d.getBoundingClientRect().top + window.pageYOffset - 52;
+          window.scrollTo({ top: top, behavior: 'smooth' });
+        }, 60);
+      }
+    });
+  });
+  // 锚点跳转（导航条/Top榜/收起按钮）：自动展开目标板块，或收起当前板块
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if (!el) return;
+    e.preventDefault();
+    if (a.hasAttribute('data-collapse')) {
+      el.open = false;
+      var top = el.getBoundingClientRect().top + window.pageYOffset - 52;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+      return;
+    }
+    var sec = el.closest ? (el.matches('details.section') ? el : el.closest('details.section')) : null;
+    if (sec && !sec.open) sec.open = true;
+    setTimeout(function() {
+      var top = el.getBoundingClientRect().top + window.pageYOffset - 52;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    }, 60);
+  });
+  // 默认展开第一个板块（桌面宽屏），手机端全部收起以便总览
+  if (window.innerWidth >= 768 && secs.length) secs[0].open = true;
+  // 回到顶部按钮
+  var btn = document.getElementById('toTop');
+  window.addEventListener('scroll', function() {
+    btn.style.display = window.pageYOffset > 600 ? 'block' : 'none';
+  });
+  btn.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+})();
+</script>
+<script>
+(function(){
+  var TODAY = [{"a": "item-global_migration-1", "t": "英学者警告永居新规危及科研", "e": "Mahmood's immigration rules threaten future of science in UK, academics warn", "s": "全球移民管理热点", "r": 5, "k": ["英国", "无限期居留", "科研人才", "学生签证", "收入门槛", "内政部", "联名信"], "src": "英国广播公司", "u": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o", "sum": "事件12-22、报道12-22｜超过一百名英国学者联名致信内政大臣马哈茂德，警告无限期居留新规将损害英国科研人才吸引力。联名信由「工党科学家」组织发起，三位诺贝尔奖得主Paul Nurse、Richard Henderson与John Walker参与签署，批评政府计划把标准永居资格年限由五年延长至十年，且多数学生签证时长不计入定居资格累计，并拟废除允许各类签证连续居留十年后定居的长期居留路径。信中特别指出，新规收入门槛高于多数博士后及早期讲师薪酬，且追溯适用于已在英人员，将破坏对善意来英科研人员的信任。英国内政部回应称，政府始终欢迎顶尖人才参与前沿研究，但更公平的移民制度要求申请定居者满足更严格标准。", "b": "事件12-22、报道12-22｜英国广播公司12月22日报道，由「工党科学家」组织协调的一封公开信已递交内政大臣沙巴娜·马哈茂德，联署者逾百人，包括诺贝尔生理学或医学奖得主保罗·纳斯尔、诺贝尔化学奖得主理查德·亨德森与约翰·沃克等资深学者。信件聚焦英国政府拟对无限期居留制度实施的改革：按现行方案，技术工人等主要签证类别取得永久定居的常规年限将由五年翻倍至十年，同时多数学习类签证与毕业生签证的居留时间不再计入定居资格累计；政府还计划取消「长期居留」通道，该通道此前允许持有人以几乎任意签证组合连续合法居留十年后申请定居。新规对已在英国居住的科研人员具有追溯效力，并将于年初生效。在收入条件方面，常规十年路径要求申请前七年中至少五年年薪达到12571英镑，而五年快速通道则要求过去五年中至少三年年薪达到50271英镑或属「技术性」公共服务岗位。学者们认为，这一收入线明显超过多数博士后及高校初级教职的实际薪酬，实际上把科研职业排除在快速定居通道之外，同时将削弱英国招募和留住国际博士与研究团队的能力。联名信呼吁政府重新考虑学生与毕业生签证时长的计入规则，并以更低行政负担保障高水平科研人员留英。内政部回应强调，政府欢迎最优秀头脑为英国尖端研究作贡献，但移民制度须体现贡献与合规，任何希望长期留英者都需满足更严格标准。此前马哈茂德已在工党内部压力下调整政策，豁免外籍护理人员十五年定居要求，显示英国定居路径改革仍在持续博弈。"}, {"a": "item-global_migration-2", "t": "难民署就英庇护法案提更新意见", "e": "UNHCR publishes updated detailed observations on the amended Immigration and Asylum Bill", "s": "全球移民管理热点", "r": 5, "k": ["联合国难民署", "英国", "庇护法案", "第59条", "直接前来", "定居路径", "归化", "上诉机构"], "src": "英国移民新闻网（刊载联合国难民署意见）", "u": "https://www.ein.org.uk/news/unhcr-publishes-updated-detailed-observations-amended-immigration-and-asylum-bill", "sum": "事件12-22、报道12-22｜联合国难民署发布对英国《移民与庇护法案》修正版的更新详细意见，取代其八月版本，重点警告第59条改变《难民公约》第31条「直接前来」的解释，将把经欧洲或横渡海峡抵达者自动视为非直接前来且不允许个案反驳。难民署认为，结合政府定居改革与国籍指引，相关条款可能使获认定难民面临最长三十年的定居路径，部分人甚至终身不得归化，与公约第34条不符。文件同时评估拟设独立移民上诉机构，欢迎增加法律咨询与议会监察员调查权限的修正，但指出经费与容量不足、对裁决员不当行为投诉缺乏处理机制，建议删除第59条。文件全文约37页，替代难民署八月提交的初版意见，并结合政府十一月「挣得定居」咨询回应一并评估。", "b": "事件12-22、报道12-22｜英国移民新闻网12月22日刊载联合国难民署对英国《移民与庇护法案》修正版的更新意见全文及摘要。该法案由下议院提交上议院，编号HL Bill 65，旨在为政府「恢复秩序与控制」政策声明提供法律基础，对英国庇护、上诉与移民框架作系统性重构。难民署新版意见更新并取代2026年八月就最初法案发布的评述，纳入下议院审议期间通过的修正与条款重排，并结合政府十一月对「挣得定居」咨询的回应一并评估。难民署最强烈的关切集中在下议院阶段新增的第59条：该条修改《2022年国籍与边境法》及《1999年移民与庇护法》关于「直接前来」的认定，规定被列入《2004年庇护与移民（申请人待遇等）法》附表3第2部分名单的国家自动视为生命或自由不受威胁之地。难民署警告，这将以刚性法定规则取代个案事实评估，使经欧洲辗转或非法横渡英吉利海峡的难民无法举证反驳，进而与定居改革及2025年国籍指引叠加，导致获保护者最长需三十年方可定居，部分人面临终身禁止归化，违背1951年《难民公约》第34条，故建议删除该条。对于拟设独立移民上诉机构，难民署欢迎新增第12条授权国务大臣提升法律咨询与代理可及性、第18条允许议会专员调查部分行政职能，但提醒若无资金与能力配套，服务扩充难以兑现，且第17条检查与第18条均未覆盖对裁决员行为投诉的调查路径。文件还就庇护申请审理程序、安全第三国适用及进一步提交新证据机制提出技术性意见，构成英国议会下一阶段辩论的重要国际法参照。"}, {"a": "item-global_migration-3", "t": "浦东机场口岸年内出入境超三千六百万人次", "e": "Shanghai Pudong airport records over 36.5 million cross-border trips so far this year", "s": "全球移民管理热点", "r": 4, "k": ["上海", "浦东机场", "出入境", "边检", "免签", "过境免签", "外籍旅客"], "src": "中国新闻网", "u": "https://www.chinanews.com/sh/2026/12-22/10752798.shtml", "sum": "事件12-22、报道12-22｜上海机场边检站12月22日披露，截至12月21日，上海浦东国际机场口岸年内出入境人员总量突破3650万人次，超过2025年全年总量，较去年提前十天达到该规模并连续二十四年居全国空港口岸首位。其中出入境外籍人员达1280万人次，占总量35%、同比增长21%；入境外籍人员630万人次，免签及过境免签入境者占比达68%。此外，边检站为超400万人次中外旅客提供24小时直接过境免办边检手续便利，同比增长11%，通过分区分类查验与智能验证台将外国人入境候检时间稳定在约三十分钟。该站还与地方公安机关建立跨部门协同机制，展前共享外籍展商身份与行程信息，并推行入境外国人精准分区分类查验，将平均排队时长稳定在约三十分钟。", "b": "事件12-22、报道12-22｜中国新闻网12月22日报道，上海机场边检站当日发布统计，截至12月21日，上海浦东国际机场口岸年内出入境人员总量突破3650万人次，已超过2025年全年总量，较去年提前十天达到这一规模，并连续二十四年稳居全国空港口岸首位。人员结构方面，出入境外籍人员达1280万人次，占总量35%，同比增长21%，成为客流增长的最大来源；其中入境外籍人员630万人次，同比增长21%，十月十日起曾连续十五天单日查验入境外籍人员超过2.5万人次。边检部门分析，免签政策持续扩容是重要推力，目前中国已对50国实施单方面免签、同29国互免签证，240小时过境免签适用国家增至57个，今年经免签及过境免签入境的外籍人员占比达68%。在这3650万人次之外，上海机场边检站今年还为超过400万人次中外旅客办理24小时直接过境免办边检手续，同比增长11%；作为全国首个实施该政策的空港口岸，该站参与研发直接过境手续办理系统、协同搭建跨航司中转平台并推动过境专区建设，过境旅客可经快捷通道实现自助快速通行。为应对上海国际会展密集带来的集中客流，边检站与地方公安机关建立跨部门联动机制，展前共享外籍展商身份与行程信息，提前制定勤务预案、前置警力开台引导分流；同时在全国口岸率先推行入境外国人精准分区分类查验，将排队时长稳定控制在三十分钟左右，并依托精准勤务辅助系统与空港态势感知系统调配勤务，在T2航站楼列装新一代智能验证台、增设快捷通道。下一步将与机场及航司协作简化快捷通道信息核验流程，提升中转便利化水平。"}, {"a": "item-global_migration-4", "t": "新斯科舍省暂停多数国际护士执照申请", "e": "Nova Scotia pauses most international nurse licence applications until May 4, 2027", "s": "全球移民管理热点", "r": 3, "k": ["加拿大", "新斯科舍省", "国际护士", "执业许可", "工作授权", "医疗人力", "移民劳工"], "src": "加拿大移民资讯网", "u": "https://ircc.com/news/nova-scotia-pauses-most-international-nurse-licence-applications-until-may-2027", "sum": "事件12-01、报道12-22｜加拿大新斯科舍省护理与助产监管机构自12月1日起要求所有护理执照申请者先证明具备加拿大合法居留与工作授权，导致多数国际护士申请通道暂停至明年五月四日。相关报道于12月22日发布，指出在美国受训的注册护士及已获新斯科舍省明确注册护士或执业护士工作邀约的国际护士仍可在有限条件下申请。该机构表示，缺少工作授权证明的申请将被拒绝并结案，重开后多数国际申请需提交北美护理协会评估报告及过渡期实践教育证明，意在把国际医疗人力引入与本地岗位和合法用工相衔接。", "b": "事件12-01、报道12-22｜加拿大移民资讯网12月22日刊文称，新斯科舍省护理与助产监管机构已收紧国际护理人员执业准入，自2026年12月1日起要求所有申请护士执照者先证明拥有加拿大合法居留身份及工作授权。由于多数境外受训护士尚不具备这一前置条件，该省暂停受理大多数国际护士执照申请，暂停期延续至明年五月四日。报道说明，政策并非全面切断国际申请：在美国完成培训并持有相应资格的注册护士，以及已取得新斯科舍省注册护士或执业护士明确聘用邀约的国际护士，仍可依有限通道提交材料并接受审核；监管机构在暂停期间继续处理已完成身份与工作授权核验的案件。按照安排，申请通道重开后，多数国际申请人还须提供北美护理协会咨询报告，并完成过渡到本地实践所需的教育培训，方可进入正式注册程序。此轮调整与加拿大近年来对国际医疗人力依赖度上升、同时加强用工合规审查的趋势一致：一方面各省以执照发放作为调节医护人力供给的闸门，另一方面把合法工作授权前置，防止无授权人员在等待执业资格期间进入本地劳动力市场。对拟经省提名或工作许可渠道赴加的国际护士而言，聘用合同与身份路径的匹配度由此成为决定因素；对省内医疗机构而言，短期内填补护理岗位空缺的难度可能上升。文章提醒申请者关注监管机构的后续指引，并提前准备学历认证、工作邀约及授权证明等材料。"}, {"a": "item-global_migration-5", "t": "美报告称移民执法局拘捕逾六千八百名公民", "e": "Roll Call: ICE Arrested 6,800 U.S. Citizens in First 18 Months of Trump's Second Term", "s": "全球移民管理热点", "r": 3, "k": ["美国", "移民执法局", "美国公民", "拘捕数据", "拘留死亡", "国会监督", "执法透明"], "src": "今日民主", "u": "https://www.democracynow.org/2026/12/22/headlines/roll_call_ice_arrested_6_800_us_citizens_in_first_18_months_of_trumps_second_term", "sum": "事件12-22、报道12-22｜美国媒体12月22日援引《点名报》披露的数据报道，联邦移民与海关执法局在特朗普第二任期头十八个月内逮捕超过6800名美国公民，远高于该机构公开数据库此前显示的数量。报道称，这一数字是在众议院民主党人持续追问后由联邦移民官员提供的，引发对大规模执法行动中身份核验与数据公开机制的质疑。报道同时提及，一名墨西哥移民在田纳西州医院死亡，据称距其被拘留仅四天，墨西哥方面要求调查；自特朗普本届任期开始以来，已有至少六十人在移民执法拘留期间死亡，其中今年超过三十人。报道称该数据由联邦移民官员在众议院民主党人持续追问后提供，与机构公开数据库记录存在明显落差；截至目前，相关机构尚未逐项披露全部个案案情与后续处理结果。", "b": "事件12-22、报道12-22｜美国新闻节目「今日民主」12月22日头条汇总《点名报》最新调查报道称，联邦移民与海关执法局在特朗普第二任期最初十八个月内共逮捕逾6800名美国公民，这一规模显著高于该机构公开数据库所披露的数字。报道称，真实数据是在众议院民主党议员持续施压后由联邦移民官员向国会提供，反映出执法统计公开与内部记录之间存在落差，也再次引发围绕大规模街头执法中身份误判、程序保障与监督机制的争论。同一报道还提到另一起争议事件：一名墨西哥籍移民在田纳西州一家医院死亡，据称其在被移民执法部门拘留仅四天后送医，墨西哥当局已要求就此展开调查。报道援引的统计称，自特朗普本届任期开始至今，至少有六十人在移民执法拘留期间死亡，其中仅今年就超过三十人，为该机构近年最高水平。这两组数据分别涉及执法对象边界与拘留期间健康安全，均属于美国移民治理中受到国会、媒体与民间组织持续审视的议题。需要说明的是，上述数字来自《点名报》依据联邦官员披露所作的汇总，相关机构尚未就全部个案逐项发布完整说明，报道亦未列出每名被捕公民的具体案情与后续处理结果。对态势跟踪而言，该消息的核心价值在于揭示美国移民执法数据透明度争议与拘留死亡风险，而非单一案件结论，后续需关注国会听证、监察长报告及墨西哥方面的交涉进展。"}, {"a": "item-border_security-1", "t": "尼日利亚关闭部分对尼日尔边境口岸", "e": "Nigeria shuts some Niger border crossings over refugee influx", "s": "全球边境安全热点", "r": 5, "k": ["尼日利亚", "尼日尔", "边境口岸", "关闭", "游牧民", "跨界安全", "难民涌入", "特别工作组"], "src": "路透社（The Star 转载）", "u": "https://www.thestar.com.my/news/world/2026/12/22/nigeria-shuts-some-niger-border-crossings-over-refugee-influx", "sum": "事件12-21、报道12-22｜尼日利亚内政部长通吉-奥乔12月21日晚间宣布，总统蒂努布在听取安全简报后下令立即关闭与尼日尔之间的部分边境口岸，以阻止被尼日尔驱逐的马哈米德阿拉伯游牧民涌入。部长称约贝州与博尔诺州已甄别登记超过2万人，较上周的1.3万人明显上升；情报显示乍得湖周边武装与犯罪组织试图利用人口流动渗透，尼方已设立特别跨部门边境安全工作组，并正与尼日尔、乍得、联合国及非盟磋商外交解决方案。尼日利亚与尼日尔共享约1500公里边界，横跨七个州。此次关闭属定向措施而非全面封边，官方未公布具体涉及哪些通道及数量；尼日尔方面暂未回应路透社置评请求，马哈米德社群亦称迪法阿拉伯人，广泛分布于萨赫勒地区。", "b": "事件12-21、报道12-22｜路透社12月22日自尼日利亚迈杜古里与阿布贾发出报道，引述内政部长奥卢本米·通吉-奥乔12月21日晚的表态称，总统博拉·蒂努布已下令立即关闭尼日利亚与尼日尔之间的部分边境通道。此前尼日尔当局要求马哈米德阿拉伯社群在年底前离开，数千名该社群成员随后涌入尼日利亚东北部约贝州。部长披露，约贝州与博尔诺州累计完成身份甄别与登记的人数已超过2万，而一周前为1.3万，增幅显著。他强调，安全情报显示活跃于乍得湖区域的犯罪与武装团体正试图利用这批流动人口实施渗透，促使联邦政府收紧边境管控并组建专门安全工作组。两国边界长约1500公里，跨越尼日利亚七个州，管控压力长期存在；尼日利亚同时仍在应对持续多年的伊斯兰主义武装叛乱，北部防线安全形势本已紧张。尼日尔方面指控马哈米德社群成员涉及军火贩运与威胁和平；人权观察组织12月22日发表评论称，尼日尔自四月起拒绝向该群体提供教育、饮水与公共医疗保障并没收身份证件，呼吁立即停止驱逐。通吉-奥乔表示，尼日利亚正就局势与尼日尔、乍得、联合国及非洲联盟保持沟通，寻求外交途径化解。此次定向关闭部分口岸而非全面封边，体现尼日利亚试图在人道接纳压力与跨境安全风险控制之间取得平衡，也为萨赫勒地区因气候与族群冲突引发的人口移动及其安全外溢提供了最新观察样本。"}, {"a": "item-border_security-2", "t": "泰国逮捕甲米离岛人口贩运涉案女子", "e": "Thai authorities arrest suspect tied to island trafficking camps", "s": "全球边境安全热点", "r": 5, "k": ["泰国", "甲米", "人口贩运", "离岛拘禁", "罗兴亚人", "孟加拉国", "勒索赎金", "跨国执法"], "src": "路透社（The Star 转载）", "u": "https://www.thestar.com.my/news/world/2026/12/22/thai-authorities-arrest-suspect-tied-to-island-trafficking-camps", "sum": "事件12-21、报道12-22｜泰国甲米府当局12月21日晚发布通报，警方逮捕涉嫌参与人口贩运网络的女子米纳·帕克迪，另两名在逃嫌疑人分别是柴瓦特·伊安昌与维拉武特·奇秋亚。三人被控共谋人口贩运、非法拘禁与勒索赎金，涉嫌监管甲米府外海离岛上的拘禁营地并采购物资；至少240名孟加拉国与罗兴亚移民被以赴马来西亚务工为诱饵囚禁于营地，每日仅获一餐，逃跑者遭殴打。事件源于两名孟加拉国男子泅渡逃生后报案，泰国警方随后展开搜救并分批安置获救者。警方内部文件显示，营地以铁丝网与竹篱分隔，被拘者每日仅获一餐，试图逃跑者遭殴打、部分遇难者尸体被抛入海中；获救人员经体检后将移交地方当局甄别是否属贩运受害者。", "b": "事件12-21、报道12-22｜路透社12月22日报道，泰国南部甲米府官员于12月21日晚间发表声明，确认警方已逮捕一名涉嫌参与跨国人口贩运网络的女性米纳·帕克迪。该网络共涉及三名被通缉者，另外两名嫌疑人柴瓦特·伊安昌与维拉武特·奇秋亚仍在逃。三人被控共谋人口贩运、非法拘禁及扣押人质索取赎金等罪名，警方认为他们在「监管拘禁营地与筹措营地运营资产」方面扮演角色。路透社查阅的泰国警方内部文件显示，米纳涉嫌为甲米外海岛屿上的营地采购食品，这些营地多为简易露天设施，部分区域以铁丝网和竹篱分隔，至少关押了240名孟加拉国公民与罗兴亚移民。幸存者此前供称，蛇头以到马来西亚就业为诱饵招揽偷渡客，上岛后每日只提供一餐，试图逃脱者会遭到殴打，部分死亡者尸体被抛入海中；内部文件未载明死亡人数与身份。案件起于上周两名孟加拉国男子泅水逃至甲米府村庄报警，随后泰国当局展开大规模搜救，从多个营地救出数百人。甲米公共卫生团队负责人阿提猜·诺普诺布表示，获救者身体状况总体正常，仅少数人有酸痛或感冒症状，健康检查后将移交地方当局开展背景问询，并甄别是否符合人口贩运受害者资格。泰国长期是孟加拉国与缅甸移民经陆海路线前往马来西亚的中转地，其中亦包括逃离缅甸冲突的罗兴亚人；此案显示贩运集团正向监管薄弱的海上离岛转移，跨境招募、海上运输、暴力拘禁与勒索形成完整链条。"}, {"a": "item-border_security-3", "t": "欧委会通报出入境系统运行与拒入境数据", "e": "EC Midday press briefing of 22/12/2026 (MIGRATION - Exit-entry system: Q&A)", "s": "全球边境安全热点", "r": 5, "k": ["欧盟", "出入境信息系统", "边境查验", "拒绝入境", "内部安全", "生物识别", "申根区", "圣诞客流"], "src": "欧盟委员会", "u": "https://audiovisual.ec.europa.eu/en/video/I-299845", "sum": "事件12-22、报道12-22｜欧盟委员会12月22日午间记者会就出入境信息系统运行情况答问，发言人称系统已运行一年有余，各成员国累计登记超过2.7亿次出入境记录，由此产生近10万次拒绝入境，其中逾4300人因对内部安全构成威胁被拒。委员会表示，几乎所有边境检查点已为圣诞季客流增配人员与自助设备，但个别口岸落实进度仍不足，将向相关成员国持续提供技术支持并督促全线与所有口岸投入完整运行，以保障申根区整体安全与生物识别查验成效。发言人回应个别成员国落实滞后问题时强调，只有在全部边境检查点完整覆盖的前提下，申根区整体安全效益才能充分释放，委员会将继续向相关国家提供技术与协调支持。", "b": "事件12-22、报道12-22｜欧盟委员会视听服务发布的12月22日午间记者会实录显示，委员会发言人在回答关于出入境信息系统落实情况的提问时，集中披露该系统运行一年多以来的汇总数据。他指出，系统已在多数成员国顺畅运行，以现代化登记与核查取代纸质盖章，累计登记超过2.7亿次入境与出境记录；依托系统比对，各成员国作出近10万次拒绝入境决定，其中超过4300人因被认定对欧盟内部安全构成威胁而遭拒入，凸显生物识别与出入境台账在筛查高风险人员方面的作用。发言人同时回应了个别成员国落实滞后的质疑，承认虽几乎所有边境检查点都已针对圣诞出行高峰增派人员、增设自助服务终端并由航空公司提前提示旅客，但少数口岸的推进仍不充分，委员会正与相关成员国保持密切沟通，优先目标是在全部边境检查点实现系统完整运行，因为只有在申根区整体覆盖的情况下，系统的安全效益才能充分释放。委员会强调，将向需要加快整改进度的成员国继续提供技术与协调支持，并敦促各国承担相应责任。12月22日的表态既给出总体运行规模，也确认了局部缺口，是评估欧盟外部边境数字化管控进度的重要官方口径。"}, {"a": "item-border_security-4", "t": "乌克兰破获向罗马尼亚非法偷渡团伙", "e": "A scheme to illegally smuggle people into Romania for $32,000 was uncovered in Bukovina", "s": "全球边境安全热点", "r": 4, "k": ["乌克兰", "罗马尼亚", "非法偷渡", "边防局", "布科维纳", "有组织犯罪", "检查站绕行", "查扣车辆"], "src": "乌克兰新闻网", "u": "https://ua.news/en/ukraine/na-bukovini-vikrili-skhemu-nezakonnogo-perepravlennia-do-rumuniyi-za-32-tisiachi", "sum": "事件12-22、报道12-22｜乌克兰国家边防局西部地区管理局12月22日通报，在布科维纳地区破获一起绕过边境检查站将人员非法送往罗马尼亚的偷渡案。组织者通过即时通讯软件招揽「客户」，拉拢两名切尔诺夫策州居民接应三名来自基辅、扎波罗热与伊万诺-弗兰科夫斯克的男子，三人合计支付3.2万美元。行动中两车前后配合探路并运送人员，边防人员封锁车辆拘捕同伙、查扣两辆汽车，并在「多佐尔」特种部队支援下追查主要组织者，案件由切尔诺夫策州检察院指导。通报还提到，十二月十五日在伊万诺-弗兰科夫斯克州另有三人因在战时组织将应征入伍人员偷运至欧盟国家被拘留，显示西部边境非法通道与兵役规避问题交织。", "b": "事件12-22、报道12-22｜乌克兰新闻网12月22日援引国家边防局西部地区管理局通报称，边防人员在布科维纳地区查获一起有组织非法越境案件，涉案团伙通过绕开官方检查站的方式，将人员偷运至邻国罗马尼亚。调查显示，主要组织者借助即时通讯工具物色有意购买偷渡服务的人员，并发展两名切尔诺夫策州居民作为同伙，负责接应三名「客户」、把他们送至边境一带并指引越境路线。三名欲非法出境者分别来自基辅、扎波罗热与伊万诺-弗兰科夫斯克，合计向团伙支付3.2万美元。行动当日，团伙分乘两辆车行动：前车负责探查沿途巡逻队与检查站位置，紧随其后的微型客车搭载偷渡人员；在边防人员实施拦截时，嫌疑人一度试图驾车逃离，但车辆被封锁，整个团伙被控制。两名同伙依据《乌克兰刑事诉讼法》第208条被拘留，两辆涉案汽车被查扣，警方正继续追查主要组织者下落。此次行动获得「多佐尔」特种部队武力支援，程序上由切尔诺夫策地区检察院指导。通报还提及，此前执法部门已于12月15日在伊万诺-弗兰科夫斯克州沃罗赫塔拘留三名男子，其涉嫌在战时状态下组织把应征入伍公民绕开检查站偷运至欧盟国家，并已收取2000美元预付款；另有一名利沃夫州男子因驾驶伪装救护车运送适龄应征人员被捕。一连串案件显示，乌克兰西部边境的非法通道与战时兵役规避、跨境劳务需求交织，边防部门正以特种力量与检方联动方式强化查堵。"}, {"a": "item-border_security-5", "t": "韩国从七国遣返一百四十六名境外嫌犯", "e": "146 Overseas Criminal Suspects Repatriated to South Korea", "s": "全球边境安全热点", "r": 4, "k": ["韩国", "柬埔寨", "引渡", "强制遣返", "跨国犯罪", "毒品走私", "电信诈骗", "联合执法"], "src": "朝鲜日报", "u": "https://www.chosun.com/english/national-en/2026/12/22/M33IXG4H3BHLFIJOHF2K4JD64A", "sum": "事件12-22、报道12-22｜韩国跨部门「跨国犯罪特别应对工作组」12月22日上午通报，自11月23日至12月22日已从七个国家押回146名涉毒、电诈等跨国犯罪在逃或服刑嫌疑人，其中22日晨自柬埔寨批量遣返46人，包括38人经正式引渡程序、8人强制遣返，引渡规模创历史新高。被押回者包括涉嫌2019年至2022年六次走私分发10.6公斤冰毒、在柬埔寨服刑期间仍疑似继续供毒的65岁「柬埔寨毒王」，以及涉案金额分别达422亿与591亿韩元的诈骗团伙头目。按来源国统计，除柬埔寨外还包括中国二十九人、越南二十五人、菲律宾十八人、老挝十人、泰国九人与马来西亚九人；法务部称下一步将追查关联犯罪组织并追缴犯罪所得。", "b": "事件12-22、报道12-22｜朝鲜日报英文版12月22日报道，韩国法务部与警察厅牵头的多部门「跨国犯罪特别应对工作组」当日上午发布通报，自11月23日至12月22日累计从七个国家将146名跨国犯罪嫌疑人遣返或引渡回韩国，其中12月22日晨经仁川国际机场第二航站楼自柬埔寨批量押回46人。这46人中，38人通过正式引渡程序移交、8人依柬埔寨法律被强制遣返，单次正式引渡人数为历次最大规模；此前同类批量押解仅见于去年十月与今年一月。韩方透露，此次押回的核心人物包括65岁的A某，外号「柬埔寨毒王」与「第二个朴王烈」，涉嫌2019年至2022年间六次向韩国走私并分发共10.6公斤冰毒，2020年已在柬埔寨被判处二十二年监禁，仍涉嫌在服刑期间向韩国境内供货，韩方经与柬方谈判以临时引渡方式将其带回，其同案40岁同伙亦一并押回。同时被遣返的还有涉嫌以投资咨询聊天室与恋爱诈骗骗取220名受害人约422亿韩元的团伙头目B某，以及涉嫌冒充检察机关与金融监督院等机构、从433名受害人处窃取约591亿韩元并拘禁女性实施性剥削的C某。按来源国统计，除柬埔寨46人外，中国29人、越南25人、菲律宾18人、老挝10人、泰国9人、马来西亚9人。法务部此前邀请柬埔寨司法部官员赴韩磋商，并以部长名义致函推动合作，行动由法务部与警察厅联合指挥。韩国政府表示，下一步将追查与押回人员关联的犯罪组织，并追踪追缴藏匿于境内外的犯罪所得。"}, {"a": "item-border_security-6", "t": "欧盟检察署查处波兰九十六吨制冷剂走私", "e": "Poland: EPPO investigates suspected smuggling of more than 96 tonnes of refrigerant gases", "s": "全球边境安全热点", "r": 4, "k": ["欧盟检察署", "波兰", "制冷剂走私", "海关监管", "跨境有组织犯罪", "增值税欺诈", "斯洛伐克", "查扣"], "src": "欧盟检察署", "u": "https://www.eppo.europa.eu/media/news/poland-eppo-investigates-suspected-smuggling-more-96-tonnes-refrigerant-gases-2026-12-22_en", "sum": "事件12-22、报道12-22｜欧盟检察署12月22日通报，其卡托维兹办公室就涉嫌向波兰走私逾96吨制冷剂气体开展调查行动，与斯洛伐克方面正在办理的660万欧元海关与增值税欺诈案直接关联。上周执法人员在克拉科夫与热舒夫七处场所搜查，拘留一名嫌疑人，普热梅希尔海关税务部门查扣138只装有制冷剂的钢瓶、41只空瓶及电子设备、文件与现金。涉案货物市值逾180万欧元，被指脱离海关监管后非法投放欧盟市场，估算造成约54万欧元公共预算损失。调查同时涵盖涉嫌参与跨多个欧盟成员国活动的有组织犯罪集团；上游线索来自斯洛伐克一起虚报复出口案，涉案货物自中国进口后滞留欧盟市场销售，估算损失达六百六十万欧元。", "b": "事件12-22、报道12-22｜欧盟检察署12月22日于卢森堡发布新闻稿，通报其波兰卡托维兹办公室针对涉嫌走私超过96吨制冷剂气体的案件采取调查措施。该案与检察署斯洛伐克办公室正在办理的一起涉案金额660万欧元的海关与增值税欺诈案密切相关。上周，调查人员依据司法许可对克拉科夫与热舒夫两市七处相关场所实施搜查，这些场所关联两名自然人与两家在波兰注册的公司，行动中拘留一名嫌疑人；负责边境与内陆查缉的普热梅希尔喀尔巴阡海关税务办公室查扣138只装有制冷剂气体的钢瓶、41只空钢瓶，以及笔记本电脑、手机、账簿文件与现金。检方估算，涉案制冷剂市场价值超过180万欧元（约770万兹罗提），被怀疑先将货物非法移出海关监管，再未经申报投入欧盟内部市场流通，由此造成公共预算约54万欧元损失，其中关税约11.7万欧元、增值税约42.3万欧元。调查同时涵盖涉嫌参与跨多个欧盟成员国活动的有组织犯罪集团。波兰案件的上游线索来自斯洛伐克调查：该案涉及自中国进口的制冷剂被虚报为复出口至欧盟以外国家，实际却滞留欧盟境内销售，相关损失估计达660万欧元。欧盟检察署强调，所有涉案人员在波兰法院作出有罪判决前均享有无罪推定，案件由波兰司法机关与海关部门协同推进。此案显示欧盟外部边境海关监管与内部市场增值税稽核正通过跨国检察机制联动，针对受配额管制的氟化温室气体非法贸易形成闭环打击。"}, {"a": "item-border_security-7", "t": "美要求赴美航班人员签署未赴刚果（金）证明", "e": "Notice of Order Continuing Requirement for Attestation by All Persons Arriving in the United States From Any Foreign Country Via Transportation by Aircraft", "s": "全球边境安全热点", "r": 3, "k": ["美国", "联邦公报", "入境证明", "刚果（金）", "航空口岸", "疾病防控", "边境管控", "疫情监测"], "src": "美国联邦公报", "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26019/notice-of-order-continuing-requirement-for-attestation-by-all-persons-arriving-in-the-united-states", "sum": "事件12-17、报道12-22｜美国疾病控制与预防中心12月17日签署、12月22日刊登于《联邦公报》的命令继续要求，所有自外国乘机抵达美国的人员须签署证明，声明过去二十一天内未到过刚果民主共和国。命令于12月18日生效，生效期延续至明年三月十八日，覆盖旅客、机组及货运航班相关人员；航空公司须核验并保存证明至少四十二天，个人作虚假声明可依美国法典第十八编第1001条被起诉。背景为该国本迪布焦病毒病疫情，截至十二月十五日已报告一万二千三百四十六例确诊，属进行中的入境卫生与边境管控措施。", "b": "事件12-17、报道12-22｜美国《联邦公报》12月22日刊载美国疾病控制与预防中心签发的命令通知（编号2026-26019，91 FR 84662），继续维持针对所有自任何外国经航空运输抵达美国人员的旅行证明要求。该命令由疾控中心于12月17日签署，12月18日23时59分（美国东部时间）起生效，有效期延续至明年三月十八日同一时刻。依命令规定，无论是美国公民、永久居民还是外籍旅客，以及机组人员和货运航班相关人员，均须在登机或抵达环节签署书面证明，声明自己在过去二十一天内未曾到过刚果民主共和国；对未能按要求签署者，航空公司不得允许其登机或须依指引处置。承运航空公司负有核验义务，并须将签署完成的证明保存至少四十二天以备主管部门查验；个人如作出虚假陈述，可依据《美国法典》第十八编第1001条被追究刑事责任。疾控中心在说明中指出，措施依据为刚果民主共和国持续的本迪布焦病毒病疫情，截至12月15日当地已报告12346例确诊与6678例死亡，存在经国际航空口岸输入的公共卫生风险。该命令系对既有入境卫生要求的延续与更新，体现美国把公共卫生筛查嵌入航空边境查验流程的做法，对相关航线旅客、航空公司合规操作及西非与中非方向的人员流动形成持续约束。后续执行效果与是否调整适用范围，需关注疾控中心在公报上发布的后续通知。"}, {"a": "item-usa-1", "t": "国土安全部送交边境设施豁免裁定", "e": "Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended", "s": "美国移民与边境管理", "r": 5, "k": ["国土安全部", "边境设施", "法律豁免", "亚利桑那州", "联邦公报", "移民改革法"], "src": "美国联邦公报", "u": "https://www.federalregister.gov/public-inspection/2026-26175/determination-illegal-immigration-reform-and-immigrant-responsibility-act", "sum": "事件12-22、报道12-22。美国国土安全部于美东时间12月22日上午将一份依据1996年《非法移民改革与移民责任法》第102条的裁定送交《联邦公报》公开检查，文号2026-26175，尚未正式刊登，定于次日刊登。直读原文可见，裁定涉及亚利桑那州图森区段163号至140号界碑之间的边境屏障与配套道路建设，拟豁免美国法典第25编第324条及联邦法规第25编第169部分等法律限制。DATES栏仍为占位符，明确写明自《联邦公报》刊登之日起生效，故只能表述为送交公开检查、定于次日刊登，不得视作已刊登或已生效。此举延续联邦政府在西南边境加快补齐物理屏障与巡逻通道的做法，其对部落土地审批程序及地方司法争议的影响需继续跟踪。", "b": "事件12-22、报道12-22。美国国土安全部部长办公室于美东时间12月22日8时45分向《联邦公报》提交公开检查文件，文号2026-26175，共4页，标注的预定刊登日为次日，目前仍处于未刊登状态。文件标题为依据1996年《非法移民改革与移民责任法》（经修订）第102条作出的裁定。该条授权国土安全部部长在认定必要且符合公共利益时，可豁免阻碍边境屏障、道路及相关设施建设的现行法律要求。经核对公开检查版原文，本项目位于亚利桑那州图森区段，范围为163号至140号边境界碑之间，涉及边境设施及通行道路的修建与改善；明确列出的豁免对象包括美国法典第25编第324条以及联邦法规第25编第169部分，均与印第安部落土地使用许可相关。原文DATES栏保留「自《联邦公报》刊登之日起生效」的占位表述，页脚亦注明文件已归档、定于次日刊登，因此本条严格按「送交《联邦公报》公开检查、定于次日刊登」记录，不写「已刊登」，也不把公开检查等同于正式生效。从态势看，西南边境的物理屏障补建与相关行政豁免仍是联邦移民与边境管理的核心抓手；此类豁免裁定通常伴随部落权益、环境影响与土地审批方面的法律争议，后续正式刊登文本及可能引发的诉讼值得关注。"}, {"a": "item-usa-2", "t": "司法部公布得州七人走私移民起诉书", "e": "7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers", "s": "美国移民与边境管理", "r": 5, "k": ["美国司法部", "人口走私", "得克萨斯州", "未成年人", "边境检查站", "起诉书"], "src": "美国司法部", "u": "https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children", "sum": "事件12-21、报道12-22。美国司法部于美东时间12月21日宣布，得克萨斯州西区联邦法院当日解封一份起诉书，指控七名被告合谋运输、藏匿并掩护非法移民躲避执法，受害人中包含未成年人。检方称，该走私网络自2026年5月至少持续至12月16日，将移民从拉雷多藏匿点送往圣安东尼奥再转运至美国内陆，累计实施或试图实施二十余次运输；嫌犯把人员藏在跑车后备箱内，再将车辆装上汽车运输拖车伪装成合法商品车货运，并安排望风车在35号州际公路拉雷多北侧边境巡逻检查站附近通报执法动态、指引通关车道，专挑车流高峰或换班时段过关。若定罪，每名被告最高可判十年监禁。案件由国土安全调查局与边境巡逻队等联合侦办，属国土安全特遣队行动；起诉书仅为指控，被告推定无罪。", "b": "事件12-21、报道12-22。美国司法部发言人办公室于美东时间12月21日发布第26-1521号新闻稿，宣布得克萨斯州西区联邦地区法院当日解封一份针对七名被告的联邦起诉书。控罪为合谋运输、藏匿及掩护非法移民以躲避执法部门发现，具体案情显示该组织至少自2026年5月运作至12月16日，把非法移民（含未成年人）从拉雷多藏匿屋送往圣安东尼奥，再向美国内陆转运，累计实施或试图实施二十余次运输。起诉书披露的作案手法包括：将移民塞进跑车后备箱，把载人的跑车置于汽车运输平板拖车上，使整车外观看似合法的商品车运输；同时在拉雷多北侧35号州际公路边境巡逻检查站附近踩点，专挑车流高峰或巡逻人员换班时段通过，并派出望风车辆提前通报执法动向、建议走哪条检查车道。文中列举多起具体事件，包括8月17日两起拖车藏人、8月22日一辆车驾驶座与后排座之间脚踏板上藏匿一名14岁少年、9月26日拖车内四名移民中有三名未成年人，以及11月18日嫌疑人在高速追逐并穿越牧场铁丝网后弃车逃逸，警方在车内发现五名移民（含两名未成年人）。案件由国土安全调查局圣安东尼奥办事处牵头，联合边境巡逻队、海关与边境保护局国家定位中心及得州公共安全部门侦办，属国土安全特遣队行动与阿尔法联合特遣队支持范围。七名被告包括拉雷多居民与一名达拉斯居民，若被定罪每项合谋罪最高可处十年监禁；司法部同时强调起诉书仅为指控，被告在依法证明有罪前推定无罪。"}, {"a": "item-usa-3", "t": "司法部指控十二名帮派成员涉走私移民", "e": "12 Tren de Aragua Members Charged with Racketeering, Sex Trafficking, and Committing Over 25 Robberies Across the United States Following Homeland Security Task Force Investigation", "s": "美国移民与边境管理", "r": 4, "k": ["美国司法部", "跨国帮派", "走私移民", "敲诈勒索", "国土安全特遣队", "起诉书"], "src": "美国司法部", "u": "https://www.justice.gov/opa/pr/12-tren-de-aragua-members-charged-racketeering-sex-trafficking-and-committing-over-25", "sum": "事件12-21、报道12-22。美国司法部于美东时间12月21日宣布，纽约南区联邦地区法院解封一份43项罪名的起诉书，指控12名非法入境的「阿拉瓜列车」帮派成员涉敲诈勒索共谋、抢劫共谋、跨州运输赃物共谋、性贩运共谋，以及为不道德目的合谋走私移民入境与枪支犯罪。检方称该团伙在2023年11月前后至2026年8月间在全美实施约28起抢劫或未遂抢劫，主要针对珠宝店、餐馆、酒吧等商业场所的经营者与顾客；约10名被告已在州或联邦羁押中，另有2人在逃。司法部长称被告均在前一届政府任内非法入境。该案由国土安全特遣队跨部门调查，体现联邦将跨国犯罪组织与非法移民执法合并打击的趋势。", "b": "事件12-21、报道12-22。美国司法部于美东时间12月21日公布，纽约南区联邦地区法院解封了一份43项罪名的起诉书，起诉12名被认定为非法移民且属于「阿拉瓜列车」组织的成员。控罪涵盖敲诈勒索共谋、抢劫共谋、跨州运输赃物共谋、性贩运共谋、为不道德目的合谋走私移民入境以及枪支犯罪等。根据司法部披露，被告及其同伙在2023年11月前后至2026年8月前后，在全美多地实施约28起抢劫或试图抢劫，目标多为珠宝店、餐馆、酒吧及其他商业场所的经营者与顾客。司法部长在通报中称，这12名被告均在前一届政府任内非法入境，并强调国土安全特遣队正持续拆解跨国犯罪组织；目前约10名被告处于州或联邦羁押状态，另外2人仍在逃。起诉书还列明多项具体抢劫与枪支指控及各被告对应的最高刑期，其中多项涉暴力重罪可判最高终身监禁并附强制最低刑期。本案是国土安全特遣队机制的又一执法成果，也反映出美方将边境非法入境、帮派暴力与有组织经济犯罪纳入同一司法打击链条的政策取向。司法部按惯例注明，起诉书仅载指控，所有被告在被依法证明有罪前推定无罪，案件后续审理与在逃人员追捕仍需跟踪。"}, {"a": "item-usa-4", "t": "西雅图法官令释放机场登机桥被捕女子", "e": "U.S. Judge orders release of woman arrested by ICE on the jet bridge at Seattle's airport", "s": "美国移民与边境管理", "r": 5, "k": ["联邦法院", "移民与海关执法局", "人身保护令", "正当程序", "西雅图机场", "释放"], "src": "印度教徒报（转引美联社）", "u": "https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece", "sum": "事件12-21、报道12-22。西雅图西区联邦地区法官金伯莉·埃文森于12月21日批准一名25岁女子的人身保护令申请，命令移民与海关执法局释放被羁押的索菲娅·拉龙多·埃尔南德斯·梅希亚，律师证实她已于当晚从塔科马移民处理中心获释。她与父亲于11月21日在西塔国际机场登机桥被便衣执法人员带走，现场视频曾广泛传播，父亲上周已缴保释金获释。法官认定，执法局在无逮捕令、无事先通知与听证的情况下羁押逾一月，且移民法官以勾选表格拒绝保释却未说明理由，违反宪法第五修正案正当程序条款；并裁定除非出现紧急情形，不得在未举行听证、由政府证明其属潜逃风险或社区威胁前再次拘押。", "b": "事件12-21、报道12-22。据美联社报道并由《印度教徒报》于北京时间12月22日刊发，美国华盛顿西区联邦地区法院法官金伯莉·埃文森于当地时间12月21日裁定，移民与海关执法局对索菲娅·拉龙多·埃尔南德斯·梅希亚（25岁）的羁押违反宪法正当程序，批准其人身保护令申请并命令立即释放；代理律师奥尔加·卡塔拉证实，她已于12月21日晚间从塔科马西北移民处理中心获释，得以在圣诞节前与家人团聚。母女与父亲里卡多·拉龙多·门多萨（56岁）于11月21日在西塔国际机场登机前往加州参加洗礼时，在阿拉斯加航空登机桥上被便衣、蒙面的执法人员带走，现场手机视频在社交媒体广泛传播；父亲上周经移民法官批准缴纳1.5万美元保释金获释，女儿的保释申请则被以涉嫌妨碍执法人员逮捕其父为由拒绝，执法局另指其向执法人员泼热咖啡，当事人予以否认。法庭记录显示，执法局承认逮捕时未持逮捕令，且是在羁押后才将其认定为不予准入；当事人提交带时间戳的收据证明咖啡购于被捕前一小时以上，且并未向执法人员投掷。法官在裁定中指出，无犯罪记录、持有效工作许可、移民案件待决却被无理由羁押的现象「太过常见」，尽管全国法院已作出数以千计认定此类做法违宪的裁定，此类案件仍在发生，政府执行移民法律亦必须遵守宪法。裁定同时禁止除非出现紧急情形，在未给予充分通知并举行听证、由政府以明确且令人信服的证据证明其属潜逃风险或社区威胁前再次拘押。当事人2015年抵美，系父亲庇护申请受益人，2016年获移民局书面告知可在庇护申请裁定前停留，2025年与美国公民结婚，丈夫提交的亲属移民请愿在羁押期间获批、为后续取得永久居民身份铺路，绿卡调整身份申请仍待审，刑事指控则仍待联邦检察官决定是否提起。"}, {"a": "item-usa-5", "t": "移民执法局与得州审计长签就业核验协议", "e": "ICE and Texas comptroller sign historic agreement to strengthen employment eligibility compliance", "s": "美国移民与边境管理", "r": 4, "k": ["移民与海关执法局", "得克萨斯州", "就业资格", "工作场所执法", "合作协议", "I-9表"], "src": "美国移民与海关执法局", "u": "https://www.ice.gov/news/releases/ice-and-texas-comptroller-sign-historic-agreement-strengthen-employment-eligibility", "sum": "事件12-17、报道12-22。美国移民与海关执法局于美东时间12月21日发布通报（北京时间12月22日），代理局长戴维·文图雷拉与得克萨斯州审计长唐·赫芬斯于12月17日签署首个州级机构加入「政府与雇主移民合作协议」（IMAGE）的协议。该协议源于审计长对州审计长办公室合规情况的内部绩效审查，审查发现此前数届任期内联邦I-9就业资格表执行疑似存在系统性缺陷，审计长据此以正式举报线索形式致函国土安全部长与执法局，请求联邦审计得州所有政府机构与政府雇员的I-9合规情况。这是移民执法局首次与州级行政机关达成此类合作，标志工作场所移民合规核查由私营雇主向州政府部门延伸，为进行中的联邦与州协作提供新框架。", "b": "事件12-17、报道12-22。美国移民与海关执法局于美东时间12月21日发布新闻稿（北京时间12月22日），公布代理局长戴维·J·文图雷拉与得克萨斯州审计长唐·赫芬斯于12月17日签署「政府与雇主移民合作协议」（IMAGE）协议，这是该局首次与州级政府机构签署此类协议。IMAGE项目原为联邦与私营雇主之间的自愿合作机制，旨在通过一个已知雇主与联邦执法部门之间的信息沟通与自查框架，提升联邦I-9就业资格核验表的合规水平、防范身份与就业文件欺诈。通报称，此次签约的直接背景是赫芬斯上任后对得州审计长办公室自身合规状况发起的内部绩效审查，审查认为在此前几届管理层的执行中存在明显的系统性缺陷，未能严格落实联邦I-9要求。赫芬斯在致文图雷拉及国土安全部长马克韦恩·马林的信中，将有关可能违反联邦I-9法的情况作为正式线索提交，并请求联邦动用资源对州政府机构及政府雇员的就业资格开展审计。协议签署后，双方将围绕联邦就业资格法律的执行、政府雇员与政府雇主的文件核验以及合规整改建立协作。该安排既反映得州州级行政机关主动向联邦移民执法开放合规审查，也显示工作场所移民执法正从传统私营雇主扩展至州政府部门，后续其他州是否跟进及具体审计结果值得观察。"}, {"a": "item-usa-6", "t": "移民执法局通报墨西哥籍被拘者死亡", "e": "Illegal alien from Mexico passes away in Tennessee", "s": "美国移民与边境管理", "r": 3, "k": ["移民与海关执法局", "被拘押人员死亡", "田纳西州", "墨西哥籍", "死因调查"], "src": "美国移民与海关执法局", "u": "https://www.ice.gov/news/releases/illegal-alien-mexico-passes-away-tennessee", "sum": "事件12-18、报道12-22。美国移民与海关执法局新奥尔良外勤办公室于美东时间12月21日发布被拘押人员死亡通报（北京时间12月22日），称37岁墨西哥籍男子里卡多·罗哈斯-莫拉莱斯于12月18日在田纳西州诺克斯维尔田纳西大学医疗中心死亡，初步死因为高血压性脑出血，正式死因仍待进一步医学检验。通报称他于12月14日经287(g)联合执法行动被拘押并移交诺克斯县拘留设施等待遣返，12月17日设施医护发现其疑似癫痫发作后送医，12月18日由主治医生与近亲决定撤除生命支持。墨西哥方面已要求就此展开调查，事件仍在处理中。", "b": "事件12-18、报道12-22。美国移民与海关执法局新奥尔良外勤办公室于美东时间12月21日发布死亡通知（北京时间12月22日），通报37岁墨西哥籍男子里卡多·罗哈斯-莫拉莱斯于12月18日在田纳西州诺克斯维尔的田纳西大学医疗中心去世。执法局称，初步医学判断死因为高血压性脑出血，正式死因需等待进一步医学检验完成。按通报时间线，当事人于12月14日在一项287(g)联合执法任务伙伴参与的执法行动中被拦查，因非法居留被捕并移交诺克斯县拘留设施，等待遣返程序处理；12月17日设施医护人员在例行观察中发现其出现明显癫痫症状，由救护车转送田纳西大学医疗中心；12月18日，现场主治医生与其近亲属共同作出撤除生命维持设备的决定，随后宣告死亡。执法局记录还显示，当事人曾于2007年2月与2016年11月两次因未经检查非法越境被边境巡逻队逮捕，两次均获自愿遣返并离境，其后再次入境的日期与地点不详。据12月22日相关媒体报道，墨西哥方面已就其在羁押期间死亡要求调查，人权与移民权益团体亦持续关注羁押医疗与死亡通报机制。该案属进行中的后续核查事项，最终死因认定、医疗记录复核与墨美双边交涉仍需跟踪，本条按官方通报如实表述，不对责任归属作预判。"}, {"a": "item-eu-1", "t": "塞浦路斯公布非正常抵达较峰值降九成", "e": "Irregular migrant arrivals fall 30% as Cyprus steps up Schengen preparations", "s": "欧盟移民与边境管理", "r": 5, "k": ["塞浦路斯", "非正常抵达", "遣返", "绿线", "申根准备", "打击走私"], "src": "塞浦路斯邮报", "u": "https://cyprus-mail.com/2026/12/22/irregular-migrant-arrivals-fall-30-as-cyprus-steps-up-schengen-preparations", "sum": "事件12-22、报道12-22。塞浦路斯警察外国人及移民局12月22日举行年度通报会，公布2026年非正常抵达为1708人，较2025年的2444人下降约30%，较2022年的17434人下降逾90%；其中仅2人经海路抵达，1706人自绿线以北进入政府管制区。全年自愿与强制遣返合计9579人，其中自愿7044人、强制2535人，2022年至2026年累计遣返48376人；因非法居留被捕2709人，同比增约5%，另在12起走私案中逮捕16名嫌疑人。司法部长同时宣布将增补人员与技术装备以筹备加入申根区，移民局官员称正落实申根内部边界取消后的补偿性管控措施。", "b": "事件12-22、报道12-22。塞浦路斯警察外国人及移民局在12月22日的新闻发布会上提交2026年度工作数据，司法与公共秩序部长科斯塔斯·菲蒂里斯出席。副局长佩特罗斯·泽尼乌通报，2026年非正常抵达共1708人，较2025年的2444人下降约30%，较2022年峰值17434人降幅超过90%；历年数字依次为2022年17434人、2023年10994人、2024年6109人、2025年2444人。年内仅2人经海路抵达，远低于2025年的152人和2024年的2859人，其余1706人系从绿线以北越入政府管制区。遣返方面，2026年共有9579人返回原籍国，其中自愿7044人、强制2535人，低于2025年的11500人；2022年至2026年累计遣返48376人，2024至2026年遣返数超出非正常抵达数20910人，警方称2024年为转折点。执法方面，全年因非法居留逮捕2709人，较2025年的2581人增加约5%；共记录12起移民走私案件、逮捕16名嫌疑人，并遣返17名涉嫌走私者，过去一周还与英国基地当局合作捣毁两个在基地范围内活动的走私网络。警方抽查中检出非法居留者的比例已由此前的4%至7%降至1%至1.5%。部长表示，为筹备加入申根区，将在人员招聘与技术装备采购上按需要推进；移民局官员称两座国际机场此前被欧盟边境管理局评估指出的警力配置缺口已补齐，并正加紧落实申根内部边界取消后的补偿性管控措施，包括升级接收中心与扩容拘留设施。"}, {"a": "item-eu-2", "t": "兰佩杜萨沉船遇难人数升至二十人", "e": "Italy's Lampedusa migrant shipwreck death toll rises to 20", "s": "欧盟移民与边境管理", "r": 5, "k": ["意大利", "兰佩杜萨", "沉船", "搜救", "地中海航线", "遇难人数"], "src": "路透社（雅虎新闻刊载）", "u": "https://www.yahoo.com/news/world/articles/another-body-found-off-italys-120040397.html", "sum": "事件12-22、报道12-22。意大利海岸警卫队12月22日通报，搜救潜水员在兰佩杜萨岛附近海域找到一名6至8岁女童遗体，使上周移民船触礁事故的遇难人数由19人升至20人。事故发生在上周四夜间至周五凌晨，一艘自利比亚出发的橡皮艇在接近兰佩杜萨时撞上礁石；约32人在海上与岸上获救，此前周五至周六已寻获19具遗体，遇难者多为妇女和儿童。幸存者向当局表示仍有3人下落不明，其中一人渡海时落水、两人于触礁时失踪，搜救仍在继续。这是持续搜救行动出现的新进展。国际移民组织统计称，该航线今年死亡或失踪人数已超过1200人。", "b": "事件12-22、报道12-22。路透社12月22日援引意大利海岸警卫队消息报道，潜水员当天在兰佩杜萨岛附近海域打捞起一名年龄约6至8岁女童的遗体，使上周发生的移民船触礁事故死亡人数由19人升至20人。海岸警卫队发言人说，事故发生在上周四夜间至周五凌晨，一艘从利比亚启航的橡皮艇在驶近兰佩杜萨时撞上礁石；事发后约32人在海上和岸上获救，周五至周六期间共寻获19具遗体，其中多数为妇女和儿童。幸存者向当局表示，仍有3人下落不明，其中一人在渡海途中落水、另两人在触礁时失踪，搜救与身份确认工作仍在持续。兰佩杜萨位于突尼斯、马耳他与西西里岛之间，地处中地中海移民航线要冲。国际移民组织统计显示，上周五这场灾难已使该航线今年死亡或失踪人数超过1200人，凸显这条航线的高致死风险。此前相关报道已记录事故造成14人、15人及19人遇难的不同阶段数字，本次为搜救持续推进后出现的新进展，故按进行中事件的最新节点予以收录，不去重复此前已采集的阶段性伤亡通报。"}, {"a": "item-eu-3", "t": "西班牙称近四千无人陪伴未成年人滞留休达", "e": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says", "s": "欧盟移民与边境管理", "r": 4, "k": ["西班牙", "休达", "无人陪伴未成年人", "安置分流", "遣返请求", "人道主义"], "src": "印度教徒报", "u": "https://www.thehindu.com/news/international/nearly-4000-unaccompanied-minors-stranded-in-spains-ceuta-government-says/article71843625.ece", "sum": "事件12-21、报道12-22。西班牙看守领土政策部长安赫尔·维克托·托雷斯12月21日表示，今年7月至少8万名移民集中越境进入休达后，仍有近4000名无人陪伴未成年人滞留这座北非飞地，其他自治区不愿按2025年移民法改革承担接收义务，摩洛哥亦未回应遣返198人的请求。目前仅460人已转往本土，另有3152名成年人及随行未成年人在国家收容中心，警方工会估计还有数千人藏匿民宅或街头规避遣返。托雷斯呼吁人民党在上台后改变立场，称这已构成人道主义局面；摩洛哥内政部则称自8月2日起已有534名未成年人经围栏返回，其中400人为无人陪伴者。", "b": "事件12-21、报道12-22。据《印度教徒报》北京时间12月22日上午刊发的报道，西班牙看守政府领土政策部长安赫尔·维克托·托雷斯于当地时间12月21日在马德里与拉巴特同步表态称，今年7月至少8万名移民集中越境进入休达之后，仍有近4000名无人陪伴未成年人留在这座北非飞地，安置与遣返均陷入停滞。托雷斯披露，依据2025年生效的西班牙移民法改革，各自治区有义务接收来自承压地区的无人陪伴未成年人，但目前仅460人已转往本土，由人民党执政的多数自治区以该事件属安全危机、应由中央政府承担责任为由抵制执行；同时，西班牙向摩洛哥提出的遣返另外198名未成年人的请求至今未获答复，他并指出过去十余年摩方对类似请求亦未积极回应，提醒新政府若不调整口径，这些孩子将继续滞留飞地，并称当前是「人道主义局面」。统计数据显示，除无人陪伴未成年人外，另有3152名成年人及随行未成年人留在休达国家收容中心；警方工会估计还有数千人藏匿于民宅或街头以规避强制遣返。摩洛哥内政部则称，自8月2日起已有534名未成年人经休达与菲尼德克之间的围栏返回摩洛哥，其中400人为无人陪伴者，且返回仍在持续。此事与12月21日西班牙宣布休达急性移民紧急状态结束属不同议题，焦点在未成年人保护与地方分担争议，后续新政府上台后的安置安排值得跟踪。"}, {"a": "item-eu-4", "t": "欧盟偷渡制裁生效五日仍无列名对象", "e": "EU sanctions regime against migrant smugglers starts with no one on the list", "s": "欧盟移民与边境管理", "r": 4, "k": ["欧盟理事会", "偷渡制裁", "名单空缺", "一致同意", "资产冻结", "人口贩运"], "src": "布鲁塞尔信号", "u": "https://brusselssignal.eu/2026/12/eu-sanctions-regime-against-migrant-smugglers-starts-with-no-one-on-the-list/", "sum": "事件12-21、报道12-22。布鲁塞尔信号12月21日报道，欧盟针对移民走私与人口贩运的制裁机制自12月16日生效五天后，名单上仍无任何个人或实体被列名。该框架由欧盟外长理事会12月14日通过、次日刊登于《欧盟官方公报》，覆盖源自欧盟境外的有组织移民走私（含伪造旅行证件）、人口贩运、毒品与轻武器活动，允许冻结资产、禁止入境或过境；但每一项列名均须理事会27国一致同意，且列名理由不予公开，洗钱仅作为考量因素而非独立列名罪目。个人列名有效期至2027年12月17日（除非续期），框架本身有效至2029年12月17日。此前已采集框架设立消息，本条追踪生效后名单仍空这一新进展。", "b": "事件12-21、报道12-22。布鲁塞尔信号于12月21日（北京时间12月22日）报道，欧盟新设的移民走私与人口贩运制裁机制虽已于12月16日正式生效，但截至报道时尚无一名个人或一家实体被列入制裁名单。报道回顾，欧盟外交事务理事会于12月14日在欧盟外交与安全政策高级代表卡娅·卡拉斯主持下批准该法律框架，文本于次日刊登在《欧盟官方公报》，12月16日生效；机制覆盖源自欧盟境外、具普遍、系统或有组织性质并严重威胁欧盟安全的移民走私（含伪造旅行与身份证件）、人口贩运、毒品及轻武器活动，可冻结被列名者资金、禁止其进入或过境成员国，并禁止欧盟境内任何方向其提供资金。关键约束在于每一项列名均须由成员国或高级代表提案并获理事会27国一致同意；出于避免损害刑事侦查的考虑，列名理由不予公布；洗钱罪未列入可触发列名的罪目，仅作为考量因素。个人列名除非理事会决定续期，否则于2027年12月17日失效；框架本身有效至2029年12月17日。报道将其与英国先行机制对比指出，英国全球非正规移民与人口贩运制裁机制于2025年7月生效时即一次性列名20名个人与5家实体，而欧盟因一致同意门槛，首轮名单迟迟难产。该报道系对12月14日已记录之框架设立的后续进展追踪，核心新信息是生效五日后名单仍为空，反映欧盟在把制裁权力转化为实际执法工具上的内部协调难度。"}, {"a": "item-eu-5", "t": "欧数据保护官就边境署修法提意见", "e": "EDPS publishes Opinion on proposed recast of the Frontex Regulation", "s": "欧盟移民与边境管理", "r": 4, "k": ["欧洲数据保护监督员", "欧盟边境与海岸警卫局", "条例修订", "基本权利", "数据保护", "外部边界"], "src": "欧洲数据保护监督员", "u": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation", "sum": "事件12-22、报道12-22：欧盟独立数据保护监管机关欧洲数据保护监督员12月22日发布正式意见，就欧盟委员会《欧洲边境与海岸警卫局条例》修订提案作出评估。意见认可强化欧洲边境与海岸警卫局授权、提升其行动效能与保护欧盟外部边界能力的必要性，同时强调扩权必须配套清晰而完备的法律框架，提供充分的基本权利保障。该意见属欧盟立法审议中的独立咨询性评估，聚焦边境执法权力扩大与基本权利保护之间的平衡，不代表修订案已获通过，文本仍须经欧洲议会与理事会协商确定。", "b": "事件12-22、报道12-22。欧洲数据保护监督员官网12月22日发布消息，宣布已就欧盟委员会提出的《欧洲边境与海岸警卫局条例》修订案（recast）发表意见。欧洲数据保护监督员是欧盟独立的数据保护监管机关，依欧盟条例在欧盟机构与机关立法提案审议中提供独立性意见，重点审查相关数据处理安排是否符合欧盟数据保护与基本权利规范。此次意见的核心判断有两层：其一，承认强化欧洲边境与海岸警卫局（即欧盟边境管理局）授权的现实需要，以确保其行动效能以及保护欧盟外部边界的能力；其二，明确主张更强大的授权必须伴随清晰、全面的法律框架，提供足以保护基本权利的保障，避免权限扩张缺乏明确边界与可问责机制。意见与当前欧盟围绕外部边界管理、遣返和边境机构职能扩大的立法讨论直接相关，是欧洲议会和欧盟理事会后续审议该修订案的重要参考文件之一。需要说明的是，监督员意见属于咨询性评估，并非具有约束力的裁决，也不代表修订案已获通过；立法文本仍须经欧洲议会与理事会协商确定。该发布正值欧盟同期推进边境与遣返制度数字化和机构强化的背景之下，体现欧盟内部在提升边境执法效率与守住基本权利底线之间的制度性平衡尝试。"}, {"a": "item-eu-6", "t": "欧盟公报公布边境署追加遣返预算", "e": "Statement of revenue and expenditure for the 2026 financial year – European Border and Coast Guard Agency (Frontex) – amending budget No 2", "s": "欧盟移民与边境管理", "r": 4, "k": ["欧盟官方公报", "欧盟边境与海岸警卫局", "修正预算", "遣返活动", "预算拨款", "外部边界"], "src": "欧盟官方公报", "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026B06298", "sum": "事件12-22、报道12-22：《欧盟官方公报》C系列12月22日刊登欧洲边境与海岸警卫局2026年度第2号修正预算（文号C/2026/6298）。文件显示，该局年度收入与支出总额均由1205768071欧元增至1259313071欧元，净增53545000欧元；唯一变动科目为第3标题第2章「遣返活动」，由142722679欧元增至196267679欧元，对应第9标题第0章补贴与缴款同额增加，其余科目维持不变。该文件属机构内部预算报表而非新立法，但显示新增资源集中投向遣返业务。", "b": "事件12-22、报道12-22。欧盟委员会法律数据库欧洲法规检索系统载明的《欧盟官方公报》C系列文件C/2026/6298，于2026年12月22日刊登，标题为「2026财政年度收支报表——欧洲边境与海岸警卫局——第2号修正预算」。报表以欧元列示，收入与支出两端保持平衡：总收入与总支出均由1205768071欧元上调53545000欧元，至1259313071欧元。收入端唯一增量来自第9标题第0章「补贴与缴款」，由1205768071欧元增至1259313071欧元；第9标题第1章「其他收入」与第9标题第4章「专项收入」仍记为备忘项。支出端唯一变动为第3标题「业务活动」下的第3 2章「遣返活动」，由142722679欧元增加53545000欧元至196267679欧元，带动第3标题合计由813695749欧元增至867240749欧元。其余科目均未调整，包括第1标题人员支出312894596欧元、第2标题其他行政支出79177726欧元，以及第3标题下的欧洲常备军302243154欧元、机构自有设备249660013欧元、数字化45463883欧元、基本权利活动2381092欧元、能力建设11026672欧元、信息与分析8418643欧元、横向业务支持35471006欧元、业务储备13500000欧元与欧洲旅行信息与授权系统2808607欧元；第4标题专款支出仍为备忘项。该公报文件系欧盟机构年度内部预算报表，并非新立法，但明确反映欧盟在2026年内把新增资源集中投向遣返业务，与同期外部边界管控和遣返政策强化的方向一致。"}, {"a": "item-china_neighbors-1", "t": "斯里兰卡严查旅游签证违规", "e": "Sri Lanka launches crackdown on illegal tourism businesses, visa violations", "s": "中国周边国家动态", "r": 4, "k": ["斯里兰卡", "旅游签证", "联合执法", "非法务工", "导游监管", "移民合规"], "src": "新华社英文版", "u": "https://english.news.cn/20261222/b5725f7a4ae24826ac93934c6a957e0c/c.html", "sum": "事件12-22、报道12-22：斯里兰卡外交、劳务与旅游部12月22日宣布启动协调执法计划，针对外国人违反签证条件经营旅游相关业务及提供导游服务的行为展开查处。该计划依据本月早些时候总统旅游工作组会议决定实施，将通过联合检查识别未按规定注册或申领执照的经营主体，以及以旅游相关就业或商业活动违反签证条件的外国公民。主管部门表示，行动旨在加强监管、保护合法旅游企业与持证导游免受不公平竞争，并确保旅游与移民法律得到遵守。斯方预计2026年接待国际游客超过240万人次，高于2025年236万人次的历史纪录，客流增长与签证合规监管同步升温。", "b": "新华社科伦坡12月22日电称，斯里兰卡外交、劳务与旅游部当天表示，已启动一项协调执法计划，重点查处外国人在旅游领域违反签证条件的经营与从业行为。消息说，该计划是为落实本月早些时候总统旅游工作组会议所作决定而实施，检查对象包括未按规定注册或申领执照的旅游商户，以及凭旅游签证或其他签证条件从事旅游相关就业、商业活动的外国公民。主管部门强调，联合检查旨在加强监管、维护合法经营者与持证导游的公平竞争环境，并督促遵守旅游及移民法规。报道指出，斯里兰卡旅游业增长强劲，2026年预计接待国际游客超过240万人次，将超过2025年236万人次的既有纪录。就治理逻辑而言，此轮行动把签证条件核验与行业准入监管结合，反映南亚旅游目的地在客流回升背景下对非法从业与签证滥用的执法趋严；报道未披露被查人数、具体处罚尺度、行动期限或已立案数量，后续执行情况仍待观察。从政策延续性看，总统旅游工作组此前的决定为部门协同执法提供了依据，而监管重点落在旅游经营资质与外国人从业资格两条线，对持证导游和合规商户构成直接保护。"}, {"a": "item-china_neighbors-2", "t": "印度限制外国人及海外公民参议", "e": "Home Ministry bars foreigners/OCIs from taking part in anti-government protests", "s": "中国周边国家动态", "r": 5, "k": ["印度", "内政部", "移民修正令", "海外公民", "非法移民", "抗议限制", "罚则"], "src": "印度教徒报", "u": "https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece", "sum": "事件12-21、报道12-22：印度内政部12月21日发布《2026年移民与外国人第二次修正令》，修订《2025年移民与外国人命令》，明文禁止在印外国公民及印度海外公民参加针对政府或其发展项目的抗议、示威、罢工或煽动活动。新规同时增设严格条款，禁止个人明知对方为非法移民仍予雇用或提供住所，并按每名非法移民处以5万卢比罚金。内政部指出，外国人按签证条件本不得参与政治活动，此次是将相关限制明确写入移民法令文本，并同步强化对非法就业与容留链条的追责；报道于12月22日见报，尚未披露执法细则。", "b": "《印度教徒报》12月22日报道，印度内政部于12月21日通过政府通知发布《2026年移民与外国人第二次修正令》，对《2025年移民与外国人命令》作出修订。按通知内容，居留在印度的外国公民，包括印度海外公民，不得参加反对政府或政府发展项目的抗议、示威、罢工或煽动活动；虽然既有签证条件已禁止外国人从事政治活动，但相关限制此次被明确列入移民法令文本，使禁令从签证条款上升为移民命令的明文规定。通知还新增条款，禁止任何人明知对方为非法移民仍予以雇用或提供住宿，并设定每名非法移民5万卢比的罚金标准，形成按人头计算的处罚口径。报道所配图片为资料图，文中未列出该修正令的编号、执法细则或已据此采取的具体行动。该调整显示印度在移民管理中同时收紧政治活动边界与非法就业、容留链条的责任，对在印外籍人员、雇主及房屋提供者合规提出更高要求，后续执行口径与可能的司法审查值得持续跟踪。报道由新德里12月22日0时31分发布、14时05分更新，文中配图注明为资料照片。"}, {"a": "item-china_neighbors-3", "t": "韩国自柬埔寨遣返四十六名嫌疑人", "e": "Korea repatriates 46 drug, scam suspects from Cambodia", "s": "中国周边国家动态", "r": 5, "k": ["韩国", "柬埔寨", "引渡", "遣返", "网络诈骗", "贩毒", "跨国犯罪"], "src": "韩国亚洲经济新闻社", "u": "https://www.ajupress.com/view/20261222083115775", "sum": "事件12-22、报道12-22：韩国政府联合专案组12月22日表示，已从柬埔寨遣返46名涉嫌贩毒与网络诈骗的人员，其中38人经正式引渡程序移交、8人被遣返，正式引渡人数创单批纪录。人员于当地时间7时17分抵达仁川国际机场，包括一名65岁涉嫌在2019年至2022年间分六次走私贩运10.6公斤冰毒、并在柬埔寨服22年刑期间仍涉嫌向韩供货的头目，以及两名涉嫌以投资诈骗、恋爱诈骗和冒充政府机构骗取653名受害者合计1013亿韩元的诈骗网络头目。此次行动是历时一个月、自七国带回146名嫌疑人的专项收官，韩方将追查隐匿资金为受害者追损。", "b": "韩国亚洲经济新闻社12月22日援引政府联合专案组消息称，46名涉贩毒与在线诈骗嫌疑人当天自柬埔寨被带回韩国，抵达仁川国际机场时间为7时17分；其中38人走正式引渡程序，为有记录以来单批最大规模，另外8人经遣返程序移交。被遣返者中有一名65岁嫌疑人，被控2019年至2022年分六批走私并分销10.6公斤甲基苯丙胺，据称在柬埔寨服22年刑期期间仍继续向韩国供货；同批还包括两家诈骗网络的疑似头目，被控通过投资骗局、恋爱骗局及冒充政府机构，从653名受害者处骗取合计1013亿韩元（约7500万美元）。专案组称，此次遣返是持续一个月、从七个国家带回146名嫌疑人的专项行动组成部分，规模为单次行动之最。韩方表示将调查嫌疑人境内外犯罪网络并追查隐匿资金，以向受害者追回损失。该案显示东南亚涉诈涉毒人员遣返与正式引渡并行推进，跨境执法协作正由单点抓捕转向链条追责。报道援引专案组说法称，正式引渡38人系有记录以来最大单批规模，后续调查将覆盖嫌疑人的境内与国际犯罪网络及隐匿收益。"}, {"a": "item-china_neighbors-4", "t": "印尼巴厘岛移民局年度遣返十六人", "e": "Imigrasi Buleleng Deportasi 16 WNA Setahun, Terbanyak Asal Bangladesh", "s": "中国周边国家动态", "r": 4, "k": ["印尼", "巴厘岛", "移民局", "遣返", "逾期居留", "入境禁令", "巡查"], "src": "印尼Detik新闻网巴厘频道", "u": "https://www.detik.com/bali/hukum-dan-kriminal/d-8809215/imigrasi-buleleng-deportasi-16-wna-setahun-terbanyak-asal-bangladesh", "sum": "事件12-22、报道12-22：印尼巴厘岛布勒伦二级移民局12月22日通报，2026年全年共遣返16名外国公民，其中孟加拉国籍5人最多，俄罗斯、澳大利亚与捷克各3人，法国2人。同期还拘留20名外国人并作出16项入境禁令决定。局长阿纳克·阿贡·格德·库苏马·普特拉表示，滥用居留许可是最常见违规情形，逾期居留占26%、扰乱公共秩序占7.7%；该局管辖布勒伦、杰姆布拉纳与卡朗阿森三县，全年实施315次移民巡查，并同外国人监督小组开展联合行动与5场登记宣导。", "b": "印尼Detik新闻网巴厘频道12月22日报道，布勒伦二级移民局负责人阿纳克·阿贡·格德·库苏马·普特拉当天向媒体公布2026年度执法数据：全年遣返16名外国公民，其中孟加拉国公民5人，为被遣返人数最多的国籍；俄罗斯、澳大利亚、捷克公民各3人，法国公民2人。同期，该局在移民局办公室或移民拘留所拘留20名外国人，并对16人实施禁止入境的行政措施。就违规类型而言，滥用居留许可最为多见，报道同时列出逾期居留占26%、扰乱公共秩序占7.7%。库苏马说，该局管辖布勒伦、杰姆布拉纳与卡朗阿森三县，全年共开展315次移民监督活动，并联合外国人监督小组开展行动，另有5场外国人登记报告制度宣导。报道未说明被遣返者离境的具体日期与执行方式，但年度数据反映出印尼旅游重点地区对签证与居留合规的常态化监管，也显示南亚籍人员在遣返对象中占比最高。库苏马强调，该局将加大对外国人居留与活动情况的监督力度，并与外国人监督小组保持联合巡查，同时持续开展外国人登记报告制度宣导。"}, {"a": "item-china_neighbors-5", "t": "马来西亚查处冒用身份证非法务工", "e": "Two Indonesian Women Held For Using Others' MyKad To Secure Factory Jobs", "s": "中国周边国家动态", "r": 4, "k": ["马来西亚", "纳米行动", "非法移民", "身份证冒用", "芯片厂", "突检"], "src": "马来西亚国家通讯社", "u": "https://www.bernama.com/en/crime_courts/news.php?id=2650766", "sum": "事件12-21、报道12-22：马来西亚国民登记局12月21日晚会同移民局与半岛劳工局，在吉隆坡武吉加里尔一家芯片制造厂开展「纳米行动」联合突检，共核查142人，其中69名疑似无证移民移交移民局，两名46岁与47岁印尼女性因涉嫌使用他人身份证复印件求职被扣查。执法处处长马扎德·阿卜杜勒·阿齐兹说，行动经一个月情报摸排、约20时30分开始并于次日约1时结束；47岁女子承认花200林吉特购买假身份证，案件依1990年国民登记条例相关条款调查，最高可处三年监禁或罚款。", "b": "马来西亚国家通讯社12月22日报道，国民登记局执法处处长马扎德·阿卜杜勒·阿齐兹在行动后的记者会上表示，国民登记局会同移民局与半岛劳工局，于12月21日晚约20时30分在武吉加里尔一家芯片制造厂实施「纳米行动」联合突检，行动历时约四个半小时、至次日约1时结束，此前已开展一个月情报工作。此次共核查142人，69名疑似无证移民被移交移民局进一步处理，另有两名分别46岁和47岁的印尼女性因涉嫌持他人身份证复印件应聘并被录用而被国民登记局扣留协助调查。初步调查显示，47岁女子承认经由一名疑似中介的熟人取得伪造身份证，支付200林吉特，并自去年起在该厂工作。案件依据1990年国民登记条例（2007年修订）第25条第1款第e项调查，定罪后最高可判处三年监禁、罚款或两者并罚。报道未披露另一名女子的供述细节，事件显示制造业外籍用工身份核验仍是马来西亚执法重点。马扎德在记者会上区分了两类处理路径：69名疑似无证移民移交移民局作后续处置，两名涉冒用证件的女子则由国民登记局扣留协助调查。"}, {"a": "item-china_neighbors-6", "t": "孟加拉国边防就无人机越境向印抗议", "e": "Indian drone enters Bangladesh's airspace along Darshana border, BGB opens fire", "s": "中国周边国家动态", "r": 4, "k": ["孟加拉国", "印度", "边境无人机", "边防部队", "旗帜会议", "领空越境"], "src": "孟加拉国Prothom Alo报", "u": "https://en.prothomalo.com/bangladesh/local-news/u1hucki06o", "sum": "事件12-21、报道12-22：孟加拉国边防部队12月21日20时40分至45分许，在朱阿丹加县达尔沙纳约纳加尔国际移民检查站附近，向一架自印度方向越境的无人机开火三枪，无人机随即折返印方。第6边防营指挥官纳兹穆尔·哈桑中校12月22日约13时45分向媒体证实，无人机在77号主界碑附近短暂进入孟加拉国领空；孟方已向印度边境安全部队提出正式抗议，并致函请求举行连级指挥官旗帜会议，同时加强边境各点警戒与巡逻。报道配发边防巡逻照片（图源标注为孟加拉国边防部队），无人机型号与飞行目的尚未获说明。", "b": "孟加拉国Prothom Alo报12月22日更新报道说，事件发生在12月21日20时40分至45分之间，地点为朱阿丹加县达尔沙纳的约纳加尔国际移民检查站一带。孟加拉国边防部队第6营指挥官兼主任纳兹穆尔·哈桑中校12月22日约13时45分向该报表示，这架来自印度方向的无人机在77号主界碑附近短暂越入孟加拉国领空，边防人员随即发射三发子弹，无人机迅速返回印度一侧。他说，孟方已正式通报印度边境安全部队并致函要求举行连级指挥官旗帜会议，同时命令边境各点加强警戒与巡逻。报道配发的边防巡逻图片来源标注为孟加拉国边防部队，图说所称无人机越境日期为12月22日，与正文所述12月21日晚间存在出入。截至发稿，报道未提及印方对此次事件的回应，也未说明无人机型号与飞行目的；后续旗帜会议的协调结果将影响两国边境一线管控节奏。报道以边防人员在达尔沙纳边境巡逻的现场照片配发，图片来源标注为孟加拉国边防部队；文中同时强调，开火后边境各点警戒与巡逻已有所加强，印方则尚未就此次事件公开发表回应。"}, {"a": "item-global_south-1", "t": "肯尼亚要求埃塞难民腾出学校避难所", "e": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya", "s": "全球南方国家动态", "r": 5, "k": ["肯尼亚", "埃塞俄比亚", "难民", "学校避难所", "莫亚莱", "自愿返乡", "安置"], "src": "卫报", "u": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting", "sum": "事件12-22、报道12-22：肯尼亚马萨比特郡专员斯坦利·卡曼德12月22日经《卫报》披露，政府要求避入莫亚莱各学校的埃塞俄比亚难民腾出校舍，以便翻修并在1月4日复课；郡专员此前通报给予10天期限，不愿在年底前自愿返乡者可选择迁往肯尼亚境内两处既有难民营，融入当地社区者仍可获得人道援助。自10月埃塞南部博拉纳与加雷社区冲突爆发以来，逾6万名埃塞俄比亚人越境进入肯尼亚，部分栖身于包括学校在内的七处保护点，联合国难民署已识别约759名无人陪伴及失散儿童；联合国人道协调厅数据显示，冲突还在肯尼亚造成9人死亡、27人受伤，多数受访难民因担心战火重燃而不愿返乡。", "b": "《卫报》12月22日刊发驻莫亚莱与内罗毕记者联合报道，马萨比特郡专员斯坦利·卡曼德此前在莫亚莱通报，政府给予栖身学校的难民10天时间返回或另行安置，以便开展修缮、确保学习者1月4日复课；他随后向该报表示，营地内流离失所者获准在年底前自愿返回埃塞俄比亚，不愿返乡者可选择迁往肯尼亚其他地区两处已建成的难民营，融入当地社区的难民仍可继续获得人道援助。报道说，10月埃塞俄比亚南部博拉纳与加雷两族因边界与资源争议爆发冲突，超过6万人逃入肯尼亚，七处保护点收容部分人员；难民署在莫亚莱七处流离失所点识别出约759名无人陪伴及与家人失散儿童。联合国人道协调厅数据显示，冲突还在肯尼亚造成9人死亡、27人受伤。报道回溯说，冲突于10月18日因索马里州在争议化的莫亚莱埃塞一侧开设行政办公室并升州旗而引爆，11月17日与23日两次停火均未能稳固；肯尼亚一侧的流离失所者中，30岁女性哈比巴·登格说「我们宁愿在难民营里挨饿求生，也不愿回去死在家乡的枪口下」。校舍腾退与复课安排之间的时间压力成为突出难题。"}, {"a": "item-global_south-2", "t": "拉美被遣送者滞留中非共和国", "e": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight", "s": "全球南方国家动态", "r": 4, "k": ["中非共和国", "第三国遣返", "古巴籍", "拉美移民", "移民组织", "安置困境"], "src": "法新社", "u": "https://www.yahoo.com/news/us/articles/bad-film-latin-americans-deported-033451204.html", "sum": "事件12-22、报道12-22：法新社12月22日刊发调查报道，披露美国依第三国遣返安排送往中非共和国的拉美籍移民处境。报道称，自6月底以来已有逾200名被美国拘留并遣送的非美籍人员抵达中非，人数居非洲各国之首；10月23日与12月4日最近两班抵达班吉的航班中多人来自古巴。受访者称被安置在守卫看管的住所内，缺乏证件、行动受限，12月初一处住所火灾致至少4人受伤；国际移民组织在首批人员抵达前获美方8500万美元资金，中非外长仅称合作属「双边合作」，受访者还反映盗窃与索贿风险，美国国务院本身亦警示中非存在恐怖主义、绑架与地雷危险。", "b": "法新社12月22日发布对中非共和国班吉的实地采访，报道由雅虎新闻全文转发。40岁古巴籍受访者亚里斯莱迪斯·托斯卡诺·戈麦斯2021年入境美国，因文件不全被拘，后因交通检查发现自2025年起已有遣返令；她称10月23日被手脚捆绑强行送上飞机，抵班吉时除手机外一无所有，并与留在古巴的13岁女儿保持联系。美国移民律师阿尔玛·戴维说，10月23日与12月4日两班抵达班吉的航班上有多名古巴公民；44岁古巴人埃里克·冈萨雷斯·佩尼亚称自己早上班时被移民执法部门逮捕，与妻子和六岁孩子分离。报道援引「第三国遣返观察」监测项目称，国际移民组织在首批被遣送者抵达前不久获得美国8500万美元用于中非活动；国际移民组织回应称每日在场并提供个体筛查与咨询，但受访者表示接触有限。中非外长西尔维·巴伊波-特蒙仅称此事属「双边合作」。12月初一处安置住所火灾致至少4人受伤，当地盗窃与索贿投诉亦有出现。报道并回顾，法新社7月调查曾披露华盛顿以援助和签证限制施压非洲等第三国接收被遣送者；受访者中有人患糖尿病与高血压，担忧当地缺药，且因无护照、无资金、不懂当地语言而难以离开中非。"}, {"a": "item-global_south-3", "t": "人权观察指尼日尔大规模驱逐马哈米德人", "e": "Niger: Arab Community Faces Mass Expulsion", "s": "全球南方国家动态", "r": 5, "k": ["尼日尔", "马哈米德阿拉伯人", "集体驱逐", "证件没收", "无国籍风险", "人权观察", "萨赫勒"], "src": "人权观察（新闻情报网刊载）", "u": "https://thenewsintel.com/niger-arab-community-faces-mass-expulsion", "sum": "事件12-22、报道12-22：人权观察与萨赫尔观察站12月22日在内罗毕联合发布调查，指尼日尔军方自4月起对马哈米德阿拉伯游牧社群实施歧视性措施，并已开始非法集体驱逐，要求立即停止。报告称，当局关闭学校与水井、撤回国家医疗与身份证件，11月中旬限令12月31日前离境，已迫使至多1.4万人逃往尼日利亚和乍得；调查于11月17日至12月13日远程访谈40人，12月15日致函总统特别顾问未获回应。报告援引《非洲人权和民族权宪章》第12条第5款禁止集体驱逐的规定，警告任意剥夺国籍与无国籍风险。", "b": "事件12-22、报道12-22。人权观察与萨赫尔观察站联合发表的声明（由新闻情报网全文刊载）称，尼日尔军方已开始对东南部的马哈米德阿拉伯游牧社群实施非法集体驱逐。报告按时间线还原：4月16日，内政部长通过广播指令迪法与津德尔两省省长识别马哈米德人、安排其「遣返原籍国」并收回身份证件；10月7日又指令关闭「专供」该群体的学校和水井、调走教师、停止国家资助医疗并暂停或撤销民事身份文件。受访社群成员称，此后数十所学校关闭、数十处供水设施受损或停用，至多2000张身份证被没收；11月18日起，25名部落酋长提出两项申诉，指控措施违反尼日尔重建宪章与国际人权条约。11月14日至21日，两省当局向社群代表传达12月31日前离境的最后期限；内政部秘书长12月1日称该群体构成「日益增长的国家安全关切」，指责其非法占地、加剧资源压力、证件造假及与博科圣地和伊斯兰国西非省有关联，社群方面否认集体归罪。人权观察于11月17日至12月13日远程访谈40人，包括25名马哈米德社群成员和15名尼日尔人权捍卫者、记者、律师、学者及国际记者与援助人员，12月15日致函总统特别顾问未获回复。声明指出，尼日尔已批准《非洲人权和民族权宪章》与《公民权利和政治权利国际公约》，前者第12条第5款明文禁止针对民族、种族、族裔或宗教群体的集体驱逐，国籍存疑者须逐案审查并防止无国籍；非洲人权和民族权委员会11月25日已呼吁暂停集体或歧视性移除措施。人权观察萨赫勒高级研究员伊拉里亚·阿莱格罗齐与萨赫尔观察站主席宾塔·西迪贝·加斯孔均要求尊重基本权利、暂停集体驱逐并保障正当程序。"}, {"a": "item-global_south-4", "t": "也门萨那流离失所者营地遇袭十七死", "e": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame", "s": "全球南方国家动态", "r": 4, "k": ["也门", "萨那", "流离失所者营地", "平民伤亡", "胡塞武装", "沙特", "归属争议"], "src": "路透社（星报转载）", "u": "https://www.thestar.com.my/news/world/2026/12/22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame", "sum": "事件12-22、报道12-22：路透社12月22日报道，也门胡塞武装控制的萨那市班尼哈里斯区一处收容贫困家庭的阿赫法德·比拉勒营地当天遇袭，胡塞方面卫生部门经萨巴通讯社通报至少17人死亡、30人受伤，妇女和儿童在伤亡者之列，死亡人数预计上升。胡塞方面指责沙特发动空袭；也门国际公认的沙特支持政府军发言人马吉德·阿卜杜拉·努扎伊利称，政府军监测到胡塞从扎马尔省发射一枚弹道导弹并落入班尼哈里斯区。路透社表示无法独立核实袭击来源。当地媒体当天另报出13死18伤、18死34伤等不同阶段性数字，伤亡统计仍在更新。", "b": "事件12-22、报道12-22。路透社12月22日自萨那发出报道，援引胡塞武装控制的萨巴通讯社引述胡塞方面卫生部门的通报称，萨那市郊班尼哈里斯区一处名为阿赫法德·比拉勒、收容贫困家庭的营地当天遭到袭击，至少17人死亡、30人受伤，妇女和儿童在伤亡者之列；由于伤情严重且搜救与身份辨认仍在进行，卫生部门预计死亡人数将进一步上升。胡塞方面将袭击归咎于沙特，称系「沙特敌人」实施空袭；也门国际公认、受沙特支持的政府军发言人马吉德·阿卜杜拉·努扎伊利则在社交平台表示，政府军探测到胡塞武装从扎马尔省发射一枚弹道导弹，该导弹坠落在班尼哈里斯区，并指责胡塞将导弹发射装置部署在人口密集区及周边、把武器与无人机储存在居民区；胡塞方面否认相关指控。路透社称，已通过胡塞旗下马西拉电视台发布的影像核实班尼哈里斯区马杰利医院的位置，画面显示包括儿童在内的人员死伤，但无法独立核实这次袭击的来源。沙特国际传播中心未立即回应置评请求。值得注意的是，新华社当天早些时候援引胡塞卫生部门官员称该营地遭袭致13名平民死亡、18人受伤，胡塞控制的马西拉电视台则报称萨那空袭共致至少18人死亡、34人受伤，其中营地至少17人死亡、30人受伤；各方统计口径存在差异，需以后续核实为准。此次事件发生在沙特与胡塞武装互袭升级的背景下，直接击中流离失所者营地，凸显也门境内流离失所人群面临的高风险。"}, {"a": "item-global_south-5", "t": "十八家援救组织促保护也门平民", "e": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years", "s": "全球南方国家动态", "r": 4, "k": ["也门", "平民伤亡", "挪威难民理事会", "联合声明", "台儿兹", "人道准入", "国际人道法"], "src": "挪威难民理事会", "u": "https://www.nrc.no/news/2026/yemen-ngos-call-for-urgent-action-to-protect-civilians-as-casualties-reach-highest-levels-in-9-years", "sum": "事件12-22、报道12-22：挪威难民理事会等18家国际人道与和平建设组织12月22日发表联合声明，援引平民影响监测项目数据指出，也门2026年11月有1117名平民死伤（373人死亡、744人受伤），为2018年启动监测以来单月最高，较2026年月均水平高247%；12月3日至9日又有379名平民死伤，含79名儿童，为2022年1月以来最高周数，同期影响民用基础设施的事件由32起升至58起。1月至11月累计3546名平民死伤，为2018年以来第二高年度数字。声明敦促各方遵守国际人道法、保障人道救援畅通，并关注塔伊兹战事引发的燃料与粮价飙升。", "b": "事件12-22、报道12-22。挪威难民理事会12月22日发布由18家机构共同签署的联合声明，标题为「也门：平民伤亡升至九年来最高水平，各组织呼吁紧急行动保护平民」。声明援引平民影响监测项目统计称，2026年11月也门共记录1117名平民死伤，其中373人死亡、744人受伤，为该机制自2018年开始监测以来单月最高，比2026年月均值高247%；12月3日至9日一周内又有379名平民死伤，包括79名儿童，较前一周增加61%，为2022年1月以来最高周记录；同期影响民用基础设施的事件由32起增至58起。1月至11月累计3546名平民死伤，尚未计入12月，已是2018年以来第二高年度数字。声明强调上述数字只反映部分伤害：燃料短缺导致停电，中断医院诊疗并使整片街区断水，依赖保温箱的新生儿尤其危险；道路遭战事阻断后，前往医院可能耗时数小时，而同一条道路也是食品、燃料和药品进入社区的命脉。塔伊兹周边战斗限制通行并扰乱供应，一家监测当地价格的人道组织发现，2026年9月9日至12月13日汽油价格上涨270%、液化气上涨300%、面粉价格翻倍。签署方包括挪威难民理事会、丹麦难民理事会、国际救援委员会、乐施会、关怀国际、波兰人道行动等18家机构。声明呼吁冲突各方遵守国际人道法的区分原则与预防义务，特别保护妇女、儿童和医务人员，允许并便利中立人道救援迅速无障碍通行，及时公正调查涉嫌违法行为，并促请国际社会加大外交降级努力、捐助方维持灵活资金。"}, {"a": "item-tech-1", "t": "希思罗机场四航站楼启用免刷证通关", "e": "Heathrow rolls out contactless e-gate tech across whole airport to cut queues", "s": "移民与边境技术", "r": 4, "k": ["希思罗机场", "无接触电子闸机", "人脸比对", "边境部队", "入境查验", "电子旅行授权", "英国机场"], "src": "伦敦标准晚报", "u": "https://www.aol.co.uk/articles/heathrow-rolls-contactless-e-gate-130029000.html", "sum": "事件12-22、报道12-22。希思罗机场12月22日确认，无接触式电子闸机已覆盖全部四个航站楼，符合资格的入境旅客无须再把护照放上阅读器，由边境部队以人脸比对核验身份，供内政部核对移民、旅行及护照信息。机场称测试显示该闸机较传统电子闸机最快可提速25%。英国政府12月18日更新的指引显示，希思罗为当时提供该服务的12座英国机场之一，伦敦城市机场与卢顿机场于12月11日加入。旅客仍须随身携带有效护照，核验失败时须放上护照或转人工柜台；爱尔兰公民及已登记旅客会员目前不能使用无接触版本。适用对象包括英国、欧盟成员国及澳大利亚、加拿大、日本、新加坡、韩国、美国等11国公民，其余11座英国机场已提供该服务，斯坦斯特德预计2027年启用。", "b": "事件12-22、报道12-22。据伦敦标准晚报12月22日报道，希思罗机场完成无接触式电子护照闸机在四个航站楼的全面部署，成为圣诞出行高峰前英国边境数字化的重要一步。系统通过人脸比对确认旅客身份，供内政部核对移民、旅行及护照记录，机场测试结果显示较需将护照置于扫描器的传统闸机最快快25%，但这一数字为测试结果，并非对每位旅客的承诺。英国政府12月18日更新的指引将希思罗列入12座提供无接触电子闸机的机场，更新记录显示希思罗、伦敦城市及卢顿于12月11日加入；其余为布里斯托尔、伯明翰、卡迪夫、东米德兰兹、爱丁堡、盖特威克、格拉斯哥、曼彻斯特和纽卡斯尔，斯坦斯特德预计2027年前后启用。可使用人群包括英国、欧盟成员国以及澳大利亚、加拿大、冰岛、日本、列支敦士登、新西兰、挪威、新加坡、韩国、瑞士和美国公民；爱尔兰公民与登记旅客会员暂不能走无接触通道。希思罗边境部队关系经理乔·伯利称该部署体现了机场与边境部队在边境转型计划下的协作。无接触仅省去常规放证步骤，旅客仍须持有效护照，非英国及爱尔兰公民仍需满足电子旅行授权、电子签证或豁免数字记录等入境条件，识别失败则转回放证核验或人工柜台。该机制与欧盟针对非欧盟旅客的出境系统相互独立。"}, {"a": "item-tech-2", "t": "爱店口岸智能查验助生鲜货运提速", "e": "Guangxi Aidian border inspection station smart clearance boosts trade value past 200 billion yuan", "s": "移民与边境技术", "r": 4, "k": ["爱店口岸", "快捷通系统", "人脸识别", "指纹核验", "智能查验", "越南陆路", "生鲜冷链"], "src": "中国新闻网", "u": "https://www.chinanews.com/aseaninfo/2026/12-22/10753141.shtml", "sum": "事件12-22、报道12-22。广西爱店出入境边防检查站12月22日提供信息显示，截至12月21日，今年爱店口岸出入境车辆17.2万辆次、同比增长3.3%，出入境人员49.5万人次，进出口货值突破2000亿元、同比增长40%以上，已超去年全年总量。该站今年1月启用的「快捷通」智能查验系统，让备案货车司机经扫描证件、识别人脸、按压指纹后十几秒即可完成查验，此前单车人工验放需3至5分钟；经测算，榴莲等水果经该口岸入境运抵国内一级批发市场全程缩短至少8小时，每柜货物平均减少损耗近万元。该站还开通生鲜「全天候预约、随到随检」绿色通道，推广边检申报备案系统，今年已助力30万吨鲜货高效顺畅通关。", "b": "事件12-22、报道12-22。中新网12月22日报道，广西爱店出入境边防检查站当日发布的数据显示，截至12月21日爱店口岸今年出入境车辆达17.2万辆次、同比增长3.3%，出入境人员49.5万人次，进出口货值突破2000亿元人民币、同比增长40%以上，总量已超过去年全年。爱店口岸是中越陆路热带水果运输通道，榴莲、菠萝蜜、荔枝等生鲜冷链车辆往来密集。今年1月启用的「快捷通」智能查验系统将备案货车司机的证件扫描、人脸识别和指纹按压整合为十几秒完成的流程，替代此前单车3至5分钟的人工验放；测算显示生鲜运抵国内一级批发市场全程缩短至少8小时，每柜平均减少损耗近万元。该站今年累计延时服务100余天、超800小时，开通生鲜「全天候预约、随到随检」绿色通道，助力30万吨鲜货顺畅通关，并推广边检申报备案系统使企业可线上申报。8月下旬台风「紫檀」引发强降雨致供电通信中断时，应急电源、应急专线与北斗信号接收器支撑查验设备运转，8月23日供电恢复后当日验放货车503辆，为客商挽回经济损失2亿多元。12月20日五家外贸货运企业送来锦旗，一年来该站累计收到锦旗、感谢信21件次。"}, {"a": "item-tech-3", "t": "上海设机场外快捷通关自助备案设备", "e": "Shanghai installs first airport-outside self-service enrollment device for fast-track border clearance", "s": "移民与边境技术", "r": 4, "k": ["快捷通关备案", "自助备案设备", "人像采集", "指纹录入", "电子口岸签证", "上海边检", "静安国际会客厅"], "src": "国际金融报", "u": "https://www.ifnews.com/article/2026/12/22/896302.html", "sum": "事件12-22、报道12-22。国际金融报12月22日报道，上海静安国际会客厅运行满一年披露，大厅内设有全国首台落地于机场以外区域的外国人快捷通关自助备案设备，护照感应、人像采集、指纹录入约30秒完成，备案审核通过后旅客下次出入境可在机场口岸走快捷通道。报道同时披露，上海首创的电子口岸签证今年累计签发6671证次、同比增长274.1%，11月单月签发1880证次，是去年同期的6.9倍；今年以来上海口岸入境外籍人员超663万人次、同比增长18.4%，其中免签及240小时过境免签入境448.6万人次、占近七成。会客厅一年累计接待38.54万人次、办理业务18.46万件，黄浦区外滩国际人才服务中心今年也新增外国人快捷通关自助设备。", "b": "事件12-22、报道12-22。国际金融报12月22日刊发的静安国际会客厅运行一周年报道显示，位于南京西路1600号的大厅内配置一台「外国人快捷通关自助备案设备」，将原本需专程前往浦东或虹桥机场办理的快捷通关备案前移至中心城区：护照感应、人像采集、指纹录入约30秒完成，审核通过后旅客下次出入境可在机场口岸使用快捷通道实现「秒级通关」，为全国首台落地于机场以外区域的同类设备。会客厅于2025年9月28日开放，一年间累计接待38.54万人次、办理业务18.46万件、举办活动784场。报道披露，上海在全国首创的电子口岸签证实行全程网上办理、无需纸质材料、免交护照原件、免贴纸质签证，今年已签发6671证次、同比增长274.1%，11月签发1880证次为去年同期的6.9倍，服务于F1中国大奖赛、上海劳力士大师赛及进博会等展客商。今年以来上海口岸入境外籍人员超663万人次、同比增长18.4%，免签及240小时过境免签入境448.6万人次、占近七成；邮轮口岸查验出入境外籍旅客超18.2万人次、同比增长46.9%。此外，黄浦区外滩国际人才服务中心今年也新增外国人快捷通关自助设备，静安会客厅计划下一步嵌入人工智能智能助手并优化多语言办事页面。"}, {"a": "item-tech-4", "t": "长春大冬会口岸新增智能查验通道", "e": "Changchun upgrades border inspection smart lanes ahead of Winter Universiade", "s": "移民与边境技术", "r": 3, "k": ["长春边检", "快捷通道", "人像比对", "智能查验设备", "一次过检", "智慧警务站", "大冬会"], "src": "长春日报", "u": "http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202612/t20261222_3537850.html", "sum": "事件12-22、报道12-22。长春日报12月22日报道，距长春大冬会开幕不足一个月，口岸通关设备进入调试冲刺：长春出入境边防检查站新建6条快捷通道，升级智能查验设备，可自动完成证件读取、人像比对与核验放行；长春海关推出出境「一次过检」模式，单人通关时间压缩至10秒以内；长春龙嘉国际机场新增超大行李安检X光机，涉赛超长雪具一次查验；机场公安智慧警务站于11月26日在T2航站楼投入运行，搭载7台智能自助终端，可一站式办理22项高频业务。抵离服务中心统筹机场、边检、海关、公安出入境等部门优化全链条流程，机场还设「吉便利」一站式综合服务窗口集成签证办理等六大功能；全市已完成背景审查155批次，观众购票背景审查前置。", "b": "事件12-22、报道12-22。长春市政府网站12月22日转载长春日报报道，长春大冬会抵离服务中心统筹机场、边检、海关、公安出入境及机场公安等部门优化入境全链条流程。长春出入境边防检查站新建6条快捷通道并升级智能查验设备，可自动完成证件读取、人像比对与核验放行；长春海关推出出境「一次过检」模式，单人通关时间压缩至10秒以内；长春龙嘉国际机场新增超大行李安检X光机，涉赛超长雪具一次查验；市公安局出入境管理支队在机场打造「吉便利」一站式综合服务窗口，集成签证办理、临时机动车驾驶许可申请、外币兑换、手机卡开通、冰雪旅游线路定制六大功能；机场公安智慧警务站于11月26日在T2航站楼运行，搭载7台智能自助终端，可办理22项高频业务。安全保障方面，全市完成背景审查155批次，观众购票背景审查前置，报道称这在全国各类国际性赛事中尚属首次；网络安全保障专班已实现人工智能场景落地，安小云对接30家酒店APT系统拓展监测覆盖。赛事注册制证专班建立4个注册中心，实现代表团注册「一条龙」办理，目前注册工作已接近尾声。"}, {"a": "item-tech-5", "t": "长沙机场三号航站楼查验系统建设提速", "e": "Changsha airport T3 terminal border inspection IT systems enter implementation phase", "s": "移民与边境技术", "r": 3, "k": ["长沙黄花机场", "口岸查验设施", "出入境人脸识别", "智能识别拦截", "登机口核验", "信息化系统", "航站楼扩建"], "src": "红网", "u": "https://gov.rednet.cn/content/646056/66/16596947.html", "sum": "事件12-22、报道12-22。红网12月22日报道，湖南省商务厅日前召开长沙机场改扩建工程口岸查验设施建设工作调度会议，明确以2027年6月底口岸查验设施具备验收条件、10月28日平稳转场投运为节点，实行任务清单化、销号式管理。根据此前招标公告，T3口岸查验系统涉及国际查验及业务用房面积逾1.45万平方米，海关与边检两大标段涵盖旅客智能识别与拦截、行李物品智能监管、出入境人脸识别及登机口核验等系统，边检标段已于11月完成招标；会议同时提及边检标段行政复议进展情况。T3航站楼按年旅客吞吐量4000万人次、货邮60万吨标准建设，建筑面积53.36万平方米，现有两座航站楼设计容量约2000万人次而2024年实际吞吐量已突破3000万人次，同步推进的国际卫生机场创建目标为2027年底通过海关总署验收。", "b": "事件12-22、报道12-22。红网12月22日报道，湖南省商务厅日前召开长沙机场改扩建工程口岸查验设施建设工作调度会议，标志长沙黄花机场T3航站楼从主体建设转入口岸功能落地阶段，明确2027年6月底口岸查验设施具备验收条件、10月28日平稳转场投运的节点安排。此次调度聚焦海关、边检配套设备与信息化系统：T3口岸查验系统涉及国际查验及业务用房面积逾1.45万平方米，两大标段包含旅客智能识别与拦截、行李物品智能监管、出入境人脸识别及登机口核验等系统，边检标段已于11月完成招标，会议还提及该标段行政复议进展。T3航站楼按年旅客吞吐量4000万人次、货邮吞吐量60万吨标准建设，建筑面积53.36万平方米，是现有两座航站楼总和的两倍多；长沙机场现有T1、T2设计年容量约2000万人次，2024年实际吞吐量已突破3000万人次。长沙海关数据显示，2026年前11个月湖南进出口总值5441亿元、同比增长11.4%，有进出口实绩企业首次突破1万家、同比增加20.2%，跨境电商出口前11个月累计增长84.3%。与查验设施同步推进的国际卫生机场创建目标为2027年底通过海关总署验收、2028年获世卫组织认证。"}, {"a": "item-tech-6", "t": "欧洲旅行授权系统拟延至次年二季度", "e": "Europe's Pre-Travel Screening System Faces Further Delay, Now Targeting Mid-2027", "s": "移民与边境技术", "r": 4, "k": ["欧洲旅行授权", "申根区", "欧盟委员会", "电子旅行许可", "入境前审查", "出入境系统", "上线延期"], "src": "全球旅行邮报", "u": "https://globaltravelpost.com/article/europe-etias-pre-travel-screening-system-delay-mid-2027", "sum": "事件12-01、报道12-22。全球旅行邮报12月22日报道，欧盟委员会在评估塞浦路斯加入申根区准备情况的2026年12月通讯文件COM(2026) 682 final脚注中披露，欧洲旅行信息与授权系统投入运行的目前计划时间为2027年第二季度，尚未确定正式启动日期，期间不受理申请。该系统原拟2022年上线，适用于约60个免签国家及地区公民，涉及30个欧洲国家，线上申请费20欧元，批准后可多次使用、有效期最长三年或至所用护照到期；18岁以下、70岁以上及欧盟公民特定亲属免费。系统启用后将先设六个月自愿过渡期，随后再有六个月宽限期。欧盟大型信息系统管理机构eu-LISA已确认在必要条件满足前提下推进2027年启动，全面系统测试须在上线前完成，多次推迟与出入境系统推广及多套边境信息技术系统互操作性有关。", "b": "事件12-01、报道12-22。全球旅行邮报12月22日刊文梳理欧盟电子旅行授权系统的最新时间表。欧盟委员会在致欧洲议会和欧盟理事会的17页评估通讯COM(2026) 682 final脚注中写明，该系统投入运行目前计划于2027年第二季度，但未设定最终启动日，时间表仍可能变动，官方将在启动前数月公布正式日期，且现阶段不接受申请。该计划覆盖约60个目前可免签短期停留的国家及地区公民，包括美国、英国、加拿大、澳大利亚、日本和巴西等，可在官方网站或移动应用申请，费用20欧元，未成年人、70岁以上人士及欧盟公民部分亲属免收；授权有效期三年或至申请所用护照到期，覆盖多次行程，适用于30个参与国。按欧盟第2018/1240号条例，系统开放后先经历六个月自愿申请过渡期，再进入六个月强制执行宽限期（针对过渡期结束以来首次跨越外部边界者除外），两阶段均可延长；若时间表不变且无延期，全面强制执行约在2028年4月至6月。欧盟大型信息系统管理机构eu-LISA于12月初确认在必要条件满足的前提下推进2027年启动，执行主任蒂尔曼·凯伯12月3日向内政部长通报并将于2027年第一季度审查信息系统路线图，其管理委员会已在11月认可2027年时间表。报道称，多次推迟与出入境系统推广进度及多套边境信息技术系统互操作性有关，而全面系统测试须在上线前完成。"}, {"a": "item-tech-7", "t": "泰国人工智能护照项目采购遭举报", "e": "Rukchanok briefs NACC on TH-AI Passport bid-rigging claims", "s": "移民与边境技术", "r": 3, "k": ["泰国人工智能护照", "数字身份平台", "采购争议", "串标举报", "反腐委员会", "技术方案元数据", "公共采购"], "src": "民族报", "u": "https://jen.jiji.com/partners/nation/20261222NATION-40074926", "sum": "事件12-22、报道12-22。泰国《民族报》12月22日报道，人民党名单制议员鲁卡诺克·西诺当日向国家反腐败委员会提交关于16.2亿泰铢「泰式人工智能护照」项目的补充证据，指称三家竞标企业的技术方案均由同一台电脑制作，其中两份投标文件的元数据出现同一计算机标识「sarancha.po」。她称相关方案外观排版有别但底层数据结构高度相似，并要求Plan B Media解释为何其前员工据称协助三家企业编写技术方案。该项目拟向500万名15岁及以上民众提供免费专业人工智能工具与培训，她还质疑部长在周六紧急签字送审且项目在政府政策声明前已启动筹备；数字经济与社会部长猜查诺·奇德乔布否认存在不当行为，称采购与资金安排透明，相关指控仍待核查，她表示后续还将向中央调查局和特别调查厅提交材料。", "b": "事件12-22、报道12-22。泰国《民族报》经时事通讯社12月22日发布报道，人民党名单制议员鲁卡诺克·西诺当日应国家反腐败委员会要求，提交并说明「泰式人工智能护照」项目涉嫌围标的补充材料，启动该党称为「撒盐行动」第一阶段的法律与监管追责。她指出，三家竞标企业的技术方案虽经外观排版处理，却由同一台电脑制作，其中两份文件元数据出现计算机标识「sarancha.po」，底层代码与数据结构高度相近；在12月10日国会不信任辩论中，她曾指出TH与DA联合体文件注册信息及间距一致、DA与United Information Highway方案工具栏标签和图标相同，并要求Plan B Media就前员工涉嫌为三家投标方制作方案展开内部调查。她另质疑数字经济与社会部长猜查诺·奇德乔布在周六紧急签字送交周二内阁经济会议，且项目在政府政策声明提交国会前已启动筹备；中标的TH联合体由Human Intelligence与Turnkey Communication Services组成，合同额16.21亿泰铢，据她称同一企业还涉及总计逾100亿泰铢的13个项目。部长在12月10日辩论中否认谋利，称采购与资金安排透明，并称截至12月10日全国注册人数近250万，8月合同修订已改为按实际使用情况付款。她表示后续还将向中央调查局和特别调查厅提交材料，有关指控尚未经独立机构最终认定。"}, {"a": "item-research-1", "t": "布鲁金斯学会剖析美国遣返数据统计乱象", "e": "The deportation tracking problem", "s": "移民与边境研究", "r": 5, "k": ["遣返统计", "数据透明度", "移民执法", "布鲁金斯学会", "美国移民政策", "公共问责"], "src": "布鲁金斯学会", "u": "https://www.brookings.edu/articles/the-deportation-tracking-problem/", "sum": "发布12-16｜布鲁金斯学会经济安全与机会中心发布研究，梳理美国遣返统计口径混乱与官方数据断供问题。作者指出，不同来源统计对象不一，国土安全部公开表述与移民执法局双周拘留管理报告存在巨大落差，而关键的驱逐出境报表与月度法律程序表已停更多年，现存法定双周报告亦滞后近五个月。研究以可得数据估算，自2025年1月20日至2026年7月31日，国土安全部遣返与返回约83.9万人，其中约44.5万人源自境内逮捕。报告建议常规公开移民执法局微观数据、严格执行双周报告发布义务并恢复国土安全统计办公室月度表格，以提升执法透明度与人口估算可靠性。", "b": "发布12-16｜布鲁金斯学会研究员乔纳森·扎尔斯、塔拉·沃森与德博拉·阿吉雷共同撰写此文，副题为「理解数据扰动时代的美国移除统计」。文章首先强调，及时、准确且可核查的遣返人数既是公众理解执法优先事项与监督问责的基础，也是净移民、人口与财政经济预测的关键输入，但当前美国官方统计体系出现明显断裂。2026年8月初，国土安全部称截至7月12日已遣返逾98.5万人，而移民执法局双周移除报告在同期仅隐含约59.9万人，研究团队基于全部可得来源的最优估计约为83.9万人，移民政策研究所按宽口径估算则约98万人。作者逐一拆解差异：正式移除、执法性返回（自愿离境、撤回入境申请）与行政性返回（船员、被拒登岸者等）口径不同，叠加执法局驱逐行动办公室仪表盘自2024年12月起未更新、法律程序月度表止于2024年11月，导致时间序列难以延续。唯一法定例行的双周拘留管理报告自2026年7月20日后亦未更新，且每次发布覆盖旧数据，需人工归档差分才能还原节奏，缺乏逮捕机构、犯罪记录与国籍细分。研究据此提出三项优先改革：常规发布目前仅靠诉讼信息公开取得的执法局微观数据、依法强制履行双周拘留管理报告公开义务、恢复国土安全统计办公室月度法律程序表。文章主张，无论数字高低，统计口径的清晰与可复核本身就是移民治理可信度的前提。"}, {"a": "item-research-2", "t": "国际秩序碎片化冲击移民研究政策接口", "e": "Migration Research, Knowledge and Power in a Fragmenting International Order: The Global Research‐Policy Interface Under Pressure", "s": "移民与边境研究", "r": 4, "k": ["移民研究", "研究政策接口", "联合国体系", "经费削减", "生成式人工智能", "循证治理"], "src": "国际移民", "u": "https://doi.org/10.1111/imig.70260", "sum": "发布12-22｜《国际移民》刊发移民政策研究所资深研究员玛丽·麦考利夫评论文章，剖析地缘政治碎片化、经费削减与机构重组如何削弱全球移民研究与政策之间的知识接口。文章以联合国系统内的移民研究为重点，指出研究能力持续萎缩将收窄移民治理视野，并侵蚀跨越不同迁移类别整合证据所需的专业能力。作者明确区分业务性数据收集与批判性学术研究，认为二者不可相互替代，并警示生成式人工智能在缺乏严谨验证时可能放大分析短板。文章主张，在加速变化的全球环境中，维持严谨且独立的迁移研究与机构知识积累，是循证移民治理的必要条件。", "b": "发布12-22｜《国际移民》期刊当日上线这篇由玛丽·麦考利夫（Marie McAuliffe）撰写的评论。作者长期关注全球移民治理与研究体系，本文把观察焦点放在「知识—政策接口」的制度性承压上。文章认为，地缘政治对立加剧、官方与基金会研究经费收缩以及国际组织内部重组，正在同时削弱知识的生产端与转化端：一方面，长期田野调查、比较法研究与跨类别数据整合因周期长、资金不稳而难以为继；另一方面，政策部门在应急压力下更倾向采用即时可用的行政统计，进一步压缩独立分析的空间。作者特别指出，业务性数据收集（如边境流量登记、签证与遣返台账）虽对日常管理不可或缺，却不能等同于能够检验因果机制、识别结构性风险与评估政策副作用的批判性研究；若把两者混同，治理决策容易陷入以指标替代判断的误区。文章还讨论了生成式人工智能的双重面向：在训练语料偏颇、引用溯源薄弱与机构知识流失的背景下，自动化摘要与政策简报可能放大既有分析偏差，而非弥补研究缺口。结论强调，跨越劳工迁移、难民保护、境内流离与非正规流动等类别的整合性证据能力，是国际移民体系应对复合危机的公共品，需要通过稳定投入、学术独立与制度记忆保护加以维系。"}, {"a": "item-research-3", "t": "海湾劳务走廊算法边境景观研究", "e": "Algorithmic borderscapes: platform logistics, migration brokers, and the automation of mobility in the Gulf Migration Corridor", "s": "移民与边境研究", "r": 5, "k": ["算法边境", "劳务迁移", "数字平台", "生物识别", "移民中介", "海湾国家"], "src": "流动性", "u": "https://doi.org/10.1080/17450101.2026.2779089", "sum": "发布12-21｜《流动性》期刊上线文莱达鲁萨兰大学与朱拉隆功大学学者阿赫桑·乌拉研究，考察南亚至海湾合作委员会国家劳务迁移物流中的算法治理。基于在孟加拉国、印度与阿联酋对移民、中介及官员的民族志田野与访谈，文章分析数字平台、生物识别、电子签证与数字筛查如何把传统中介主导的迁移改造为数字化监管体系。作者提出「算法边境景观」概念，用以描述招募门户、手机应用、生物识别检查点、薪资监测与居留平台构成的分散式技术政治基础设施：它们不固定于领土边界，而是对人员流动进行分类、排序、路由、延迟与授权，并在效率叙事下嵌入种族化、性别化与阶层化等级。", "b": "发布12-21｜《流动性》期刊正式上线，作者为文莱达鲁萨兰大学移民与国际研究学者、朱拉隆功大学亚洲研究所迁移与发展卓越中心合作研究者 AKM Ahsan Ullah。研究以孟加拉国、印度和阿联酋三地的民族志田野与半结构访谈为基础，访谈对象涵盖劳务移民、招募中介与政府官员，追踪南亚劳动力赴海湾合作委员会（GCC）国家过程中数字基础设施的扩张。文章的核心贡献是提出「算法边境景观」（algorithmic borderscapes）概念：边境不再只是可辨识的地理界线，而是由招募门户、移动应用、生物识别关卡、电子签证系统、工资监测工具与居留管理平台共同编织的分散式技术政治网络，持续对迁移者进行分类、评级、导流、搁置与放行。作者认为，数字化常被宣传为提高透明度与效率的改革，但实际运作中却把既有的种族、性别与阶层等级固化进系统参数与界面设计，形成新型不透明、排斥与可弃置性。例如，身份核验失败或平台算法误判可能直接阻断合法务工通道，而薪酬与雇主绑定机制进一步限制议价能力。与此同时，移民并非被动承受，而是在与中介、平台和官僚机构的日常互动中不断适应、协商与抵制。文章将迁移重新框定为受算法理性与管控政治经济支配的争议性物流过程，为理解全球南方劳务走廊的边境技术化提供了细致经验材料。"}, {"a": "item-research-4", "t": "欧洲无人陪伴移民儿童监护制度比较", "e": "Protecting or Policing Childhood? A Comparative Analysis of Guardianship in Migration Contexts", "s": "移民与边境研究", "r": 4, "k": ["无人陪伴儿童", "法定监护", "儿童保护", "欧洲移民法", "比较法研究", "边境安全"], "src": "欧洲移民与法律杂志", "u": "https://doi.org/10.1163/15718166-12340232", "sum": "发布12-15｜《欧洲移民与法律杂志》刊发纳塔莱·塞龙-阿里斯门迪研究，比较意大利、荷兰与西班牙三种无人陪伴移民儿童法定监护模式。文章指出，随着欧洲无人陪伴未成年人抵达增加，公共讨论常以边境安全议程压倒儿童权利，且「移民」标签往往盖过「儿童」身份。作者跳出既有权利宣言式讨论，转而把监护人制度视为落实儿童保护的关键机制，逐一分析意大利志愿监护人、荷兰全国性监护机构尼多斯（Nidos） 以及西班牙以公共行政为主导的体系，评估何种安排更能保障未成年人的有效保护与程序参与。", "b": "发布12-15｜《欧洲移民与法律杂志》上线该篇比较法论文，作者为纳塔莱·塞龙-阿里斯门迪（Natale Serón-Arizmendi）。文章以欧洲境内无人陪伴移民儿童数量上升为背景，指出相关法律与舆论争论日益被边境安全话语主导，致使「移民」身份压过「儿童」身份，保护议题被简化为管控议题。作者认为，既有文献已较充分讨论移民儿童权利的法理基础，但权利条文能否落地，关键取决于监护（guardianship）这一中介机制的设计与运行：监护人既要在庇护、安置、教育、医疗与法律代理程序中代表儿童最佳利益，也承担识别人口贩运、年龄评估争议与防止任意拘留的现实职责。为此，文章选取三种代表性制度展开横向比较：意大利依赖志愿监护人，优势在于灵活性与民间动员，但面临培训、连续性与责任边界不均；荷兰由专门机构尼多斯（Nidos）承担法定监护，体现出专业化与制度化优势；西班牙则以公共行政直接管理为主，强调国家责任但可能受制于官僚负荷与地方执行差异。研究通过比较三类模式在独立性、资源保障、儿童参与和问责机制上的表现，讨论哪一种更能在安全化压力下维持以保护为中心的处理标准，并为欧洲协调立法提供参照。文章对边境执法与儿童保护之间的制度张力给出了具体的法律技术视角。"}, {"a": "item-research-5", "t": "留守迁移返乡自由权伦理框架阐释", "e": "Instantiating the Freedom/Right to Stay, Migrate, and Return", "s": "移民与边境研究", "r": 4, "k": ["移民伦理", "留守权", "返乡权", "庇护权", "纽约移民研究中心", "人类安全"], "src": "移民与人类安全杂志", "u": "https://doi.org/10.1177/23315024261511582", "sum": "发布12-16｜《移民与人类安全杂志》刊发纽约移民研究中心执行主任唐纳德·克尔温主编专刊导论，系统阐释「留守、迁移与返乡自由／权利」伦理框架。该框架以人的尊严为根基，主张个体应享有在社区中安居发展的自由与权利，在无法安顿时得以迁移，并在条件允许时返回原籍社区，核心是让迁移相关决定免于胁迫。文章作为该刊第二辑同名专刊的导论，汇总两期共十九篇论文，结合宗教教义、国际法与移民研究检验框架的理论基础与适用边界，并将其应用于被剥夺庇护权者、乌干达难民定居点妇女、旅美阿尔巴尼亚裔及严苛执法环境下的美国移民等群体。", "b": "发布12-16｜《移民与人类安全杂志》发表唐纳德·克尔温（Donald Kerwin）撰写的专刊导论，系统展开「留守、迁移与返乡的自由／权利」这一规范性框架。作者指出，该框架以人的尊严为出发点，把迁移理解为一系列相互关联的选择而非单向的跨境事件：人们应有能力在原地安居并谋求发展，若因冲突、迫害、气候或生计崩溃而无法留守，则应有权安全迁移，并在条件恢复时有权返乡；政策评价的核心标准在于相关决定是否自由、是否免于胁迫。文章说明，这一概念最直接适用于自由与权利已受威胁或剥夺的人群，文中「移民」涵盖可能或已经被迫离乡者。作为两期专刊的导论，本文梳理了共十九篇论文如何检验、细化并充实该框架，涵盖其优势、局限与理论贡献，以及宗教教义、国际法与移民学术中的支撑资源。第二辑具体案例包括被拒之于庇护程序之外的寻求庇护者、乌干达纳卡瓦莱难民定居点妇女、已定居美国的科索沃阿尔巴尼亚人，以及处于高强度执法环境中的佛罗里达移民；另收录基于肯尼亚卡库马难民营强迫迁移经验的庇护伦理研究、从亚伯拉罕诸教出发的庇护权辩护，以及把该框架视为「完整人类发展」在人口流动中应用的理论论文。文章为在执法优先趋势下重估移民权利标准提供了系统的伦理坐标。"}, {"a": "item-research-6", "t": "欧盟发布内部劳务流动年度报告", "e": "Annual report on intra-EU labour mobility 2026 edition", "s": "移民与边境研究", "r": 4, "k": ["欧盟内部流动", "劳务迁移", "就业质量", "社会保障协调", "欧盟委员会", "第三国国民"], "src": "欧盟委员会就业、社会事务与包容总司", "u": "https://employment-social-affairs.ec.europa.eu/annual-report-intra-eu-labour-mobility-2026-edition_en", "sum": "发布12-18｜欧盟委员会就业、社会事务与包容总司发布《2026年欧盟内部劳务流动年度报告》，基于2024与2025年数据更新欧盟及欧洲自由贸易联盟国家劳动力流动图景，覆盖20至64岁全部劳动年龄欧盟公民。报告第一章呈现流动人口的规模与结构特征，第二章分析欧盟流动者的劳动力市场参与和融入，第三章比较欧盟流动者与第三国国民的就业质量及市场位置，第四章评估欧盟社会保障体系协调对内部流动的支撑状况。该报告为研判欧盟单一劳动力市场整合、技能配置与社会保障可携带性提供了官方年度基准。", "b": "发布12-18｜欧盟委员会就业、社会事务与包容总司正式发布2026年版欧盟内部劳务流动年度报告，采用2024与2025年统计数据，分析对象涵盖欧盟与欧洲自由贸易联盟（EFTA）范围内20至64岁的全部劳动年龄欧盟公民，而非仅限登记跨境工作者。报告按四个章节展开：第一章描述欧盟与欧洲自由贸易联盟内部流动人口的数量变化、年龄结构、教育程度与主要流向国别，勾勒后疫情时期内部迁移格局的延续与调整；第二章聚焦流动者在目的国的劳动参与率、就业率、行业分布与融入障碍，关注资格认证、语言与住房等现实因素；第三章把欧盟内部流动者与第三国国民并列比较，从合同类型、工时、收入水平、职业匹配度与失业风险等维度对照就业质量与劳动力市场定位，揭示不同法律身份下的机会分层；第四章评估欧盟社会保障协调规则（含社会保险权利携带、养老金与医疗待遇衔接）在实际执行中的成效与剩余堵点。作为欧盟官方年度基准文件，该报告既服务于人员自由流动条款的监测，也为成员国优化劳动力配置、缩小制度摩擦与改善移民融入提供可比数据支撑，并可与同期关于区域内迁移与第三国劳务招聘的研究形成互证。"}, {"a": "item-research-7", "t": "亚洲赴欧迁移目的地的社会吸引力", "e": "Social Desirability of the EU as a Mobility Destination: Perspectives of Meso‐Level Actors in Selected Asian and EU Countries", "s": "移民与边境研究", "r": 4, "k": ["亚洲赴欧迁移", "社会吸引力", "移民中介", "中观行动者", "流动基础设施", "信息不平等"], "src": "国际移民", "u": "https://doi.org/10.1111/imig.70271", "sum": "发布12-21｜《国际移民》刊发专刊导论，由阿松西翁·弗雷斯诺扎-弗洛特、保拉·博尼佐尼与法比奥·德布拉西斯合著，以「人性化」迁移决策框架考察欧盟对亚洲民众持续保持吸引力的社会机制。专刊汇集11项定性案例研究，从微观层面的个体认知、期待与文化想象，中观层面的地方、跨国与数字中介行动者，以及宏观层面的流动基础设施与监管制度互动三个层次，揭示亚洲有意向移民获取官方信息、服务与机会的不平等。作者建议政策制定者既不要把中介单纯视为应被清除的残余问题，也不应在缺乏监督的情况下将迁移治理转包给中介。", "b": "发布12-21｜《国际移民》上线该专刊导论，三位作者分别为阿松西翁·弗雷斯诺扎-弗洛特、保拉·博尼佐尼与法比奥·德布拉西斯，来自亚洲与欧洲迁移研究领域。文章提出的问题看似朴素却具解释力：在欧盟边境管控持续收紧、舆论环境趋于审慎的背景下，为什么欧洲联盟仍是许多亚洲人长期向往的迁移目的地？为回答这一问题，专刊采用「人性化」的迁移决策视角，把分析重心从单纯的经济推拉与政策限制，转向具体社会行动者如何在信息、关系与制度之间做判断。11项定性案例覆盖多个亚洲来源国与欧盟目的国，归纳出三层相互作用的因素：微观层面是个人对欧洲的文化与社会想象、地位期待及风险认知；中观层面是招募机构、亲友网络、语言培训者与社交媒体等中介在地方、跨国和数字空间中的转译作用；宏观层面则是签证规则、招聘渠道、交通与数字平台等流动基础设施同监管机构的耦合方式。研究的核心发现是，亚洲潜在移民对官方信息、合法服务与机会的获取高度不均，这种不均往往由中介能力与关系网络决定，进而塑造迁移路径与融入起点。作者据此提出双重启示：中介不是可以被简单取缔的「残余问题」，而是迁移体系中真实存在的组织节点；但把签证审核、劳务匹配或安置职责无监督地外包给中介，又会放大信息不对称与剥削风险。政策方向应是提高官方信息可及性并建立可问责的中介监管框架。"}, {"a": "item-research-8", "t": "移民女性化与年轻化命题再检视", "e": "Feminization and juvenilization of global migration: contested issues", "s": "移民与边境研究", "r": 3, "k": ["迁移女性化", "迁移年轻化", "性别与迁移", "教育扩张", "人口统计", "理论辨析"], "src": "前沿社会学", "u": "https://doi.org/10.3389/fsoc.2026.2017494", "sum": "发布12-11｜《前沿社会学》刊发迁移研究学者罗纳德·斯凯尔顿的争议性议题梳理，重新审视「全球迁移女性化」与「年轻化」两个广为流传的判断。作者指出，女性与青年参与跨境及国内人口流动的比例确有上升表象，且女性教育水平提升速度快于男性（尽管起点较低）似乎为女性化提供了逻辑支撑，但把教育扩张直接等同于迁移女性化、并进一步推定迁移年龄结构同步走低，需要保持审慎。文章通过辨析统计口径、家庭迁移机制与生命历程效应，主张这两个趋势应被视为有待证伪的经验命题，而非不证自明的既定事实。", "b": "发布12-11｜《前沿社会学》发表知名迁移理论学者罗纳德·斯凯尔顿（Ronald Skeldon）的专题论述，对国际迁移研究中两个近乎常识化的命题提出系统质疑。所谓「迁移女性化」，指女性在国际与国内人口流动中的参与份额持续提高；所谓「迁移年轻化」，指迁移者平均年龄下降、青年占比上升。作者承认，在人类发展进程中女性受教育程度提升快于男性（尽管基线更低），确实可能推动更多女性进入劳动力市场并参与迁移，因此女性化看似顺理成章。但文章强调，这一推论忽略了多维机制：家庭团聚迁移往往随女性先行而后带动家属，统计上会改变性别比却不必然反映自主劳动迁移扩张；不同地区的性别就业结构、照护责任与边境政策差异，也会让「女性份额上升」呈现截然不同的成因；而关于年轻化，迁移年龄结构高度受制于来源国人口年龄构成、教育延长与退休后迁移等生命历程因素，跨国比较中容易出现合成谬误。作者进一步提示，所谓趋势常依赖特定时段的流量数据而非存量数据，若以某一时期的抵达者结构外推长期格局，容易误判。文章主张把女性化与年轻化放回发展转型、家庭策略与制度筛选的框架中检验，区分「比例变化」与「绝对数量变化」、「迁移参与」与「迁移动因」，为性别与年龄维度的迁移监测提供更严谨的概念工具。"}, {"a": "item-research-9", "t": "土耳其高学历者感知必要性迁移研究", "e": "‘This country is no longer liveable’: From aspiration to necessity in emigration under authoritarianism", "s": "移民与边境研究", "r": 4, "k": ["高技能移民", "感知必要性", "日常威权主义", "人才流失", "质性访谈", "土耳其与德国"], "src": "族裔与移民研究杂志", "u": "https://doi.org/10.1080/1369183X.2026.2781769", "sum": "发布12-21｜《族裔与移民研究杂志》上线法兰克福歌德大学学者梅赫梅特·穆特卢研究，基于对18名移居德国的土耳其高学历专业人士的深度访谈，提出「感知必要性」与「威权不可居住性」概念，解释移民动机如何从「向往」转向「认为非走不可」。作者以「日常威权主义」视角追踪政治压力经由普通机构、职业生活、社会关系与未来预期产生的累积影响，指出制度可靠性与未来连续性的不确定，贯穿受访者关于情绪压力、社会摩擦、依恋侵蚀与生命历程断裂的叙述。研究同时强调，这并非客观强制或直接胁迫，也无意把移民解释为官方有意释放的政治减压阀。", "b": "发布12-21｜《族裔与移民研究杂志》正式上线，作者为法兰克福歌德大学社会学系 Mehmet Mutlu。研究聚焦2010年代以来土耳其受过高等教育专业人士赴德迁移被称作「新浪潮」的现象：既有解释多指向经济恶化、政治压力与职业不安全，却难以说明为何离开被判定为「必要」而非仅是「向往」。作者于2024年3月至2025年10月对18名已在德国居住至少一年的土耳其高学历移民开展土耳其语深度访谈，单次约90分钟至3小时，并以解释性质性编码归纳出五个相互关联的维度：一是长期处于警觉与情绪压力之中；二是日常威权主义通过公园规训、职场霸凌、亲属监控与大学调查等普通互动弥散运作；三是对「家园世界」的职业与意义依恋被逐步侵蚀；四是教育、项目制工作与长期规划不再提供可预期的生命历程连续性；五是德国并非事先被理想化，而是在移居后对照中呈现出制度可靠性与日常自由等「相对可居住性」，同时也伴随新的职业与官僚不确定。文章据此提出「感知必要性」概念，将其界定为社会情境化的判断——留在原地已不可行，但不等同于客观强制；并以「威权不可居住性」描述支撑留守的依据被渐次瓦解的经验过程。研究挑战把高技能外流简化为「人才流失」的经济叙事，也质疑自愿与被迫的僵硬二分，同时谨慎限定样本范围，明确表示无证据表明土耳其政府有意将移民当作政治减压阀。"}];
+  var CUR = document.body.getAttribute('data-date');
+  var q = document.getElementById('q');
+  var qGo = document.getElementById('qGo');
+  var qHist = document.getElementById('qHist');
+  var res = document.getElementById('qResults');
+  var histCache = {}, idxProm = null, PATH = null;
+  // 跨天数据索引候选路径：站点日报页 / 站点首页 / 本地仓库预览
+  var PATHS = [
+    { idx:'../api/index.json', api:'../api/', rep:function(d){ return d + '.html'; } },
+    { idx:'api/index.json', api:'api/', rep:function(d){ return 'reports/' + d + '.html'; } },
+    { idx:'../../site/api/index.json', api:'../../site/api/', rep:function(d){ return '../../reports/' + d + '/migration-intel-daily-' + d + '.html'; } }
+  ];
+  function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function terms(str){ return (str||'').trim().toLowerCase().split(/\s+/).filter(Boolean); }
+  function hayOf(it){ var kk = Array.isArray(it.k) ? it.k.join(' ') : (it.k || ''); return (it.t+' '+it.e+' '+it.s+' '+it.src+' '+it.u+' '+kk+' '+it.sum+' '+it.b).toLowerCase(); }
+  function hit(it, ts){ return ts.every(function(t){ return hayOf(it).indexOf(t) >= 0; }); }
+  function hi(s, ts){
+    var out = esc(s);
+    ts.forEach(function(t){
+      if (!t) return;
+      var re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      out = out.replace(re, '<mark>$1</mark>');
+    });
+    return out;
+  }
+  function getIndex(){
+    if (idxProm) return idxProm;
+    idxProm = new Promise(function(resolve){
+      var i = 0;
+      function tryNext(){
+        if (i >= PATHS.length) return resolve(null);
+        var p = PATHS[i++];
+        fetch(p.idx).then(function(r){ if (!r.ok) throw 0; return r.json(); })
+          .then(function(j){ PATH = p; resolve(j); })
+          .catch(tryNext);
+      }
+      tryNext();
+    });
+    return idxProm;
+  }
+  function todayHtml(ts){
+    var hits = TODAY.filter(function(it){ return hit(it, ts); });
+    return '<h4>今日（' + esc(CUR) + '）· ' + hits.length + ' 条</h4>' +
+      (hits.map(function(it){
+        return '<div class="qr"><a href="#' + it.a + '">' + hi(it.t, ts) + '</a>' +
+          '<div class="qr-meta"><span>' + '★★★★★☆☆☆☆☆'.slice(5 - Math.min(5, Math.max(1, it.r|0)), 10) + '</span>' +
+          '<span>' + esc(it.s) + '</span><span>来源：' + esc(it.src) + '</span>' +
+          '<a href="' + esc(it.u) + '" target="_blank" rel="noopener">原文 ↗</a></div></div>';
+      }).join('') || '<div class="qr" style="color:#5a647c">今日无匹配</div>');
+  }
+  function render(){
+    var ts = terms(q.value);
+    if (!ts.length){ res.style.display = 'none'; res.innerHTML = ''; return; }
+    var histHint = qHist.checked
+      ? '<div class="qhint">💡 按回车或点击「检索」，在全部历史日期中继续查找…</div>'
+      : '<div class="qhint">未启用历史日期检索</div>';
+    res.innerHTML = todayHtml(ts) + '<div id="qHistBox">' + histHint + '</div>';
+    res.style.display = 'block';
+  }
+  function histItemHtml(it, ts, repUrl){
+    return '<div class="qr"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + hi(it.title_zh, ts) + '</a>' +
+      '<div class="qr-meta"><span>' + '★★★★★☆☆☆☆☆'.slice(5 - Math.min(5, Math.max(1, it.rating|0 || 3)), 10) + '</span>' +
+      '<span>' + esc(it.section_name || '') + '</span><span>来源：' + esc(it.source || '') + '</span>' +
+      '<a href="' + repUrl + '">当日日报 →</a></div></div>';
+  }
+  function searchHist(){
+    var ts = terms(q.value);
+    if (!ts.length || !qHist.checked) return;
+    var box = document.getElementById('qHistBox');
+    if (!box) return;
+    box.innerHTML = '<div class="qhint">⏳ 正在打开历史数据索引…</div>';
+    getIndex().then(function(idx){
+      if (!idx){ box.innerHTML = '<div class="qhint">⚠️ 当前环境读取不到历史数据索引（file:// 本地直开不支持跨天检索，请通过站点在线访问：https://ljixin415-moker.github.io/ ）。</div>'; return; }
+      var dates = (idx.dates || []).map(function(x){ return x.date; }).filter(function(d){ return d !== CUR; });
+      var done = 0, i = 0, total = dates.length, conc = 4;
+      function worker(){
+        if (i >= dates.length){ finish(); return; }
+        var d = dates[i++];
+        fetch(PATH.api + d + '.json').then(function(r){ return r.json(); }).then(function(j){
+          var items = [];
+          (j.sections || []).forEach(function(s){
+            (s.items || []).forEach(function(it){ it.section_name = s.section_name; items.push(it); });
+          });
+          histCache[d] = items;
+        }).catch(function(){ histCache[d] = []; }).then(function(){
+          done++;
+          var b = document.getElementById('qHistBox');
+          if (b) b.innerHTML = '<div class="qhint">⏳ 正在检索历史 ' + done + '/' + total + ' 期…</div>';
+          worker();
+        });
+      }
+      for (var w = 0; w < conc && w < total; w++) worker();
+      function finish(){
+        var html2 = '', n = 0;
+        (idx.dates || []).forEach(function(x){
+          var d = x.date;
+          if (d === CUR) return;
+          var items = histCache[d] || [];
+          var hits = items.filter(function(it){
+            return hit({ t:it.title_zh, e:it.title_en, s:it.section_name || '', src:it.source || '', u:it.url || '', k:it.keywords || [], sum:it.summary || '', b:it.brief || '' }, ts);
+          });
+          if (hits.length){
+            n += hits.length;
+            html2 += '<h4 style="margin-top:12px">📅 ' + d + ' · ' + hits.length + ' 条<a class="qr-link" href="' + PATH.rep(d) + '">当日日报 →</a></h4>' +
+              hits.map(function(it){ return histItemHtml(it, ts, PATH.rep(d)); }).join('');
+          }
+        });
+        var b = document.getElementById('qHistBox');
+        if (b) b.innerHTML = '<h4>历史日期 · ' + n + ' 条（共检索 ' + total + ' 期）</h4>' +
+          (html2 || '<div class="qr" style="color:#5a647c">历史日期无匹配</div>');
+      }
+    });
+  }
+  var deb = null;
+  q.addEventListener('input', function(){ clearTimeout(deb); deb = setTimeout(render, 200); });
+  qGo.addEventListener('click', function(){ render(); searchHist(); });
+  q.addEventListener('keydown', function(e){ if (e.key === 'Enter'){ render(); searchHist(); } });
+  qHist.addEventListener('change', function(){
+    if (!qHist.checked){ var b = document.getElementById('qHistBox'); if (b) b.innerHTML = '<div class="qhint">未启用历史日期检索</div>'; }
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('../sw.js').then(reg => {
+      reg.update();                          // 每次打开主动检查新版本
+      setInterval(() => reg.update(), 3600*1000); // 常驻页面每小时检查
+    }).catch(()=>{});
+  });
+}
+let deferredPrompt = null;
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  const btn = document.getElementById('pwa-install-btn');
+  if (btn) {
+    btn.style.display = 'inline-block';
+    btn.onclick = async () => {
+      deferredPrompt.prompt();
+      await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      btn.style.display = 'none';
+    };
+  }
+});
+</script>
+</body>
+</html>
