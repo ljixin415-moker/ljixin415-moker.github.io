@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球移民与边境安全态势感知日报 · 2026-12-30</title>
+<style>
+:root {
+  --bg:#f4f6fa; --card:#ffffff; --ink:#16213a; --muted:#5a647c; --line:#e2e7f0;
+  --navy:#0f2e5c; --accent:#1a4f9c; --accent2:#0e7a6f; --gold:#d99114; --soft:#eaf0fa;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+.wrap { max-width:1080px; margin:0 auto; padding:0 16px 60px; }
+header { background:linear-gradient(120deg,#0a1f40 0%,#0f2e5c 55%,#1a4f9c 100%); color:#fff; padding:38px 16px 30px; }
+header h1 { margin:0 0 6px; font-size:26px; letter-spacing:1px; }
+header .sub { opacity:.9; font-size:13px; }
+.stats { display:flex; gap:12px; flex-wrap:wrap; margin:20px 0 0; }
+.stat { background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.25); border-radius:12px; padding:8px 16px; }
+.stat b { font-size:20px; display:block; }
+.stat span { font-size:12px; opacity:.9; }
+.navbar { position:sticky; top:0; z-index:9; background:rgba(255,255,255,.97); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); padding:8px 12px; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.navbar .inner { max-width:1080px; margin:0 auto; display:flex; gap:8px; flex-wrap:nowrap; }
+@media (min-width:768px) { .navbar .inner { flex-wrap:wrap; } }
+.nav-chip { font-size:12.5px; color:var(--accent); background:var(--soft); border:1px solid #cfdcf5; border-radius:999px; padding:4px 12px; text-decoration:none; white-space:nowrap; }
+.nav-chip b { color:#fff; background:var(--accent); border-radius:999px; padding:0 6px; font-size:11px; margin-left:2px; }
+.panel { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px; margin-top:24px; box-shadow:0 2px 10px rgba(15,46,92,.05); }
+.panel h2 { margin:0 0 12px; font-size:20px; border-left:5px solid var(--accent); padding-left:12px; }
+.overview-text h4 { margin:14px 0 6px; color:var(--accent); font-size:15.5px; }
+.overview-text p, .overview-text li { margin:6px 0; color:#2e3850; font-size:14.5px; }
+.top10 { list-style:none; margin:8px 0 0; padding:0; counter-reset:t10; }
+.top10 li { border-bottom:1px dashed var(--line); padding:10px 4px; counter-increment:t10; }
+.top10 li:last-child { border-bottom:none; }
+.top10 a { display:flex; gap:8px; align-items:baseline; text-decoration:none; color:var(--ink); flex-wrap:wrap; }
+.top10 a::before { content:counter(t10); min-width:24px; height:24px; border-radius:8px; background:var(--accent); color:#fff; font-size:13px; display:inline-flex; align-items:center; justify-content:center; font-weight:700; }
+.top10 li:nth-child(-n+3) a::before { background:var(--gold); }
+.t10-rate { color:var(--gold); font-size:13px; letter-spacing:1px; }
+.t10-sec { font-size:12px; color:var(--accent2); background:#e5f4f1; border-radius:999px; padding:1px 10px; }
+.t10-title { font-weight:600; font-size:14.5px; }
+.t10-reason { font-size:12.5px; color:var(--muted); margin:3px 0 0 32px; }
+/* ============ 手风琴板块 ============ */
+details.section { margin-top:16px; background:var(--card); border:1px solid var(--line); border-radius:14px; box-shadow:0 1px 6px rgba(15,46,92,.04); overflow:hidden; }
+details.section > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:16px 18px; background:linear-gradient(90deg,var(--soft),#fff); border-left:5px solid var(--accent); user-select:none; }
+details.section > summary::-webkit-details-marker { display:none; }
+details.section[open] > summary { border-bottom:1px solid var(--line); }
+.sec-title { font-size:17px; font-weight:700; }
+.sec-desc { font-size:12px; color:var(--muted); flex:1 1 100%; order:9; }
+@media (min-width:768px) { .sec-desc { flex:1; order:0; } }
+.sec-count { font-size:12px; color:#fff; background:var(--accent); border-radius:999px; padding:2px 10px; }
+.sec-arrow { color:var(--accent); transition:transform .2s; }
+details.section[open] .sec-arrow { transform:rotate(180deg); }
+.sec-body { padding:4px 14px 16px; }
+.sec-foot { text-align:center; margin-top:14px; }
+.collapse-btn { font-size:13px; color:var(--accent2); text-decoration:none; border:1px solid #c9e6e1; background:#f0faf8; border-radius:999px; padding:6px 18px; }
+.item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin-top:12px; }
+.item-head { display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+.rate { color:var(--gold); font-size:13px; letter-spacing:2px; white-space:nowrap; }
+.item h4 { margin:0; font-size:16px; }
+.item h4 a { color:var(--ink); text-decoration:none; }
+.item h4 a:hover { color:var(--accent); text-decoration:underline; }
+.title-en { color:var(--muted); font-size:12.5px; font-style:italic; margin:4px 0 8px; }
+.chips { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; }
+.chip { font-size:12px; color:var(--accent); background:var(--soft); border-radius:999px; padding:2px 10px; }
+.summary { font-size:14px; color:#2e3850; background:#f7f9fd; border-radius:10px; padding:10px 14px; margin:0 0 10px; }
+.summary b { color:var(--accent); }
+.brief { border:1px dashed #c7d6ef; border-radius:10px; padding:8px 14px; background:#fafcff; }
+.brief summary { cursor:pointer; color:var(--accent); font-weight:600; font-size:13.5px; }
+.brief p { font-size:13.8px; color:#37415a; margin:10px 0 4px; }
+.meta { display:flex; gap:14px; flex-wrap:wrap; font-size:12.5px; color:var(--muted); margin-top:10px; border-top:1px solid var(--line); padding-top:9px; }
+.meta a { color:var(--accent); text-decoration:none; }
+.meta .back { margin-left:auto; color:var(--accent2); }
+footer { text-align:center; color:var(--muted); font-size:12.5px; margin-top:40px; }
+#toTop { position:fixed; right:16px; bottom:20px; z-index:20; display:none; width:42px; height:42px; border-radius:50%; border:0; background:var(--accent); color:#fff; font-size:18px; cursor:pointer; box-shadow:0 4px 12px rgba(15,46,92,.3); }
+
+/* ============ 检索栏 ============ */
+.searchbar { display:flex; gap:8px; flex-wrap:wrap; margin:18px 0 0; align-items:stretch; }
+.searchbar input[type=search] { flex:1 1 260px; min-width:200px; border:0; border-radius:10px; padding:11px 14px; font-size:14.5px; outline:none; font-family:inherit; }
+.searchbar label.hist { font-size:12.5px; color:#fff; opacity:.95; display:flex; gap:5px; align-items:center; background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.25); border-radius:10px; padding:8px 12px; cursor:pointer; user-select:none; }
+.searchbar label.hist input { accent-color:var(--gold); }
+.searchbar button { border:0; border-radius:10px; padding:10px 18px; font-size:14px; font-weight:700; background:var(--gold); color:#fff; cursor:pointer; font-family:inherit; }
+.searchbar button:hover { filter:brightness(1.08); }
+.qres { background:#fff; color:var(--ink); border-radius:12px; margin-top:12px; padding:12px 16px; display:none; max-height:430px; overflow:auto; text-align:left; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+.qres h4 { margin:4px 0 6px; font-size:13.5px; color:var(--accent); border-left:4px solid var(--accent); padding-left:8px; }
+.qres h4 .qr-link { font-size:12px; font-weight:400; color:var(--accent2); margin-left:8px; text-decoration:none; }
+.qres .qr { border-bottom:1px dashed var(--line); padding:8px 2px; font-size:13.5px; }
+.qres .qr:last-child { border-bottom:none; }
+.qres .qr > a { color:var(--ink); text-decoration:none; font-weight:600; }
+.qres .qr > a:hover { color:var(--accent); }
+.qres mark { background:#ffe9b3; padding:0 1px; border-radius:3px; }
+.qres .qr-meta { font-size:12px; color:var(--muted); margin-top:2px; display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+.qres .qr-meta a { color:var(--accent2); text-decoration:none; }
+.qres .qhint { font-size:12.5px; color:var(--muted); padding:6px 2px; }
+
+</style>
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0f2e5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="态势感知日报">
+<link rel="apple-touch-icon" href="../icons/icon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../icons/icon.svg">
+</head>
+<body data-date="2026-12-30">
+<header>
+  <div class="wrap">
+    <h1>🛡️ 全球移民与边境安全态势感知日报</h1>
+    <div class="sub">2026-12-30 · 每日全球移民管理与边境安全情报智能体 · 八大板块 / 政府官网 · 国际组织 · 权威媒体 · 智库 · 学术 · 数据库</div>
+    <div class="stats">
+      <div class="stat"><b>53</b><span>今日情报条数</span></div>
+      <div class="stat"><b>8</b><span>覆盖板块</span></div>
+      <div class="stat"><b>49</b><span>信息来源机构</span></div>
+      <div class="stat"><b>3.9</b><span>平均推荐指数</span></div>
+    </div>
+
+<div class="searchbar">
+  <input id="q" type="search" autocomplete="off" placeholder="🔍 输入关键词检索今日情报（标题 / 摘要 / 关键词 / 来源）…">
+  <label class="hist"><input type="checkbox" id="qHist" checked> 含历史日期</label>
+  <button id="qGo">检索</button>
+</div>
+<div id="qResults" class="qres"></div>
+
+  </div>
+</header>
+<div class="navbar"><div class="inner"><a class="nav-chip" href="#overview">⭐ 总体态势</a><a class="nav-chip" href="#sec-global_migration">🌍 全球移民管理热点 <b>7</b></a><a class="nav-chip" href="#sec-border_security">🛡️ 全球边境安全热点 <b>7</b></a><a class="nav-chip" href="#sec-usa">🗽 美国移民与边境管理 <b>6</b></a><a class="nav-chip" href="#sec-eu">🇪🇺 欧盟移民与边境管理 <b>5</b></a><a class="nav-chip" href="#sec-china_neighbors">🧭 中国周边国家动态 <b>6</b></a><a class="nav-chip" href="#sec-global_south">🌏 全球南方国家动态 <b>6</b></a><a class="nav-chip" href="#sec-tech">🤖 移民与边境技术 <b>6</b></a><a class="nav-chip" href="#sec-research">📚 移民与边境研究 <b>10</b></a></div></div>
+<div class="wrap">
+  <div class="panel" id="overview">
+    <h2>⭐ 每日总体关键态势简报</h2>
+    <div class="overview-text"><h4>今日核心研判</h4>
+<ul>
+<li><strong>欧美移民执法进入「司法审查＋前端外推＋庇护执行争议」三重博弈期。</strong> 美国科罗拉多州联邦法院就哈德逊（Hudson）移民拘留中心在初步禁令后仍持续施工举行听证，移民与海关执法局（U.S. Immigration and Customs Enforcement，ICE）代理助理外勤主管宣誓承认禁令传达与停工执行存在滞后（5★）；印第安纳州邦克希尔迈阿密惩教所（Miami Correctional Facility）内ICE羁押区被律师指控存在医疗忽视与单独关押问题（5★）；犹他州移民法庭庇护获批率据非营利组织统计降至约5%（4★）。欧洲侧，法国内政体系在诺曼底（Normandy）组建专门海上警察单位拦截走私「出租车船」，阻断移民在登船前汇集（5★）；《爱尔兰时报》（The Irish Times）实地调查披露欧盟《移民与庇护公约》（Pact on Migration and Asylum）在希腊莱斯博斯岛（Lesbos）实施中的筛查延误与官方口译短缺（4★）；荷兰比伦（Beilen）唯一紧急夜宿点连续数日空置，显示北上庇护压力阶段性回落但与地中海口岸压力并存（3★）。</li>
+<li><strong>东亚与东南亚呈现「引才便利化」与「配额、合规双收紧」并行格局。</strong> 韩国政府审定2027年雇佣许可制（Employment Permit System，E-9）配额由8万降至7.5万人，同时允许取得理工类学位的国际学生由D-2签证转为技术专业岗位E-7签证，并计划自2027年第三轮申请起在采石业试点引入E-9（4★）；韩国法务部投入320亿韩元整合签证门户、HiKorea与统合信息网，回应近40万条个人信息疑似泄露事件（4★）。中国香港特区政府公布「指定培训计划」签证实施方案，并与意大利启动2027年1月1日起接受申请的双边工作假期计划（Working Holiday Scheme）（4★、3★）。越南解除逾25万起欠税人员出境暂缓案件（4★）。泰国则连续查办清迈持瓦努阿图护照通缉人员、北榄逾期居留1069天嫌犯，并对泰缅边境39处非法渡口收紧管控（4★、3★、3★）。</li>
+<li><strong>全球南方人道压力与跨境流动数据化治理同步上升。</strong> 尼日尔军政府要求迪法地区马哈米德阿拉伯人（Mahamid Arabs）年底前离境，引发尼日利亚约贝州边境社区分化（5★）；苏丹以3370万人需要人道援助结束2026年，境内流离失所者近870万人（5★）；科威特解除因埃博拉疫情对肯尼亚实施的旅行限制（5★）。国际移民组织（International Organization for Migration，IOM）与联合国难民署（United Nations High Commissioner for Refugees，UNHCR）于12月30日联合上线西非大西洋航线2026年1至6月混合流动情况说明书，反映路线级监测正成为区域治理的基础工具（3★）。</li>
+</ul>
+<p><strong>## 涉我风险待研（内参选题参考）</strong></p>
+<ul>
+<li><strong>韩国2027年外籍劳工配额收缩与理工科毕业生留韩就业并轨的叠加效应</strong>：E-9缩减与D-2转E-7扩口同时推进，需评估对我国赴韩务工人员、在韩留学生就业路径及行业分布的结构性影响，并关注韩国出入境政务平台整合后的在线办理口径变化。（需阅板块：global_migration、china_neighbors）</li>
+<li><strong>泰国密集查办涉中国公民居留与身份合规案件及甲米海上获救者保护</strong>：清迈瓦努阿图护照通缉案、北榄逾期居留1069天案与甲米240名罗兴亚/孟加拉获救者处置同期出现，可研究跨境身份文件核验、红色通报协作与海上救助中的领事保护接口。（需阅板块：global_migration、border_security、china_neighbors）</li>
+<li><strong>中国香港「指定培训计划」与意大利工作假期计划的区域人才通道意义</strong>：两项安排同期公布，涉及非本地学员培训签证及青年短期工作流动，可比较区域培训中心定位与双边青年流动机制的制度衔接。（需阅板块：global_migration、tech）</li>
+<li><strong>美国移民拘留设施司法合规争议与庇护获批率骤降的涉我程序风险</strong>：哈德逊中心禁令后施工与印第安纳羁押区医疗忽视指控，叠加犹他移民法庭庇护获批率由2024年约49%降至2026年前11个月约5%，可为我国公民在美遭遇移民执法、羁押条件与庇护救济提供程序性风险样本。（需阅板块：usa、research）</li>
+<li><strong>智慧口岸标准对接与政府身份系统遗留改造的安全治理</strong>：深圳与中国香港统一指纹通关标准、白云边检AI数字人答疑、内蒙古边境无人机管控，以及身份技术厂商Idemia使用Kiro编程代理改造美国某州身份系统遗留影像存储服务，可研究通关便利化、生物识别数据合规与关键政务系统外包改造的风险边界。（需阅板块：tech、research）</li>
+</ul>
+<h4>分板块要点</h4>
+<p><strong>全球移民管理热点（7条）</strong></p>
+<ul>
+<li>吉尔吉斯斯坦禁外籍人士代孕（4★）：议会12月30日通过法案，此前突击搜查发现22名代孕所生婴儿。</li>
+<li>菲移民局逮捕二十二名违规外籍人（3★）：岁末执法逮捕22人，其中14名为中国公民。</li>
+<li>泰北榄逮捕逾期居留近三年嫌犯（3★）：44岁中国籍男子逾期1069天，涉红色通报与疑似加密货币洗钱。</li>
+<li>两联合国机构介入甲米获救者保护（4★）：UNHCR与IOM派工作组为240名获救者提供紧急支持。</li>
+<li>韩国拟推国际学生签证新措施（4★）：入境严查留学目的，理工科毕业生可由D-2转E-7。</li>
+<li>中国香港公布指定培训签证安排（4★）：认可培训机构与课程可招收非本地学员。</li>
+<li>中国香港与意大利启动工作假期计划（3★）：2027年1月1日起接受申请，逗留最多12个月。</li>
+</ul>
+<p><strong>全球边境安全热点（7条）</strong></p>
+<ul>
+<li>斯里兰卡海军逮捕十名印度渔民（3★）：以涉嫌越界捕鱼在东海域拦截一艘渔船。</li>
+<li>越中边防季度会谈签署备忘录（4★）：高平、宣光12个边防哨所与百色边境管理支队举行第四季度会谈。</li>
+<li>乌摩签两口岸联检议定书（4★）：两处国际公路口岸将在摩尔多瓦境内实施联合边检与海关查验。</li>
+<li>叙德拉查获逾八十万枚兴奋剂（3★）：南部德拉省仓库突击行动查获卡普塔贡（Captagon）药片。</li>
+<li>泰缅边境三十九处渡口收紧管控（3★）：达府5个镇区限制人员与货物通行。</li>
+<li>英招标二点九亿英镑监控海峡（3★）：海事与海岸警卫局采购全天候小型船只监测系统，合同可延至2036年。</li>
+<li>泰海关查获二十箱非法电子废料（3★）：自美国进口的20个集装箱伪报为废金属，实为415吨电子废弃物。</li>
+</ul>
+<p><strong>美国移民与边境管理（6条）</strong></p>
+<ul>
+<li>移民执法局官员承认禁令后仍施工（5★）：科罗拉多联邦法院听证披露哈德逊拘留中心禁令后施工持续。</li>
+<li>墨西哥演员出狱后遭移民羁押（4★）：巴勃罗·莱尔（Pablo Lyle）服刑期满后由ICE接管。</li>
+<li>东圣何塞六小时逮捕十一名移民（4★）：圣克拉拉县快速响应网络记录11起经确认逮捕。</li>
+<li>印第安纳移民拘留所被控医疗忽视（5★）：律师请求联邦法官介入改善医疗照护与单独关押做法。</li>
+<li>犹他移民法庭庇护获批率降至百分之五（4★）：2026年1至11月约5%，低于2025年的15%与2024年的49%。</li>
+<li>圣迭戈边境巡逻调整资源强化公路查缉（3★）：分区官员通报查缉成果与资源调配。</li>
+</ul>
+<p><strong>欧盟移民与边境管理（5条）</strong></p>
+<ul>
+<li>法国设新警队拦截偷渡接送船（5★）：英国内政部宣布法国在诺曼底组建海上警察单位。</li>
+<li>巴利阿里反对梅利利亚未成年人转入（4★）：自治区批准提起两项行政诉讼，累计增至九起。</li>
+<li>休达临时收容点延长运转至二月底（4★）：西班牙驻休达政府代表披露临时收容设施依紧急授权继续运转。</li>
+<li>荷兰比伦庇护夜宿点连续数日空置（3★）：荷兰红十字会披露紧急夜宿点自12月24日起无人入住。</li>
+<li>莱斯博斯岛新庇护规则执行争议加剧（4★）：《爱尔兰时报》调查披露筛查延误与官方口译缺席。</li>
+</ul>
+<p><strong>中国周边国家动态（6条）</strong></p>
+<ul>
+<li>泰国清迈查获瓦努阿图护照通缉者（4★）：移民局在办理特权卡延期时逮捕一名涉2018年非法吸存案嫌疑人。</li>
+<li>泰柬边境年度清除爆炸物三千余件（3★）：2026年在六府清除爆炸物3162件。</li>
+<li>越南解除二十五万起欠税出境限制（4★）：税务与出入境数据互联后自动同步解禁信息。</li>
+<li>吉尔吉斯斯坦启用科克赛边防哨所（4★）：新哨所同时守护吉哈、吉乌两段国界。</li>
+<li>韩国下调明年外籍劳工引进配额（4★）：2027年E-9配额降至7.5万人，总规模约19.2万人。</li>
+<li>韩国整合出入境政务平台强化安保（4★）：投入320亿韩元整合三大出入境网站，回应信息泄露事件。</li>
+</ul>
+<p><strong>全球南方国家动态（6条）</strong></p>
+<ul>
+<li>尼日利亚边境社区因难民抵境分化（5★）：尼日尔迪法地区马哈米德阿拉伯人越境进入约贝州。</li>
+<li>科威特解除肯尼亚埃博拉旅行限制（5★）：肯尼亚公民赴科威特不再需第三国停留21天。</li>
+<li>肯尼亚法院判定十一名埃塞人非法居留（4★）：每人罚款4万肯尼亚先令，无力缴纳替代监禁3个月。</li>
+<li>苏丹年末流离失所与援助缺口公布（5★）：3370万人需人道援助，境内流离失所者近870万人。</li>
+<li>蒙古国宣布自古巴撤回本国公民（4★）：21名在古公民含15名留学生，政府安排撤离。</li>
+<li>两机构发布西非大西洋航线说明书（3★）：IOM与UNHCR联合编制2026年1至6月混合流动情况说明书。</li>
+</ul>
+<p><strong>移民与边境技术（6条）</strong></p>
+<ul>
+<li>深圳与中国香港统一指纹通关标准（4★）：皇岗口岸自助通关与跨境车辆清关提速背后的标准衔接。</li>
+<li>长春机场海关落地八合一智慧旅检（5★）：进境「双预检」、出境「一次过检」保障世界大学生冬季运动会。</li>
+<li>内蒙古边境无人机赋能智慧管控（5★）：「数智卫士」体系支持无人机与智能车机协同巡防。</li>
+<li>白云边检智慧服务引入数字人答疑（4★）：AI数字人讲解免签政策与过境通行举措。</li>
+<li>昆明口岸大数据预警优化通关保障（4★）：按航班落地时间动态调配警力与查验通道。</li>
+<li>人工智能编程代理改造政府身份系统（4★）：Idemia民用身份业务使用AWS旗下Kiro改造美国某州遗留影像存储服务。</li>
+</ul>
+<p><strong>移民与边境研究（10条）</strong></p>
+<ul>
+<li>英国永居犯罪记录新规比较研究（5★）：牛津大学移民观察站（Migration Observatory）分析拟将任何犯罪记录列为永居障碍的影响。</li>
+<li>边境局社媒监控与数字威权研究（4★）：《不自由主义研究杂志》（Journal of Illiberalism Studies）以欧盟边境与海岸警卫局（Frontex）社媒数据预测为案例。</li>
+<li>美墨边境走私旧车黑市治理（4★）：《边境研究》（Estudios Fronterizos）考察「巧克力车」走私链条。</li>
+<li>黎巴嫩多姆难民返乡障碍研究（4★）：《种族、族裔与政治杂志》基于2025年末田野访谈分析多姆（Dom）难民返乡评估。</li>
+<li>印尼边境移民裁量权规范重构（4★）：《法律理论与执法杂志》提出边境检查裁量权规范化路径。</li>
+<li>希腊庇护治理与难民就业困境（4★）：《移民与难民研究杂志》基于79次质性访谈分析身份与接待制度对就业的影响。</li>
+<li>梅利利亚与兰佩杜萨纪念政治（4★）：《边界研究杂志》比较两地公民社会纪念行动。</li>
+<li>气候致女性迁移驱动因素综述（4★）：《人文与社会科学通讯》按PRISMA-ScR梳理2010至2025年16项研究。</li>
+<li>欧洲国家遣返接收机制效能评估（4★）：《俄罗斯区域研究杂志》比较比荷卢三国与意大利的遣返接收安排。</li>
+<li>英国难民仓储基础设施劳工研究（4★）：《Antipode》（国际批判地理学刊物）以配送中心与仓库劳动论证基础设施劳工的种族化机制。</li>
+</ul>
+<h4>追踪信号</h4>
+<ul>
+<li><strong>美国拘留设施司法合规</strong>：科罗拉多联邦法院本周内将就哈德逊中心禁令后施工作出裁定；印第安纳羁押区医疗忽视诉讼的联邦法官介入结果待跟踪。</li>
+<li><strong>英吉利海峡前端拦截</strong>：法国诺曼底新海上警队运作与英法「按成果付费」协议执行情况，以及英国2.9亿英镑海峡持续监测招标授标进展。</li>
+<li><strong>欧盟庇护公约执行落差</strong>：希腊莱斯博斯岛筛查延误与官方口译短缺、西班牙梅利利亚未成年人转移诉讼、休达临时收容点运转至2027年2月28日的后续安排。</li>
+<li><strong>韩国人力与数字治理联动</strong>：2027年E-9配额终审、D-2转E-7实施细则、采石业试点落地及320亿韩元出入境平台整合进度。</li>
+<li><strong>泰国与周边人员流动管控</strong>：泰缅39处非法渡口收紧、甲米240名获救者保护处置、菲移民局岁末执法后续遣返安排。</li>
+<li><strong>全球南方人道与路线监测</strong>：尼日尔—尼日利亚边境马哈米德阿拉伯人离境后续、苏丹援助缺口、IOM与UNHCR西非大西洋航线说明书的后续季度更新。</li>
+<li><strong>智慧口岸与身份系统安全</strong>：深圳与中国香港指纹通关标准衔接、白云边检与昆明口岸智慧服务推广，以及AI编程代理介入政府身份系统遗留改造的行业规范动向。</li>
+</ul></div>
+    <h2 style="margin-top:24px">🔥 今日关键情报 Top 8<small style="font-size:12.5px;color:var(--muted);font-weight:400;margin-left:10px">按推荐指数排序 · 点击自动展开对应板块</small></h2>
+    <ol class="top10"><li><a href="#item-usa-1"><span class="t10-rate">★★★★★</span><span class="t10-sec">🗽 美国移民与边境管理</span><span class="t10-title">移民执法局官员承认禁令后仍施工</span></a><div class="t10-reason">司法听证与官方宣誓证词为核心事实，事件与报道双落窗，涉及移民拘留扩张与司法制衡，信息密度高。</div></li><li><a href="#item-usa-4"><span class="t10-rate">★★★★★</span><span class="t10-sec">🗽 美国移民与边境管理</span><span class="t10-title">印第安纳移民拘留所被控医疗忽视</span></a><div class="t10-reason">权威媒体基于数百页法庭文件与多方采访，官方同日回应，涉及移民拘留扩张、州联邦合作与羁押问责，信息密度与公共价值高。</div></li><li><a href="#item-eu-1"><span class="t10-rate">★★★★★</span><span class="t10-sec">🇪🇺 欧盟移民与边境管理</span><span class="t10-title">法国设新警队拦截偷渡接送船</span></a><div class="t10-reason">官方同日宣布、权威媒体报道，事件与报道严格双落窗，涉及欧盟成员国海上边境执法与跨国资金机制，时效与重要性俱高。</div></li><li><a href="#item-global_south-1"><span class="t10-rate">★★★★★</span><span class="t10-sec">🌏 全球南方国家动态</span><span class="t10-title">尼日利亚边境社区因难民抵境分化</span></a><div class="t10-reason">事件与报道同日落窗，采用一手实地采访与官方表态，完整呈现边境管控与人道流动张力，来源为半岛电视台原文。</div></li><li><a href="#item-global_south-2"><span class="t10-rate">★★★★★</span><span class="t10-sec">🌏 全球南方国家动态</span><span class="t10-title">科威特解除肯尼亚埃博拉旅行限制</span></a><div class="t10-reason">解除限制声明与报道同日发生，直接关系肯尼亚公民赴海湾国家通行与跨境往来，肯尼亚主流媒体引述卫生部长原话与外交照会细节。</div></li><li><a href="#item-global_south-4"><span class="t10-rate">★★★★★</span><span class="t10-sec">🌏 全球南方国家动态</span><span class="t10-title">苏丹年末流离失所与援助缺口公布</span></a><div class="t10-reason">12-30年终权威数据汇总，覆盖境内流离、返乡、伤亡与粮价等多维指标，全部引自联合国及国际组织，来源为半岛电视台原文。</div></li><li><a href="#item-tech-2"><span class="t10-rate">★★★★★</span><span class="t10-sec">🤖 移民与边境技术</span><span class="t10-title">长春机场海关落地八合一智慧旅检</span></a><div class="t10-reason">同时涵盖人脸录入、智能审图、集中风险研判与无感通关，给出8秒等可核验细节及海关一线负责人引述，技术覆盖度与信息一手性均较强，评5分。</div></li><li><a href="#item-tech-3"><span class="t10-rate">★★★★★</span><span class="t10-sec">🤖 移民与边境技术</span><span class="t10-title">内蒙古边境无人机赋能智慧管控</span></a><div class="t10-reason">覆盖无人机、红外热成像、智能车机、自动导向车与边境管控平台等多类监控技术，并给出警情处置数量、警力降幅与出警时长等可核验指标，评5分。</div></li></ol>
+  </div>
+  
+<details class="section" id="sec-global_migration">
+  <summary>
+    <span class="sec-title">🌍 全球移民管理热点</span>
+    <span class="sec-desc">各国移民政策调整、签证制度改革、国际移民治理动态</span>
+    <span class="sec-count">7 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-global_migration-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.usnews.com/news/world/articles/2026-12-30/kyrgyzstan-backs-ban-on-surrogacy-for-foreigners-after-babies-found-in-raids" target="_blank" rel="noopener">吉尔吉斯斯坦禁外籍人士代孕</a></h4>
+  </div>
+  <div class="title-en">Kyrgyzstan Backs Ban on Surrogacy for Foreigners After Babies Found in Raids</div>
+  <div class="chips"><span class="chip">吉尔吉斯斯坦</span><span class="chip">代孕禁令</span><span class="chip">外国公民</span><span class="chip">辅助生殖</span><span class="chip">比什凯克</span><span class="chip">人口贩运</span><span class="chip">立法</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。吉尔吉斯斯坦议会12月30日通过法案，禁止外国公民在该国使用代孕母亲及辅助生殖技术，本国公民代孕仍属合法，法案预计由总统扎帕罗夫签署生效。此前执法部门在首都比什凯克一处私人住宅突击搜查发现22名由代孕母亲所生婴儿，年龄从新生儿至5个月不等；12月29日当局另行发现10名婴儿，已启动刑事调查并逮捕2人，其中一人是前外交部长艾达尔别科夫的妻子。艾达尔别科夫称妻子被捕系政治迫害。格鲁吉亚议员本月亦投票全面禁止代孕，理由是存在人口贩运及剥削妇女儿童风险。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据路透社12月30日比什凯克报道，吉尔吉斯斯坦议会当日通过法案，禁止外国公民在吉境内使用代孕母亲服务及辅助生殖技术，而代孕对本国公民仍保持合法。法案在议会获批后，预计将由总统扎帕罗夫签署成为法律。这一立法进展紧随系列突击搜查：执法部门此前在比什凯克一处私人住宅发现22名代孕所生婴儿，年龄介于新生儿至5个月大，随后展开刑事调查并逮捕两人；12月29日，当局又通报另行发现10名婴儿。被逮捕者中包括前外交部长、扎帕罗夫批评者艾达尔别科夫的妻子，艾达尔别科夫将其称为政治迫害，并提及2027年1月27日总统选举背景；扎帕罗夫未就逮捕公开置评。路透社同时指出，代孕在多个欧盟国家被禁止，在前苏联地区争议日增；格鲁吉亚议员本月也投票决定全面禁止代孕服务，所列理由包括人口贩运以及剥削儿童和妇女的风险。对外国人而言，该法案意味着跨境辅助生殖服务通道被正式收紧，属涉及外籍人员在居留国法律准入边界的新规，其执行效果仍取决于后续配套与执法细则。</p></details>
+  <div class="meta">
+    <span>来源：<b>路透社（U.S. News &amp; World Report转载）</b></span>
+    <span>推荐理由：路透社报道的当日立法决定，直接涉及外国公民在吉法律准入与跨境服务监管，事实清晰、时效性强。</span>
+    <a href="https://www.usnews.com/news/world/articles/2026-12-30/kyrgyzstan-backs-ban-on-surrogacy-for-foreigners-after-babies-found-in-raids" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://news.ifeng.com/c/8zHXFCehOqy" target="_blank" rel="noopener">菲移民局逮捕二十二名违规外籍人</a></h4>
+  </div>
+  <div class="title-en">Philippine Immigration Bureau Announces Arrest of 22 Foreign Nationals Including 14 Chinese</div>
+  <div class="chips"><span class="chip">菲律宾</span><span class="chip">移民局</span><span class="chip">逾期逗留</span><span class="chip">非法务工</span><span class="chip">遣返程序</span><span class="chip">联合执法</span><span class="chip">岁末行动</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-14至12-17、12-30通报新进展、报道12-30。菲律宾移民局12月30日通报，该局情报处于12月14日至17日在全国开展岁末执法行动，共逮捕22名涉嫌违反移民法规的外国人，其中14名为中国公民，另有4名印度公民、2名英国公民、1名韩国公民和1名伊朗公民。行动由移民局与菲律宾武装部队、国家警察联合执行，覆盖13个省市，旨在落实总统马科斯加强边境安全与移民执法的要求。被捕原因涉及逾期逗留、未经许可工作、未持有效证件及提供虚假信息等，截至通报时22人仍被羁押等待遣返程序，尚未公布遣返时间。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-14至12-17、12-30通报新进展、报道12-30。据中国侨网综合消息，菲律宾移民局12月30日发布通报，披露该局情报处此前于12月14日至17日在全国范围开展的岁末移民执法行动结果：共逮捕22名涉嫌违反移民法规的外籍人员，涉及五个国籍，分别为14名中国公民、4名印度公民、2名英国公民、1名韩国公民及1名伊朗公民。情报处处长小马纳汉向移民局局长维亚多报告了行动情况。此次行动由移民局联合菲律宾武装部队与国家警察实施，范围覆盖13个省市，系落实总统马科斯关于加强边境安全和移民执法的指示。通报称，被捕人员涉嫌逾期逗留、未经许可工作、未持有有效证件、提供虚假信息及其他可构成遣返理由的情形，但未逐一说明每人的具体违规项。同期移民局还公布数起个案，包括12月14日在薄荷岛落网的工作签证与就业许可过期者、在达沃西省因旅游类外国人登记身份证过期且无有效工作签证被捕者，以及12月15日在东萨马省因签证2025年2月已过期被捕的英国公民；通报未明确这三起个案是否计入22人总数。维亚多在12月30日通报中警告，执法部门将持续依情报追查、逮捕并遣返违反居留规定的外国人。截至通报发布，22人仍全部羁押等待遣返程序，具体时间安排尚未公布。</p></details>
+  <div class="meta">
+    <span>来源：<b>中国侨网综合（凤凰网转载）</b></span>
+    <span>推荐理由：官方通报于窗内发布并披露羁押待遣返的最新进展，属进行中执法行动，但为二手综合转载且未公布逐人违规细节。</span>
+    <a href="https://news.ifeng.com/c/8zHXFCehOqy" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://www.khaosodenglish.com/news/2026/12/30/chinese-crypto-money-laundering-suspect-arrested-over-visa-overstay" target="_blank" rel="noopener">泰北榄逮捕逾期居留近三年嫌犯</a></h4>
+  </div>
+  <div class="title-en">Chinese Crypto Money Laundering Suspect Arrested over Visa Overstay</div>
+  <div class="chips"><span class="chip">泰国</span><span class="chip">北榄府</span><span class="chip">逾期居留</span><span class="chip">国际刑警红色通报</span><span class="chip">加密货币洗钱</span><span class="chip">新年前执法</span><span class="chip">移民法</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。泰国北榄府移民警察12月30日在新年打击外籍人员移民违法专项行动中逮捕一名44岁中国籍男子，查明其居留许可已于2024年1月24日到期，累计逾期停留1069天，并涉国际刑警组织红色通报，关联疑似加密货币洗钱网络。警方依1979年移民法第81条以逾期居留罪名起诉，随后移交科坎县警察局继续办理；截至发稿，官方尚未公布红色通报发出国及具体涉案金额。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据Khaosod English 12月30日北榄府报道，泰国北榄府移民警察在新年针对外籍人员移民违法的专项行动中逮捕一名44岁中国籍男子，身份为Li Dongxu。行动由北榄府移民警察负责人Sumet Jenwongphithak指挥，警方在其位于北榄府的一处住所查获嫌疑人；移民记录显示其在泰合法停留期限已于2024年1月24日届满，累计逾期1069天，约合两年十一个月。进一步核查发现，该人同时为国际刑警组织红色通报对象，关联疑似加密货币洗钱网络。警方依1979年移民法第81条指控其逾期居留，随后移交北榄府科坎县警察局调查。截至当日，官方尚未披露红色通报的申请国、具体境外罪名、涉案加密资产金额或引渡时间表，也未宣布其他逮捕。此案显示泰国在岁末节点将居留状态核查与国际通缉信息比对结合的执法路径。</p></details>
+  <div class="meta">
+    <span>来源：<b>Khaosod English</b></span>
+    <span>推荐理由：事件与报道落在窗内，来源为当地主流英文媒体，属逾期居留与国际通报联动核查的实务案例，部分案情仍待官方披露。</span>
+    <a href="https://www.khaosodenglish.com/news/2026/12/30/chinese-crypto-money-laundering-suspect-arrested-over-visa-overstay" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://thailand.iom.int/news/unhcr-and-iom-commend-thai-authorities-rescue-efforts-and-underscore-protection-needs-following-krabi-incident" target="_blank" rel="noopener">两联合国机构介入甲米获救者保护</a></h4>
+  </div>
+  <div class="title-en">UNHCR and IOM Commend Thai Authorities&#x27; Rescue Efforts and Underscore Protection Needs Following Krabi Incident</div>
+  <div class="chips"><span class="chip">联合国难民署</span><span class="chip">国际移民组织</span><span class="chip">泰国甲米</span><span class="chip">罗兴亚难民</span><span class="chip">人口贩运</span><span class="chip">不推回原则</span><span class="chip">保护筛查</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-17起持续、12-30新进展、报道12-30。联合国难民署与国际移民组织12月30日通报，已派工作组赴泰国南部甲米府，为近期在沿海岛屿发现的240名获救人员提供衣物、卫生包与翻译等紧急支持，并于当日与甲米府省长及地方当局会晤。获救者包括罗兴亚难民和孟加拉国公民，系12月17日两名孟加拉国公民逃离拘禁游上岸后引发搜救行动被发现；初步报告显示他们曾被许诺继续转送，随后遭限制人身自由并承受严重匮乏。两机构强调不推回原则，呼吁公平筛查与区域合作，并称2025年安达曼海与孟加拉湾近900名罗兴亚难民死亡或失踪，2026年至10月已再录得至少823人。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-17起持续、12-30新进展、报道12-30。国际移民组织泰国办事处12月30日发布与联合国难民署的联合通报，称两机构已向泰国南部甲米府派出工作组，评估240名获救人员的人道与保护需求，并在甄别过程中提供衣物、卫生用品包及口译服务。当日两机构与甲米府省长及地方官员会面，肯定泰国政府迅速营救并将人员转移至安全地带；泰方已开展健康检查，并依反贩运法推进受害者识别，当地社区亦捐赠食品与物资。通报回顾，12月17日两名孟加拉国公民据报逃离拘禁游上岸，触发泰方搜救，进而在多处地点发现240人，其中包括罗兴亚难民和孟加拉国公民；初步报告显示，这些人曾被告知可获得继续转送，之后却被限制自由并遭受严重剥夺。联合国难民署驻泰代理代表甘·舒姆表示，罗兴亚难民持续逃离迫害，必须受到保护免遭强制遣返；移民组织驻泰团长坦娅·帕奇菲科指出，营救只是关键第一步，获救者需要照护、可理解语言的信息与保护，无论国籍或身份。两机构对拘禁、虐待与勒索报告表示关切，强调公平有效的甄别程序与不推回原则，任何遣返须自愿、安全、有尊严并经过个体保护评估。通报并称，2017年以来逾百万罗兴亚难民逃离缅甸，2025年安达曼海和孟加拉湾近900人死亡或失踪，2026年至10月至少再录得823人，呼吁加强区域搜救、庇护准入与打击贩运网络合作。</p></details>
+  <div class="meta">
+    <span>来源：<b>国际移民组织泰国办事处（IOM Thailand）</b></span>
+    <span>推荐理由：国际组织官网原文，发布日期与新增保护介入进展明确，具政策倡导与区域风险指示意义。</span>
+    <a href="https://thailand.iom.int/news/unhcr-and-iom-commend-thai-authorities-rescue-efforts-and-underscore-protection-needs-following-krabi-incident" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://en.yna.co.kr/view/AEN20261230006900315" target="_blank" rel="noopener">韩国拟推国际学生签证新措施</a></h4>
+  </div>
+  <div class="title-en">Seoul to introduce new student visa policy to cultivate foreign talent, meet local labor needs</div>
+  <div class="chips"><span class="chip">韩国</span><span class="chip">法务部</span><span class="chip">国际学生</span><span class="chip">留学目的审查</span><span class="chip">理工人才</span><span class="chip">签证转换</span><span class="chip">制造业缺工</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。韩国法务部12月30日在首尔简报会宣布国际学生签证新措施，包括入境时严查留学目的，并为符合本土产业用工需求的毕业生留韩就业与定居提供支持。具体措施允许取得韩国高校理工类学位的外籍学生，在满足语言水平等资格后，由就读学位课程的D-2签证转为技术专业岗位E-7签证，进入制造业等劳动力短缺领域工作，同时尽量减少对本地求职者的冲击。韩国国家数据处本月21日数据显示，截至今年5月，在韩居留的15岁以上外籍人员达180.2万人，同比增6.5%，其中就业者118万人、同比增6.4%，44.3%在采矿业和制造业就业。此举与此前以引进低技能外籍劳工为主的路径形成区分，反映韩国引才结构向理工专业技术人才倾斜。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据韩联社12月30日首尔报道，韩国法务部当日举行简报会，公布面向国际学生的签证新政策，意在培育和留住外籍人才，与此前以引进低技能外籍劳工为主的路径有所区别。具体安排包括三方面：一是在外籍学生入境环节加强对其留学目的的审查；二是为毕业后符合韩国本土产业劳动力需求的外籍留学生提供留韩就业与定居支持；三是调整签证衔接路径，允许从韩国高校取得理工类学位的外籍学生，在达到语言水平等要求后，由学位课程D-2签证转换为面向专业技术岗位的E-7签证。法务部称，这使相关毕业生得以作为专业技术人才进入制造业等存在用工缺口的行业，同时最大限度降低对本地求职者的影响。新华社同日转引韩联社报道并补充，韩国国家数据处12月21日发布的数据显示，截至今年5月，在韩居留的15岁以上外籍人员为180.2万人，同比增加6.5%；其中就业人数118万人，同比增加6.4%，44.3%集中在采矿业和制造业，其次为批发零售、住宿、餐饮及公共服务业。</p></details>
+  <div class="meta">
+    <span>来源：<b>韩联社</b></span>
+    <span>推荐理由：韩联社与新华社当日报道的政府简报会实质政策，直接涉及国际学生入境审查与留韩就业签证转换，事实清晰、时效性强。</span>
+    <a href="https://en.yna.co.kr/view/AEN20261230006900315" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.info.gov.hk/gia/general/202612/30/P2026123000449.htm" target="_blank" rel="noopener">中国香港公布指定培训签证安排</a></h4>
+  </div>
+  <div class="title-en">Government announces implementation arrangements of Designated Training Programme visa category</div>
+  <div class="chips"><span class="chip">中国香港</span><span class="chip">指定培训计划</span><span class="chip">签证类别</span><span class="chip">入境事务处</span><span class="chip">区域培训中心</span><span class="chip">实习限制</span><span class="chip">留港就业限制</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。中国香港特区政府12月30日公布「指定培训计划」签证类别实施方案，由保安局及入境事务处优化入境政策，容许经政府政策局或部门认可的指定培训机构与课程招收非本地学员，助力中国香港发展为区域培训中心。申请人须年满18岁并符合一般入境要求，由获认可机构担任保证人，逗留期限按课程修业期核定且一般不超过12个月，不得带同受养人；除课程实习外不得从事有薪或无薪工作，实习须为技术员级别以上且不超过总时数三成，亦不设留港就业安排。政府预计2027年第一季公布认可机构与课程并接受签证申请。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。中国香港特区政府12月30日16时20分发布新闻公报，公布「指定培训计划」签证类别的实施方案。该签证类别源自2026年《施政报告》，旨在配合中国香港发展为区域培训中心，深化与内地及「一带一路」国家或地区的交流联系，并发挥本地行业特定培训优势。公报强调，该安排由保安局及入境事务处共同推动，定位为便利非本地人士来港参加认可全日制培训，并非引入外来人才的措施；参与机构与课程须先获所属行业相关政策局或部门认可，审核重点包括是否符合政策目标与行业发展需要、机构培训能力及课程质素，并设多部门把关机制，防止影响本地培训机会或滋生非法就业等滥用风险。具体条件包括：申请人须年满18岁、无保安理由拒绝入境并能负担在港费用，由获认可培训机构担任保证人，提交申请前六个月内未曾获发同类签证；入境处按课程实际修业期批出相应逗留期限，一般不超过12个月；不得携带受养人；除课程组成部分的实习外不得接受任何有薪或无薪雇佣工作，亦不得开办或参与业务，实习一般须达技术员级别或以上且时长不超过课程总时数三成；完成培训后不设留港就业安排，拟留港发展者须另行申请其他入境安排。政府预计2027年第一季开始公布指定培训机构与课程，并接受获录取非本地学员的签证或进入许可申请，详情载于入境事务处专题网页。</p></details>
+  <div class="meta">
+    <span>来源：<b>中国香港特区政府新闻公报</b></span>
+    <span>推荐理由：中国香港特区政府一手新闻公报，当日公布新增签证类别的完整实施细则，直接涉及非本地人员入境与逗留管理，时效性与权威性高。</span>
+    <a href="https://www.info.gov.hk/gia/general/202612/30/P2026123000449.htm" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_migration-7">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://www.info.gov.hk/gia/general/202612/30/P2026122900254.htm" target="_blank" rel="noopener">中国香港与意大利启动工作假期计划</a></h4>
+  </div>
+  <div class="title-en">Commencement of Hong Kong/Italy Working Holiday Scheme</div>
+  <div class="chips"><span class="chip">中国香港</span><span class="chip">意大利</span><span class="chip">工作假期计划</span><span class="chip">青年流动</span><span class="chip">短期工作</span><span class="chip">入境事务处</span><span class="chip">2027年1月1日</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。中国香港特区政府12月30日公布，中国香港与意大利双边工作假期计划将于2027年1月1日起接受申请。该计划允许两地青年赴对方经济体旅游及逗留最多12个月，期间可从事短期工作以赚取旅费，或修读短期课程，以扩阔视野并体验不同文化。中国香港申请人可查阅意大利驻中国香港总领事馆网页了解签证手续，意大利申请人可查阅中国香港入境事务处网页。自2001年起，中国香港已先后与新西兰、澳大利亚、爱尔兰、德国、日本、加拿大、韩国、法国、英国、奥地利、匈牙利、瑞典、荷兰及意大利实施工作假期计划，至今已有逾11万名中国香港青年参与。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。中国香港特区政府12月30日11时发布新闻公报，宣布中国香港与意大利双边工作假期计划将于2027年1月1日（星期五）起接受申请。按计划安排，两地青年可前往对方经济体旅游及逗留最多12个月，期间可从事短期工作以赚取旅费及（或）修读短期课程，旨在扩阔视野、体验不同文化，并促进两地青年往来。签证申请渠道方面，中国香港申请人须浏览意大利驻中国香港总领事馆网页了解办理程序，意大利申请人则可浏览中国香港入境事务处网页查询签证要求。公报回顾，自2001年起，中国香港已先后与新西兰、澳大利亚、爱尔兰、德国、日本、加拿大、韩国、法国、英国、奥地利、匈牙利、瑞典、荷兰及意大利共14个经济体实施工作假期计划，至今已有逾11万名中国香港青年参与；计划详情载于中国香港劳工处专题网页。</p></details>
+  <div class="meta">
+    <span>来源：<b>中国香港特区政府新闻公报</b></span>
+    <span>推荐理由：中国香港特区政府一手公报，明确双边工作假期计划的申请起始时间与权利范围，属青年往来便利的新增进展，但延续既有安排、政策增量有限。</span>
+    <a href="https://www.info.gov.hk/gia/general/202612/30/P2026122900254.htm" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-global_migration" class="collapse-btn" data-collapse="sec-global_migration">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-border_security">
+  <summary>
+    <span class="sec-title">🛡️ 全球边境安全热点</span>
+    <span class="sec-desc">边境冲突、非法越境、边境管控措施、跨境犯罪治理</span>
+    <span class="sec-count">7 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-border_security-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/30/sri-lankan-navy-arrests-ten-indian-fishermen-seizes-boats" target="_blank" rel="noopener">斯里兰卡海军逮捕十名印度渔民</a></h4>
+  </div>
+  <div class="title-en">Sri Lankan Navy Arrests Ten Indian Fishermen; Seizes Boats</div>
+  <div class="chips"><span class="chip">斯里兰卡海军</span><span class="chip">印度渔民</span><span class="chip">国际海上边界线</span><span class="chip">越界捕鱼</span><span class="chip">坎凯桑图赖港</span><span class="chip">贾夫纳</span><span class="chip">渔业纠纷</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。斯里兰卡海军12月30日凌晨约1时在印度泰米尔纳德邦科迪亚卡赖以东海域拦截一艘机动渔船，以涉嫌越过国际海上边界线在斯领海捕鱼为由逮捕船上10名渔民并扣押渔船，随后带往斯里兰卡坎凯桑图赖港。据《新印度快报》引述斯里兰卡海军官网声明，被扣者中9人来自纳加帕蒂南县、1人来自图蒂科林，渔民于12月27日从阿卡拉伊佩泰渔港出海。海军称渔民与船只将移交贾夫纳渔业督察作进一步法律处理。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据《新印度快报》12月30日报道，斯里兰卡海军于当日凌晨约1时在印度泰米尔纳德邦科迪亚卡赖以东海域拦截一艘机动渔船，指其越过国际海上边界线进入斯里兰卡水域捕鱼，逮捕船上全部10名渔民并扣押船只，将人船一并带至坎凯桑图赖港。报道引述斯里兰卡海军官网声明称，被扣人员与船只将移交贾夫纳渔业督察依程序采取进一步法律行动。该船渔民于12月27日从阿卡拉伊佩泰渔港出海，另据《印度教徒报》报道则为12月28日出海；10人中9人来自纳加帕蒂南县，1人来自图蒂科林，名单包括维贾亚潘迪、拉梅什、卡马尔拉杰、塞尔瓦马尼、萨蒂亚西兰、萨蒂什、西瓦巴兰、维贾亚库马尔及阿尔伯特等。事件延续印斯两国围绕帕尔克海峡传统渔场与海上划界的长期争议。此类海上执法行动通常涉及渔船扣押与外交沟通，是南亚海域边境安全与民生交叉的典型议题；本次逮捕与扣押发生在窗口期内，相关信息由斯方官方声明与印度主流媒体交叉印证。</p></details>
+  <div class="meta">
+    <span>来源：<b>The New Indian Express（引述斯里兰卡海军声明）</b></span>
+    <span>推荐理由：事件与报道同日，引述斯里兰卡海军官网声明，但属反复发生的边境渔业执法个案，出海日期两家媒体略有出入。</span>
+    <a href="https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/30/sri-lankan-navy-arrests-ten-indian-fishermen-seizes-boats" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.vietnam.vn/en/cum-12-don-bien-phong-viet-nam-hoi-dam-dinh-ky-voi-luc-luong-quan-ly-bien-gioi-trung-quoc" target="_blank" rel="noopener">越中边防季度会谈签署备忘录</a></h4>
+  </div>
+  <div class="title-en">A Cluster of 12 Vietnamese Border Guard Posts Held Regular Talks with Chinese Border Management Forces</div>
+  <div class="chips"><span class="chip">越南边防</span><span class="chip">百色边境管理支队</span><span class="chip">季度会谈</span><span class="chip">合作备忘录</span><span class="chip">双边巡逻</span><span class="chip">非法出入境</span><span class="chip">界碑</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。越南高平省与宣光省12个边防哨所代表12月30日在蜀凡坊与中国百色边境管理支队举行2026年第四季度例行会谈并签署合作备忘录。双方评估2026年9月以来边境管控协作成效：共组织9次双边巡逻、136名官兵参与、踏查51块界碑；协调核查、遣返和接收非法出入境人员16起191人；12月24日还联合开展阻止非法出入境演练。双方同意强化热线与函件联络、复杂地段联合巡逻，并及时通报自然灾害、疫情、森林火灾及边境管理突发情况。此前一日，越方还与广西靖西边境派出所举行季度对话。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据越南.vn转载《高平报》12月30日报道，越南高平省与宣光省12个边防哨所代表团当日与中方百色边境管理支队代表团在蜀凡坊举行2026年第四季度例行会谈，评估自2026年9月以来边境管理与保护协作成果，并在会上签署合作备忘录。备忘录确认双方保持会晤、磋商及函件和热线信息交换机制；期间共组织9次双边巡逻，136名官兵参加，检查51块界碑；围绕打击犯罪、防范非法出入境、走私及其他违法行为开展常态化协作，越南边防司令部协调核查、遣返与接收非法出入境案件16起、涉及191名公民。报道特别提及，12月24日茶灵国际口岸边防站与百色边境管理支队联合举行防范和打击非法出入境演练，获高平省边防指挥部与广西出入境边防检查站肯定。会谈结束时，双方同意继续落实已签合作协议，加强复杂区域与非法出入境、跨境货物走私高发地段的联合巡逻，并及时通报自然灾害、疫情、森林火灾及边境管理中出现的问题。报道还称，12月29日同一越方代表团与广西靖西边境派出所举行第四季度例行会谈，两项对话共同构成岁末中越边境执法协调机制的运行环节。</p></details>
+  <div class="meta">
+    <span>来源：<b>越南.vn（引述高平报 Báo Cao Bằng）</b></span>
+    <span>推荐理由：来自越方官方媒体转载，事件与报道同日并附具体巡逻、界碑核查与遣返数据，反映陆路边境协同治理进展。</span>
+    <a href="https://www.vietnam.vn/en/cum-12-don-bien-phong-viet-nam-hoi-dam-dinh-ky-voi-luc-luong-quan-ly-bien-gioi-trung-quoc" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://danube.eu/en/news/ukraine-and-moldova-agree-on-joint-controls-at-two-border-crossings-opening-up-new-opportunities-for-cross-border-cooperation" target="_blank" rel="noopener">乌摩签两口岸联检议定书</a></h4>
+  </div>
+  <div class="title-en">Ukraine and Moldova Agree on Joint Controls at Two Border Crossings</div>
+  <div class="chips"><span class="chip">乌克兰</span><span class="chip">摩尔多瓦</span><span class="chip">联合管控</span><span class="chip">公路口岸</span><span class="chip">边检安全</span><span class="chip">海关查验</span><span class="chip">无人机袭击</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-29签署、12-30发布、报道12-30。乌克兰与摩尔多瓦边防及海关部门12月29日在线签署议定书，在米尔诺耶—塔巴基和克里瓦—马马利加两处国际公路口岸实施联合边检与海关查验，查验在摩尔多瓦境内进行。签字方包括乌克兰国家边防局、国家海关署与摩尔多瓦内务部边防警察总局、财政部海关署。乌国家边防局12月30日发布消息。议定书系落实两国2017年10月6日在基希讷乌签署的关于在共同边境检查站实施联合管控的政府间协定。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-29签署、12-30发布、报道12-30。多瑙河研究所12月30日刊文称，乌克兰与摩尔多瓦边境和海关部门代表于12月29日通过线上会议签署议定书，约定在米尔诺耶—塔巴基以及克里瓦—马马利加两处国际公路口岸组织联合边防与海关管控，相关查验将在摩尔多瓦领土上实施；乌克兰国家边防局亦于12月30日发布相关消息。文件由乌克兰国家边防局管理局、国家海关署、摩尔多瓦内务部边防警察总局和摩尔多瓦财政部海关署负责人共同签署，系落实两国2017年10月6日在基希讷乌签署的关于在共同边境检查站对人员、车辆、货物及其他物品实施联合管控的政府间协定。米尔诺耶—塔巴基连接乌克兰敖德萨州博尔赫拉德区与摩尔多瓦，克里瓦—马马利加则连接切尔尼夫齐州一侧。基于可得信息，摩方此前曾说明，地区安全局势与乌克兰境内边境基础设施遇袭是推动在摩境内组织联合管控、保护边检人员并维持口岸运转的重要原因。分析认为，联合管控可提升情报交换与资源利用效率，但实际通关效率仍取决于设施、人员与信息系统配套。</p></details>
+  <div class="meta">
+    <span>来源：<b>多瑙河研究所（引述乌克兰国家边防局等）</b></span>
+    <span>推荐理由：官方部门12月30日发布并由区域研究机构补充背景，涉及边境基础设施安全与跨国联合查验机制调整。</span>
+    <a href="https://danube.eu/en/news/ukraine-and-moldova-agree-on-joint-controls-at-two-border-crossings-opening-up-new-opportunities-for-cross-border-cooperation" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://sana.sy/en/syria/2372586" target="_blank" rel="noopener">叙德拉查获逾八十万枚兴奋剂</a></h4>
+  </div>
+  <div class="title-en">Syria Seizes over 800,000 Captagon Pills in Daraa Warehouse Raid</div>
+  <div class="chips"><span class="chip">叙利亚</span><span class="chip">德拉省</span><span class="chip">卡普塔贡</span><span class="chip">禁毒行动</span><span class="chip">仓库突击</span><span class="chip">跨境走私</span><span class="chip">内政部</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。叙利亚内政部禁毒部门12月30日通报，缉毒人员在南部德拉省东部乡村一处仓库突击行动中查获逾80万枚卡普塔贡药片，并逮捕一名被指为当地主要贩运者的嫌疑人，仅以缩写A.M.身份公布。该仓库被指用于储存和走私毒品，药片藏于塑料袋中。叙通讯社称，本月全国5次行动累计查获逾129万枚卡普塔贡，德拉此次为最大一宗；12月其他查获包括伊德利卜约1.63万枚、代尔祖尔5.3万枚及两批来自黎巴嫩的42.2万枚。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据叙利亚通讯社12月30日德拉报道，叙利亚内政部禁毒部门当天公布，缉毒人员经监视后在德拉省东部乡村一处仓库实施突击检查，查获超过80万枚卡普塔贡药片并逮捕一名涉嫌贩毒人员。通报称，药片被装在塑料袋中藏匿于该仓库，仓库据信被贩运网络用于储存和走私毒品；嫌疑人仅以姓名缩写A.M.公布，被描述为当地主要贩运者，已移交进一步调查与司法程序。按禁毒部门数据，本月叙利亚共开展5次行动，累计查获逾129万枚卡普塔贡，德拉这次为规模最大的一次。其他12月查获包括伊德利卜约1.63万枚、代尔祖尔5.3万枚，以及两批来自黎巴嫩的合计42.2万枚。报道还提及，12月29日内政部禁毒部门负责人哈立德·艾德准将在大马士革主持会议，复盘2026年行动并确定2027年优先事项；11月当局在内政、司法和卫生部门监督下销毁4亿枚卡普塔贡；6月内政部与卫生部启动「没有毒品的叙利亚」全国禁毒与治疗宣传行动。德拉省邻近黎巴嫩与约旦边境，长期是跨境毒品流向周边市场的重要通道，此次仓库查缉显示叙方岁末仍维持高位查控力度。</p></details>
+  <div class="meta">
+    <span>来源：<b>叙利亚通讯社（SANA）</b></span>
+    <span>推荐理由：通讯社原文、事件与报道同日，含确切查获数量与月度对比，但属境内仓库缉毒，跨境环节为背景性关联。</span>
+    <a href="https://sana.sy/en/syria/2372586" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://news.qq.com/rain/a/20261230A08APO00" target="_blank" rel="noopener">泰缅边境三十九处渡口收紧管控</a></h4>
+  </div>
+  <div class="title-en">Thailand Tightens Security at 39 Illegal Crossings Along Myanmar Border</div>
+  <div class="chips"><span class="chip">泰国</span><span class="chip">缅甸边境</span><span class="chip">达府</span><span class="chip">非法渡口</span><span class="chip">边境管控</span><span class="chip">人口贩运</span><span class="chip">毒品查缉</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-28起实施、报道12-30。据泰国边境消息人士12月30日披露，自12月28日多部门会议后，泰国在达府与缅甸接壤的5个镇区对39处非法渡口加强安全措施，并限制人员与货物通行，同步开展非法流动调查与抓捕。受限渡口分布在湄索镇31处、咅帕雅3处、塔梢延3处、梅亚梅1处及欧潘1处；非本地居民不得进入。新年期间湄索市内外还将加强随机检查，防范毒品、武器、违禁品及人口贩运。消息人士称达府沿当茵河共59处非法渡口，11月已实地核查并关闭其中17处。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-28起实施、报道12-30。据腾讯新闻12月30日援引泰国边境消息人士报道，12月28日多部门会议后，泰国方面自当日起对达府与缅甸接壤的5个镇区内39处非法渡口收紧安全措施，对过往人员和货物实施严格检查与限制，并调查、逮捕涉非法流动人员。报道列举分布：湄索镇31处、咅帕雅镇3处、塔梢延镇3处、梅亚梅镇1处、欧潘镇1处；措施明确非本地居民不得进入这些渡口。消息人士称，内政部、达府当局及相关部门随后还将依检查站口径开展执法，新年期间为防止毒品、犯罪、交通事故、武器与非法物品以及人口贩运，湄索市内外将强化安保并实施随机抽查。与此同时，每日仍有数以千计的缅甸民众经妙瓦底—湄索1号友谊大桥进入泰国旅游购物，因此湄索当局同步加强该通道的违禁品查验。报道并称，达府5个镇区沿当茵河一带共存在59处非法渡口，11月泰国当局曾实地检查并关闭其中17处，以控制跨境货物流动。该措施属泰缅边境岁末高压管控的延续，也反映非正规渡口治理与合法口岸通关效率之间的平衡难题。</p></details>
+  <div class="meta">
+    <span>来源：<b>腾讯新闻（引述泰国边境消息人士）</b></span>
+    <span>推荐理由：报道日期在窗内且措施自12月28日起持续执行，给出具体渡口数量与分布，但信源为匿名边境消息人士、非官方通报。</span>
+    <a href="https://news.qq.com/rain/a/20261230A08APO00" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://www.gbnews.com/news/migrant-crisis-labour-decade-small-boat-channel-crossings-2036-deal" target="_blank" rel="noopener">英招标二点九亿英镑监控海峡</a></h4>
+  </div>
+  <div class="title-en">Labour Braces for Another Decade of Small Boat Migrants as £290m Deal Tracks Channel Crossings until 2036</div>
+  <div class="chips"><span class="chip">英国</span><span class="chip">海事与海岸警卫局</span><span class="chip">英吉利海峡</span><span class="chip">监控合约</span><span class="chip">小艇横渡</span><span class="chip">海上搜救</span><span class="chip">招标</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-21招标、12-30披露新进展、报道12-30。英国海事与海岸警卫局在圣诞节前四天发布价值约2.9亿英镑的招标，采购全天候持续监测英吉利海峡小型船只与落水人员的系统，以替代2022年启用的海峡航空应急搜救安排。合同基础期至2034年，并含可延至2036年的选项，长期安排12月30日经媒体披露后引发争议。官方称该合同旨在维持海上搜救与救生能力；在野党则批评其意味着当局预期小艇横渡仍将持续，官方消息人士否认这项采购等同于政策让步。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-21招标、12-30披露新进展、报道12-30。据GB News 12月30日报道，英国交通部下属海事与海岸警卫局于圣诞节前四天发布总额约2.9亿英镑的采购招标，要求建立对英吉利海峡内小型船艇及水中人员的「持续监测能力」，以取代2022年跨境激增时启用的海峡航空应急搜救项目。该全天候监视计划基础运行期至2034年，并附可选的两年延期至2036年；报道称合同还包含按航线向法国海岸南移而调整监测布局的地理变更要求。消息经披露后引发英国政界争论：改革英国党内政事务发言人齐亚·优素福称合约暴露政府并未打算阻止小艇；影子内政大臣克里斯·菲尔普表示，合同显示当局不预期非法越境终止，只是监视并接至多佛。英国内政部消息人士则回应称，该合同并非承认未来十年仍将持续出现横渡，海事与海岸警卫局强调这是维持有效搜救与挽救海上生命的负责任举措。基于可得信息，2026年小艇抵英人数为25636人，同比下降近38%；自2018年有记录以来累计已有218269人。该招标把海峡监测、搜救与边境管控的长期能力建设写入采购安排，是海路边境治理投入的重要信号。</p></details>
+  <div class="meta">
+    <span>来源：<b>GB News</b></span>
+    <span>推荐理由：报道在窗内披露招标长期安排与官方回应，涉及边境海域监视能力建设，但招标本身发布于12月21日且消息带有明显政治争论色彩。</span>
+    <a href="https://www.gbnews.com/news/migrant-crisis-labour-decade-small-boat-channel-crossings-2036-deal" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-border_security-7">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://www.cls.cn/detail/2577238" target="_blank" rel="noopener">泰海关查获二十箱非法电子废料</a></h4>
+  </div>
+  <div class="title-en">Thai Customs Seizes 20 Containers of Illegal Electronic Waste from US Worth Over 69.5 Million Baht</div>
+  <div class="chips"><span class="chip">泰国海关</span><span class="chip">电子废弃物</span><span class="chip">集装箱</span><span class="chip">伪报品名</span><span class="chip">进口查验</span><span class="chip">风险评估</span><span class="chip">跨境走私</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。泰国海关12月30日宣布，曼谷海关办公室与海关执法部门联合检查来自美国的20个集装箱，查获总重415吨、价值超过6950万泰铢的未申报电子废弃物，进口申报文件将其伪报为废金属。查获物品包括废旧电子电路板、二手电气设备及零部件、废旧电线和仍带接头的电缆以及二手电器，均未列入进口申报清单。曼谷海关办公室主任普拉温·坦蒂亚蓬表示，此次查获源于持续监控与进口货物风险评估，旨在阻止危险废弃物入境。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据财联社12月30日报道，泰国海关当日通报，曼谷海关办公室联合海关执法部门对20个自美国进口的集装箱实施检查，发现其中夹带大量未申报的电子废弃物，货物总重415吨，价值超过6950万泰铢。相关进口申报文件将整批货物申报为废金属，而实际查验发现废旧电子电路板、二手电气设备及零部件、废旧电线、仍连接接头的电缆以及二手电器等，均未列入申报清单。曼谷海关办公室主任普拉温·坦蒂亚蓬表示，此次查获是海关持续监控和进口货物风险评估的结果，相关执法旨在防止危险废弃物进入泰国境内。此次行动依托曼谷海关办公室与执法部门的风险研判与联合检查，聚焦以废金属名义申报、实际夹带电子废弃物的伪报手法。电子废弃物跨境转移涉及危险物质与固废管制，属口岸通关环节的重大合规与边境执法议题；泰方未在通报中说明涉案进口商或后续行政处罚细节。</p></details>
+  <div class="meta">
+    <span>来源：<b>财联社（引述泰国海关）</b></span>
+    <span>推荐理由：事件与报道同日，有明确货重、货值与官方负责人表述，属口岸跨境违禁货物查缉，但为财联社简讯、细节有限。</span>
+    <a href="https://www.cls.cn/detail/2577238" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-border_security" class="collapse-btn" data-collapse="sec-border_security">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-usa">
+  <summary>
+    <span class="sec-title">🗽 美国移民与边境管理</span>
+    <span class="sec-desc">DHS/CBP/ICE/USCIS 动态、国会立法、司法裁决、美墨边境态势</span>
+    <span class="sec-count">6 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-usa-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.yahoo.com/news/us/articles/ice-official-confirms-under-oath-022044772.html" target="_blank" rel="noopener">移民执法局官员承认禁令后仍施工</a></h4>
+  </div>
+  <div class="title-en">ICE official confirms under oath that work continued on Hudson facility after a judge ordered it to stop</div>
+  <div class="chips"><span class="chip">移民与海关执法局</span><span class="chip">哈德逊拘留中心</span><span class="chip">联邦初步禁令</span><span class="chip">环境审查</span><span class="chip">法庭听证</span><span class="chip">私人承包商</span><span class="chip">司法监督</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。美国科罗拉多州联邦法院于美山地时间12月29日举行听证（北京时间12月30日凌晨至上午），移民与海关执法局代理助理外勤主管莫妮克·法布尔宣誓作证，承认在联邦法官12月2日颁布初步禁令后，哈德逊市拟建移民拘留中心的屋顶、电气与管道工程仍持续数日。该设施由联邦政府与私人监狱承包商GEO集团合作推进，科罗拉多州政府于9月提起诉讼，指控项目未完成环境审查。法布尔称自己读过禁令却不清楚其具体禁止范围，也未向主管汇报施工情况；执法局直到12月9日晚才向承包商下达停工令。法布尔还作证称，法官要求举行听证后的次日，现场仍有起重机为多单元热水器安装马达；承包商建设副总裁罗恩·墨萨则称从新闻报道才得知禁令，并辩称封堵开口等作业是为保护纳税人出资购买的模块化单元免受冬季天气损坏。法官表示将于本周内作出裁定。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。雅虎转载科罗拉多九频道（9NEWS）报道于12月30日02时20分UTC发布，对应北京时间10时20分；联邦听证于美山地时间12月29日举行。案件背景为科罗拉多州政府9月提起诉讼要求阻止该项目，地区法官S·卡托·克鲁斯12月2日签发初步禁令，禁止施工、改造与运营直至环境审查完成。法布尔在听证中承认，12月2日至7日间仍进行改造、电气、管道及屋顶作业，执法局办公区作业在12月9日晚下达停工令后停止，但屋顶、电气与管道作业仍在继续；她还表示，在法官要求举行听证后次日，现场仍有起重机为多单元热水器安装马达。墨萨作证称自己从新闻报道才得知禁令，12月9日晚约22时才收到停工令，并称12月2日现场有约四十至六十名工人，听证当日仍有十四人；他辩称封堵建筑开口等作业系按执法局指示进行，为保护模块化单元免受冬季天气损坏。州政府律师莎拉·韦斯就其对禁令的理解及两份命令的优先级进行质询，法官表示将在本周内发布命令。此案折射出行政部门在移民拘留设施扩张中与州政府、司法审查之间的持续张力，其裁定可能影响同类设施的环境合规与施工节奏。</p></details>
+  <div class="meta">
+    <span>来源：<b>Yahoo News / 9NEWS</b></span>
+    <span>推荐理由：司法听证与官方宣誓证词为核心事实，事件与报道双落窗，涉及移民拘留扩张与司法制衡，信息密度高。</span>
+    <a href="https://www.yahoo.com/news/us/articles/ice-official-confirms-under-oath-022044772.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.ibtimes.co.uk/pablo-lyle-ice-custody-after-florida-prison-sentence-1841826" target="_blank" rel="noopener">墨西哥演员出狱后遭移民羁押</a></h4>
+  </div>
+  <div class="title-en">Mexican Actor Pablo Lyle&#x27;s Future Uncertain After Prison Release as ICE Takes Him Into Custody</div>
+  <div class="chips"><span class="chip">移民与海关执法局</span><span class="chip">克罗姆处理中心</span><span class="chip">签证逾期</span><span class="chip">移民拘留令</span><span class="chip">遣返程序</span><span class="chip">佛州监狱</span><span class="chip">公众人物</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。墨西哥演员巴勃罗·莱尔服完佛罗里达州过失杀人罪刑期于12月29日出狱后，随即被移民与海关执法局接管，羁押于迈阿密附近的克罗姆处理中心。其佛州监狱档案中2023年登记的移民拘留请求与此次移交相关，其入境所持旅游签证早已过期；拘留请求本身并非最终遣返令。报道指出，当局尚未公开确认最终遣返令或遣返墨西哥的时间，其能否留在美国仍无定论；他另需继续履行刑满后八年的缓刑义务。此案凸显刑事司法与联邦移民执法属于两套独立程序：州级刑罚执行完毕仅结束刑事处罚，并不自动消除逾期滞留与遣返风险。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。国际商业时报英国版于2026年12月30日9时07分GMT发布报道，对应北京时间17时07分；事件本体为12月29日当事人离开佛罗里达州监狱后被移交给联邦移民执法部门，美东时间12月29日对应北京时间12月30日凌晨，故事件与报道均落窗。根据报道，现年40岁的巴勃罗·莱尔因2019年路怒冲突中致63岁古巴男子胡安·里卡多·埃尔南德斯死亡，于2022年10月被判过失杀人，2023年2月被判五年监禁并附加八年缓刑；他于12月29日提前出狱，同日被移民与海关执法局带往迈阿密附近的克罗姆处理中心。据特莱蒙多51台报道，其入境所持旅游签证已经过期；佛州监狱档案中2023年登记的移民拘留请求与此次移交相关，但拘留请求本身仅为通知与移交安排，并非最终遣返决定。报道指出，当局尚未公开确认其是否已有最终遣返令，也未公布可能遣返墨西哥的时间；出狱同日其社区监管开始，八年缓刑义务不因移民羁押而终止。文章强调刑事司法与移民执法两套程序的衔接：州级刑罚执行完毕仅结束刑事处罚，并不自动消除联邦层面的逾期滞留与遣返风险。报道未引用执法局发言人对个案的正式评论，也未给出移民法庭听审日期，相关后续仍属待确认事项。</p></details>
+  <div class="meta">
+    <span>来源：<b>International Business Times UK</b></span>
+    <span>推荐理由：个案时间链清晰且双落窗，反映刑事释放与移民羁押衔接，但属单一执法案例，政策外溢有限。</span>
+    <a href="https://www.ibtimes.co.uk/pablo-lyle-ice-custody-after-florida-prison-sentence-1841826" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.yahoo.com/news/us/articles/ice-arrests-11-east-san-011415660.html" target="_blank" rel="noopener">东圣何塞六小时逮捕十一名移民</a></h4>
+  </div>
+  <div class="title-en">ICE arrests 11 in East San Jose Tuesday</div>
+  <div class="chips"><span class="chip">移民与海关执法局</span><span class="chip">东圣何塞</span><span class="chip">交通拦停</span><span class="chip">车牌扫描</span><span class="chip">快速响应网络</span><span class="chip">庇护城市</span><span class="chip">地方抗议</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。美国加利福尼亚州东圣何塞周二上午至下午发生密集移民执法行动，圣克拉拉县快速响应网络记录到十一起经确认的逮捕，多数发生在同一片区的独立交通拦停中。该组织称执法人员疑似扫描车牌并在移民数据库中核查车主姓名。圣何塞市长马特·马汉与市议会发表联合声明，谴责执法行动并要求立即告知被拘留者理由与羁押地点。执法局发言人向当地电视台表示，其任务是执行移民法律以维护国家安全、公共安全与经济实力，合法在美且无其他违法行为的非公民无需担忧。快速响应网络已为受影响家庭提供免费紧急法律支持。按美西太平洋时间换算，十一起逮捕记录自北京时间12月29日23时至12月30日5时陆续发生，其中前两起略早于窗口起点，其余九起及市长与执法局表态均落在窗口内，属窗内持续推进并有明确新进展的执法行动。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。雅虎新闻转载KRON4报道，发布时间为2026年12月30日01时14分UTC，对应北京时间9时14分。行动发生在美西时间12月29日周二，圣克拉拉县快速响应网络公布的十一起确认逮捕时间从上午7时持续到下午1时，地点包括斯托里路沿线多个商场与超市停车场、阿尔姆洛克大道与杰克逊大道路口、南金路与迈阿密大道路口等，其中同一路口出现两次记录。按太平洋时间UTC-8换算，上述时段对应北京时间12月29日23时至12月30日5时，7时与7时15分两起记录略早于窗口起点，7时30分起其余九起逮捕以及市长声明与执法局回应均落入窗口，行动在窗内持续产生明确新进展。快速响应网络指出，这些是同一区域内彼此独立的拦车事件，并认为执法人员似乎在扫描车牌、比对移民数据库以锁定无证移民名下车辆。圣何塞市长马特·马汉与市议会联合声明称，圣诞后第四天发生此类逮捕令家庭分离，要求执法局停止在社区开展此类行动并立即披露拘留理由与羁押地点；市政府还表示，移民群体担忧驾车上班与送子女上学的安全。执法局发言人回应称，执法目标取决于是否非法居留，合法在美且未触犯其他法律的非公民无需恐惧，并强调机构致力于推进史上最大规模遣返行动。该组织表示正向受影响家庭提供免费紧急法律援助。事件显示车牌识别与交通拦停正成为内陆城市移民执法的重要方式，也加剧了地方政府与联邦执法之间的摩擦。</p></details>
+  <div class="meta">
+    <span>来源：<b>Yahoo News / KRON4</b></span>
+    <span>推荐理由：执法细节与时间点有民间记录与官方回应双向印证，双落窗，但事件起点接近窗口边界，故评级略降。</span>
+    <a href="https://www.yahoo.com/news/us/articles/ice-arrests-11-east-san-011415660.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees" target="_blank" rel="noopener">印第安纳移民拘留所被控医疗忽视</a></h4>
+  </div>
+  <div class="title-en">&#x27;They treat us like animals&#x27;: ICE detainees accuse &#x27;Speedway Slammer&#x27; prison of abuse</div>
+  <div class="chips"><span class="chip">移民与海关执法局</span><span class="chip">迈阿密惩教所</span><span class="chip">医疗忽视</span><span class="chip">单独关押</span><span class="chip">集体诉讼</span><span class="chip">国土安全部</span><span class="chip">羁押条件</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。卫报12月30日11时（格林尼治时间，北京时间当日19时）刊发调查：移民与民权律师请求联邦法官立即介入，要求改善印第安纳州邦克希尔迈阿密惩教所的医疗照护与单独关押做法。该惩教所由印第安纳州运营，自2025年10月起划出区域供移民与海关执法局羁押，最多容纳一千人，国土安全部以邻近印第安纳波利斯赛车场称其为「赛道监狱」。诉讼卷宗含数百页法庭文件与近四十份声明，五名被羁押男子向卫报陈述医疗延误、长期单独关押与看守虐待；柬埔寨籍洛思·西姆与越南籍裴文俊先后死亡，裴文俊4月1日倒地后多名声明人称医护逾十分钟才到场且准备不足。医疗承包商为森图里昂健康公司，印第安纳州十月同意追加三百五十万美元增聘医护；执法局合同显示每人每日付费二百九十一点二四美元，约为州刑事犯每日七十五美元的四倍。国土安全部称恶劣条件指控「完全不实」，并称报道所引除一名印度籍人士外其余人均有犯罪前科。联邦与州政府预计明年一月答辩。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。卫报12月30日（北京时间当日19时，最后更新时间为格林尼治时间13时50分）刊发调查。印第安纳州邦克希尔迈阿密惩教所由州政府运营，自2025年10月起划出区域供移民与海关执法局羁押，容量最多一千人，其余区域关押州刑事犯；国土安全部以邻近印第安纳波利斯赛车场将其称作「赛道监狱」。十月下旬移民与民权团体在印第安纳北区联邦地区法院起诉国土安全部、执法局与州政府，请求集体诉讼并宣告条件违宪；律师现进一步请求法官立即介入改善医疗与单独关押。报道依据数百页法庭文件、近四十份声明及对五名被羁押男子的采访：柬埔寨籍洛思·西姆与越南籍裴文俊先后死亡，其中裴文俊4月1日倒地后，多名声明人称两名护士逾十分钟才到场且准备不足；另有伊拉克籍被羁押者10月12日疑似自杀未遂，国土安全部称其两天后获释。前护士艾米莉·布兰特在声明中称基本医疗需求未获满足；医疗承包商为森图里昂健康公司，印第安纳州十月同意追加三百五十万美元增聘医护。执法局合同显示每人每日付费二百九十一点二四美元，约为州刑事犯每日七十五美元的四倍。国土安全部回应称恶劣条件指控「完全不实」，被羁押者获三餐、饮水与医疗，并称报道中除一名印度籍人士外其余被引用者均有犯罪前科。联邦与州政府预计明年一月答辩。</p></details>
+  <div class="meta">
+    <span>来源：<b>The Guardian</b></span>
+    <span>推荐理由：权威媒体基于数百页法庭文件与多方采访，官方同日回应，涉及移民拘留扩张、州联邦合作与羁押问责，信息密度与公共价值高。</span>
+    <a href="https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.latintimes.com/utah-immigration-court-asylum-approval-rate-falls-603670" target="_blank" rel="noopener">犹他移民法庭庇护获批率降至百分之五</a></h4>
+  </div>
+  <div class="title-en">Utah Immigration Court Asylum Approval Rate Drops to 5% Through November 2026</div>
+  <div class="chips"><span class="chip">犹他移民法庭</span><span class="chip">庇护获批率</span><span class="chip">放弃申请</span><span class="chip">法官差异</span><span class="chip">移动路径</span><span class="chip">十日举证期</span><span class="chip">庇护程序</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。拉丁时报12月30日9时12分（美东时间，北京时间当日22时12分）报道，援引犹他公共广播同日披露的非营利组织「移动路径」法庭统计：2026年一月至十一月犹他移民法庭庇护获批率约百分之五，低于2025年的百分之十五与2024年的百分之四十九，仍高于同期全国百分之二。下滑主要源于申请按「放弃」结案增多，而非驳回比例上升；国会研究处统计2025年10月至2026年6月全美防御性庇护案有九万二千零八十一件被认定放弃，占近百分之三十七。移民审理执行办公室11月23日备忘录设定十日举证期限，已遭美国移民律师协会等起诉。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。拉丁时报12月30日9时12分（美东时间，北京时间当日22时12分）报道，援引犹他公共广播同日披露的非营利组织「移动路径」法庭统计。据该组数据，犹他移民法庭2026年一月至十一月庇护获批率约百分之五，低于2025年的百分之十五和2024年的百分之四十九，仍高于同期全国百分之二。下滑主要因缺席听审或未缴年度庇护费而被按放弃结案增多；国会研究处统计，2025年10月至2026年6月防御性庇护案共九万二千零八十一件被认定放弃，占近百分之三十七，为最常见结案结果。法官差异突出：2026年9月上任的洛伦·克拉夫特尚未批准任何庇护申请，同事获批率在百分之三至百分之十一之间；该庭现有七名法官，较特朗普2025年就任时多两名。委内瑞拉申请人在盐湖城法庭获批率由一月至八月的百分之十降至九月至十一月的百分之五；移民上诉委员会9月4日裁定马杜罗下台构成国情变化，律师娜塔莉亚·斯帕诺斯认为部分法官据此推定风险消失，但裁决仍要求逐案评估。移民审理执行办公室11月23日备忘录要求被羁押案件当事人通常在排期令后十日内答复指控，若指控成立再有十日提交庇护申请；美国移民律师协会等已起诉要求停止。全国层面，TRAC分析显示2026年6月仅七百七十一人获庇护，占裁决百分之五点五。</p></details>
+  <div class="meta">
+    <span>来源：<b>Latin Times</b></span>
+    <span>推荐理由：以当日公开的非营利组织法庭数据与政策备忘录为核心，时间链清楚，反映移民司法裁决收紧，但主要为数据统计复盘，现场执法新进展有限。</span>
+    <a href="https://www.latintimes.com/utah-immigration-court-asylum-approval-rate-falls-603670" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-usa-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://www.yahoo.com/news/us/articles/san-diego-sector-border-patrol-013120193.html" target="_blank" rel="noopener">圣迭戈边境巡逻调整资源强化公路查缉</a></h4>
+  </div>
+  <div class="title-en">San Diego Sector Border Patrol highlights major drug busts as 2026 ends</div>
+  <div class="chips"><span class="chip">边境巡逻</span><span class="chip">圣迭戈分区</span><span class="chip">圣克莱门特检查站</span><span class="chip">资源调配</span><span class="chip">缉毒查获</span><span class="chip">可卡因</span><span class="chip">甲基苯丙胺</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。雅虎新闻12月30日1时31分（世界协调时，北京时间当日9时31分）转载福克斯五台与KUSI报道，边境巡逻圣迭戈分区官员年末通报查缉成果与资源调配。该分区称，10月在圣克莱门特检查站查获逾一千四百磅可卡因，估值近一千万美元，两名司机被捕后移交缉毒局面临联邦起诉。公共事务官埃里克·科尔特斯表示，因边境非法越境降至数十年来最低，巡逻部门得以把资源从边界线调往公路检查站并保持站点开放；本财年迄今已查获约一千六百磅甲基苯丙胺，有望超过上一财年全年。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。雅虎新闻12月30日1时31分（世界协调时，北京时间当日9时31分）转载福克斯五台与KUSI报道，边境巡逻圣迭戈分区在年末通报查缉与部署情况。报道指出，日历年末恰逢边境巡逻新财年开端，圣迭戈县公路沿线出现多起大宗毒品查获，其中10月在圣克莱门特检查站缴获逾一千四百磅可卡因，估值近一千万美元，两名被捕司机已由缉毒局接管并面临联邦起诉；分区方面预计该检查站将创下毒品查获纪录。公共事务官埃里克·科尔特斯说，由于边境非法入境已降至数十年来最低水平，巡逻部门得以把人力从边界线调至内陆检查站，并使这些站点保持开放，而此前因边境压力无法做到。上一财年甲基苯丙胺是圣迭戈分区查获最多的毒品，本财年迄今已查获约一千六百磅，若趋势延续将超过2025财年全年总量。对于走私手法，科尔特斯称「卡特尔不在乎用人员还是车辆走私，只在乎利润」，并强调截获毒品即保护社区。该通报显示，美墨边境非法越境压力下降后，边境巡逻的执法重心正明显向内陆固定检查站与毒品拦截倾斜。</p></details>
+  <div class="meta">
+    <span>来源：<b>Yahoo News / FOX 5 San Diego &amp; KUSI</b></span>
+    <span>推荐理由：分区官员年末通报与具体查获数字明确，体现边境执法资源从边界向内陆检查站转移，但主体为年度成果盘点，政策变动幅度有限。</span>
+    <a href="https://www.yahoo.com/news/us/articles/san-diego-sector-border-patrol-013120193.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-usa" class="collapse-btn" data-collapse="sec-usa">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-eu">
+  <summary>
+    <span class="sec-title">🇪🇺 欧盟移民与边境管理</span>
+    <span class="sec-desc">欧盟委员会/Frontex/EUAA 动态、移民与庇护公约执行、申根区管控、成员国政策</span>
+    <span class="sec-count">5 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-eu-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk" target="_blank" rel="noopener">法国设新警队拦截偷渡接送船</a></h4>
+  </div>
+  <div class="title-en">New police unit set up in Normandy to intercept people-smuggling &#x27;taxi boats&#x27;</div>
+  <div class="chips"><span class="chip">法国警察</span><span class="chip">诺曼底</span><span class="chip">出租车船</span><span class="chip">英吉利海峡</span><span class="chip">英法移民协议</span><span class="chip">人口走私</span><span class="chip">海上拦截</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。英国内政部12月30日披露，法国将在西北部诺曼底组建专门海上警察单位，拦截偷渡团伙使用的「出租车船」，阻止其在更西段海岸接驳移民后横渡英吉利海峡。英方称，加来与敦刻尔克一带严打后，走私网络有向西转移迹象，今年早些时候已有从诺曼底出发的船只抵达汉普郡朴茨茅夫与戈斯波特并引发抗议。新单位将动用自春季起使用的专门技术，在船只过度拥挤前安全介入使其失能，兵力规模与具体拦截方式未披露。经费来自英法按结果付费协议，该三年协议总额约六亿六千二百万英镑。前一日公布的数据显示，截至12月28日，2026年经小船抵达英国人数为二万五千六百三十六人，较2025年同期四万一千四百七十二人降约三成八，为六年最低。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。卫报于2026年12月30日10时58分GMT发布，对应北京时间18时58分；英国内政部于同日公布新警队设立消息，事件与报道双落窗。根据英国内政部说法，新警队驻扎诺曼底，重点针对所谓「出租车船」：走私者仅派一名驾驶员驾驶小艇沿岸航行，到预先指定的偏僻海滩后由移民涉水登船，借此规避警方监视。近年绝大多数横渡从加来、敦刻尔克附近启航，那里海峡最窄；但随着执法压力加大，官方担忧团伙向西转移，尽管航程可达约一百六十公里。今年早些时候从诺曼底出发的船只被送往朴茨茅夫与戈斯波特，触发当地抗议。内政部发言人称，新单位将使用自春季以来已成功部署的专门技术，在船只变得危险拥挤前安全介入、使船只失能，但拒绝透露警力人数及海上拦截的具体手段。该计划通过英法按结果付费协议筹资，并将在春至夏的渡海高峰季增派法国警员至西部海滩。英方于今年四月与法国签署三年约六亿六千二百万英镑协议，内容包括在海滩部署防暴警察阻止移民登船。前一日公布的数据显示，截至12月28日，2026年乘小船抵达英国者为二万五千六百三十六人，低于2025年的四万一千四百七十二人，降幅约三成八，创六年新低；英国内政大臣马哈茂德称这是政府恢复边境控制的结果，同时表示2027年仍需继续行动。数据亦显示，即便在风浪条件适宜的日子，今年平均抵达人数亦为2021年以来最低，说明执法与欧洲整体入境下降共同发挥作用。该举措对欧盟外部边界与申根区北部海峡通道的管控协作具有直接意义。</p></details>
+  <div class="meta">
+    <span>来源：<b>The Guardian</b></span>
+    <span>推荐理由：官方同日宣布、权威媒体报道，事件与报道严格双落窗，涉及欧盟成员国海上边境执法与跨国资金机制，时效与重要性俱高。</span>
+    <a href="https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-eu-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.democrata.es/en/politics/balearic-islands-adds-two-resources-against-transfers-of-minors-from-melilla-and-raises-the-total-to-nine" target="_blank" rel="noopener">巴利阿里反对梅利利亚未成年人转入</a></h4>
+  </div>
+  <div class="title-en">Balearic Islands adds two resources against transfers of minors from Melilla and raises the total to nine</div>
+  <div class="chips"><span class="chip">巴利阿里群岛</span><span class="chip">梅利利亚</span><span class="chip">无人陪伴未成年人</span><span class="chip">行政诉讼</span><span class="chip">地域公平</span><span class="chip">接待容量</span><span class="chip">西班牙移民法</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。西班牙巴利阿里群岛自治区治理委员会周三批准自治区检察长办公室就两项来自梅利利亚的无人陪伴未成年移民转移决定提起行政诉讼，累计诉讼增至九起。自治区政府质疑，梅利利亚政府代表12月9日与10日作出的转移决议案卷缺失当事人个人与家庭状况及脆弱性评估，年龄认定存疑，且未考虑两名未成年人希望转往西班牙其他地区的意愿，也未审查协助返乡与家庭团聚可能。当局还批评分配机制通过算法自动指定巴利阿里，未充分体现国家法律中的地域公平修正因素。根据第556/2026号皇家法令，群岛普通接待容量为四百三十四人，而12月18日实际照管九百一十人，超过额定容量一倍以上。此前八起诉讼中六起涉及加那利群岛、两起涉及梅利利亚。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。西班牙巴利阿里群岛自治区治理委员会于12月30日周三召开会议，授权自治区检察长办公室就梅利利亚政府代表处两项无人陪伴未成年移民转移决议提起新的行政诉讼，政府发言人安东尼·科斯塔在会后记者会上通报，至此该自治区针对此类转移已累计提起九起诉讼，其中六起针对加那利群岛、三起针对梅利利亚。被诉的两项决议分别作出于2026年12月9日与10日，要求将两名无证件未成年人移交巴利阿里群岛，由自治区服务部门承担监护与照管。自治区方面主张，案卷缺乏关于当事人个人与家庭处境、可能脆弱因素的基本信息；两名年轻人没有身份证明文件，登记年龄数据准确性存疑，应在继续程序前澄清年龄，因为名额仅面向未成年人；同时，当事人曾表示希望被转往西班牙其他地区，其意愿未被纳入考量，家庭状况与通过协助返乡实现亲属团聚的可能性亦未审查。诉状还质疑分配由一套使用算法的信息系统自动完成，未充分考虑国家法律规定的地域公平修正因素，尤其未顾及岛屿地区的特殊处境。自治区政府指出，第556/2026号皇家法令为群岛设定的普通接待容量为四百三十四名无人陪伴外国未成年人，而截至12月18日当地保护与监护体系实际服务九百一十人，超过额定容量一倍以上，因此认为容量测算依据不足且无法保障地域公平。此案反映西班牙强制分摊未成年人安置机制在自治区层面遭遇的持续法律阻力。</p></details>
+  <div class="meta">
+    <span>来源：<b>Demócrata</b></span>
+    <span>推荐理由：自治区行政决议与诉讼事实具体、日期明确且双落窗，涉及未成年人保护与安置分担，但页面抓取受限，以搜索正文与摘要为核验依据。</span>
+    <a href="https://www.democrata.es/en/politics/balearic-islands-adds-two-resources-against-transfers-of-minors-from-melilla-and-raises-the-total-to-nine" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-eu-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://en.hespress.com/151966-spain-to-keep-ceuta-migrant-shelters-open-until-february-despite-end-of-emergency-system.html" target="_blank" rel="noopener">休达临时收容点延长运转至二月底</a></h4>
+  </div>
+  <div class="title-en">Spain to keep Ceuta migrant shelters open until February despite end of emergency system</div>
+  <div class="chips"><span class="chip">休达</span><span class="chip">临时收容设施</span><span class="chip">紧急授权</span><span class="chip">无人陪伴未成年人</span><span class="chip">遣返</span><span class="chip">海上屏障</span><span class="chip">地方分摊</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。西班牙政府驻休达代表戴维·德拉恩西纳披露，尽管统一指挥体系将于12月31日终止，休达余下临时移民收容设施仍将依据西班牙包容、社会保障与移民部签发的紧急授权继续运转至2月28日。三处临时收容点已拆除，包括洛马科尔梅纳尔在内的其他设施继续运作，各政府机构自1月1日起恢复常规行政协调。马德里已于12月21日宣布，将于12月31日结束休达国家安全紧急状态并终止今年8月为应对移民危机设立的统一指挥体系，理由是特别措施约百分之八十五的目标已经达成。官方称，统一指挥体系启动以来已有两万余人通过遣返、驱逐及其他行政程序离开休达；截至12月20日仍有三千五百七十二人留在收容体系，其中四百二十名为由国家设施照管的无人陪伴未成年人。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据赫斯普雷斯英文版报道，西班牙政府驻休达代表戴维·德拉恩西纳表示，尽管统一指挥体系将于年底终止，余下临时移民收容设施仍将依据西班牙包容、社会保障与移民部签发的紧急授权继续运转至2月28日。三处临时收容点已拆除，包括洛马科尔梅纳尔在内的其他设施继续运作，各政府机构自1月1日起回归常规行政协调。马德里于12月21日宣布，将在12月31日结束休达国家安全紧急状态，称特别措施约百分之八十五的目标已经达成；该统一指挥体系于今年8月为管理休达移民危机而设立。政府数据显示，统一指挥体系启动以来已有两万余人通过遣返、驱逐及其他行政程序离开休达；危机高峰时收容容量由约五百个床位扩至十二处设施共八千个位置；截至12月20日，仍有三千五百七十二人留在收容体系，其中四百二十名为由国家设施照管的无人陪伴未成年人，休达地方儿童保护体系另照管三千九百八十五人。领土政策大臣安赫尔·维克托·托雷斯呼吁各自治区落实修订后移民法第三十五条，在全国分摊无人陪伴移民儿童。西班牙并推进五百万欧元工程，强化休达与摩洛哥边界塔拉哈尔和本苏段海上屏障，将现有障碍由五十米延至一百五十米，两处过境点各增三百五十米浮动屏障，向海中延伸约半公里；施工预计冬季假期后恢复，因天气与海域条件未定完工日期。紧急指挥虽将落幕，欧盟外部边界的收容与未成年人安置压力仍将延续至明年。</p></details>
+  <div class="meta">
+    <span>来源：<b>Hespress English</b></span>
+    <span>推荐理由：政府代表表态与具体收容期限、滞留人数及工程数据明确，涉及欧盟外部边界危机后续治理，但部分背景数据来自12月21日旧通报。</span>
+    <a href="https://en.hespress.com/151966-spain-to-keep-ceuta-migrant-shelters-open-until-february-despite-end-of-emergency-system.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-eu-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://nlnow.nl/a/beilen-asylum-night-shelter-empty-for-days-a-first-since-august" target="_blank" rel="noopener">荷兰比伦庇护夜宿点连续数日空置</a></h4>
+  </div>
+  <div class="title-en">Beilen asylum night shelter empty for days, a first since August</div>
+  <div class="chips"><span class="chip">荷兰红十字会</span><span class="chip">比伦夜宿点</span><span class="chip">特阿佩尔</span><span class="chip">紧急收容</span><span class="chip">首次庇护申请</span><span class="chip">荷兰中央统计局</span><span class="chip">收容调度</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。荷兰红十字会披露，比伦紧急夜宿点自12月24日起连续数日无人入住，为8月初以来首次；特阿佩尔申请中心人数近日首次自7月以来低于二千上限，暂无启用紧急床位的必要。比伦是10月12日以来荷兰唯一的紧急夜宿点，12月中旬尚有逾一百人过夜。红十字会称当前安静属「例外」情形，但预计入住人数将很快回升。荷兰中央统计局数据显示，11月首次庇护申请为二千三百六十件，低于上年同期的二千四百八十五件。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据荷兰新闻站报道，荷兰红十字会表示，自12月24日起比伦紧急夜宿点已连续数日无人入住，并将此称为「例外」情形；就在12月中旬，仍有超过一百人在该处过夜，上一次连续多日空置还是8月初。庇护申请人仍被安置在特阿佩尔申请中心，但近日该中心人数首次自7月以来低于二千人上限，因此无需启用紧急床位。红十字会提醒平静可能难以持续，预计夜宿点入住人数将很快回升。自10月12日起，比伦是荷兰唯一的紧急夜宿点；此前多点并行，包括兹德沃尔德、罗登、佩克拉与瓦尔弗姆。报道援引荷兰中央统计局数据称，2026年11月全国首次庇护申请为二千三百六十件，略低于2025年11月的二千四百八十五件；2025年12月录得二千五百七十件高点，2026年6月低至一千八百一十件，10月为二千三百七十五件。此次空置反映庇护申请压力阶段性缓解，但也可能随申请量反弹迅速逆转。</p></details>
+  <div class="meta">
+    <span>来源：<b>NLnow</b></span>
+    <span>推荐理由：官方机构披露的收容运行变化具体，可反映欧盟成员国庇护接收压力波动，但属单一设施短期状态，政策外溢与信息量相对有限。</span>
+    <a href="https://nlnow.nl/a/beilen-asylum-night-shelter-empty-for-days-a-first-since-august" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-eu-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.irishtimes.com/world/europe/2026/12/30/they-think-you-are-lying-life-under-europes-new-asylum-rules-on-lesbos" target="_blank" rel="noopener">莱斯博斯岛新庇护规则执行争议加剧</a></h4>
+  </div>
+  <div class="title-en">‘They think you are lying’: Life under Europe’s new asylum rules on Lesbos</div>
+  <div class="chips"><span class="chip">莱斯博斯岛</span><span class="chip">欧盟庇护公约</span><span class="chip">边境筛查</span><span class="chip">事实拘留</span><span class="chip">律师付费</span><span class="chip">自愿返乡</span><span class="chip">瓦斯特里亚收容中心</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。《爱尔兰时报》刊发希腊莱斯博斯岛实地调查，披露欧盟《移民与庇护公约》落地后的筛查延误、事实拘留与律师付费激励等执行争议。爱琴海非政府组织网络指出，登记期限普遍未达标，新抵者常等待数日至数周才启动筛查，期间不得离开营地形成事实拘留，官方口译服务因多种语言译员不足在岛内设施缺席约一年。希腊7月新框架向注册律师每次初步法律指导支付一百六十欧元，若申请人随后申请自愿离境并完成返乡，律师可另获二百五十欧元加增值税；人权团体认为构成劝返激励。希腊当局未回应置评请求。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。《爱尔兰时报》刊发希腊莱斯博斯岛实地调查，采访了去年夏天从喀麦隆经土耳其乘充气艇抵岛的护士克里斯塔。她称曾因工作遭绑架并数次重复接受面试，导致惊恐发作，最终在非政府组织协助下于今年夏天获得庇护身份，但未聘请律师。去年6月生效的欧盟《移民与庇护公约》引入外部边界筛查与加速程序，乐施会欧盟移民协调员尼克·范德斯滕霍芬称实施最初数周「极其混乱」，服务部门不知如何操作、系统失灵，未完成登记者不得离开设施，等同事实拘留。爱琴海非政府组织网络九月报告亦称最初数月尤其混乱，部分人被限制至一个月；在莱斯博斯岛，伙伴机构称登记期限很少兑现，新抵者往往数日至数周才获筛查，官方口译服务因多种语言译员不足缺席约一年，医疗亦堪忧。按照希腊7月新框架，注册律师为申请人提供免费初步法律指导，每次获一百六十欧元标准费用；若申请人随后申请自愿离境并完成返乡，律师可另获二百五十欧元加增值税。希腊政府称此举旨在告知庇护程序与权利，人权人士批评其制造劝返诱因，部分希腊律师公开拒绝该激励。菲尼克斯人道法律援助莱斯沃斯项目负责人艾比·菲尔德指出，公约首次确立全欧盟「安全来源国」共同清单，加剧对同性恋等申请人「不管说什么都被当成撒谎」的处境，且与希腊收紧非法入境与滞留刑责的法律叠加。岛上的瓦斯特里亚新收容中心仍在建设中，远离米蒂利尼且位于极易燃烧的松林中；莱斯沃斯法律中心四月公布二十五家组织联合声明，称其「直接威胁基本人权」，希腊移民与庇护部为此批复五十八万六千欧元火灾探测系统合同，被批评为「被动而非主动」的应对。爱尔兰时报就文中问题向希腊当局求评，未获回应。</p></details>
+  <div class="meta">
+    <span>来源：<b>The Irish Times</b></span>
+    <span>推荐理由：当日实地调查含当事人证词、援助机构数据、收费条款与官方合同等具体事实，涉及欧盟庇护公约落地争议，但部分背景源自九月与四月报告。</span>
+    <a href="https://www.irishtimes.com/world/europe/2026/12/30/they-think-you-are-lying-life-under-europes-new-asylum-rules-on-lesbos" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-eu" class="collapse-btn" data-collapse="sec-eu">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-china_neighbors">
+  <summary>
+    <span class="sec-title">🧭 中国周边国家动态</span>
+    <span class="sec-desc">东南亚、南亚、中亚、东北亚国家移民管理与边境安全要闻</span>
+    <span class="sec-count">6 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-china_neighbors-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.khaosodenglish.com/news/2026/12/30/chinese-suspect-in-billion-baht-fraud-case-arrested-in-chiang-mai" target="_blank" rel="noopener">泰国清迈查获瓦努阿图护照通缉者</a></h4>
+  </div>
+  <div class="title-en">Thai Immigration Arrests Fugitive Holding Vanuatu Passport in Chiang Mai</div>
+  <div class="chips"><span class="chip">泰国清迈</span><span class="chip">移民执法</span><span class="chip">瓦努阿图护照</span><span class="chip">签证延期</span><span class="chip">跨境追逃</span><span class="chip">禁止入境名单</span><span class="chip">非法吸收公众存款</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。泰国清迈移民局30日11时30分在移民办公室办理签证延期时，拘留一名持瓦努阿图护照的女子。泰方核查发现，该女子系中国北京市丰台区公安机关于2018年6月27日以涉嫌非法吸收公众存款、造成逾10亿泰铢损失签发的逮捕令所列嫌疑人；经中国驻泰国使馆通报，她被列入泰国外交部移民关注名单。她承认因逃避逮捕令离境，在缅甸停留三年后取得瓦努阿图国籍并持该护照入境泰国，以泰国尊享卡特权入境签证在泰居留约四年。移民局另查到其中国旧护照的出入境记录及照片，本人予以确认。案件随后移交清迈移民局禁止入境与遣返部门，依1979年移民法继续处理。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据Khaosod English 12月30日17时08分报道，清迈移民局接获线索称一名被中国警方通缉的瓦努阿图护照持有人将到移民办公室办理签证延期，遂于当日11时30分将其拘留问询。该女子此前以泰国尊享卡项目签发的特权入境签证在泰居留约四年。核查显示，中国北京市丰台区公安机关于2018年6月27日就其涉嫌非法吸收公众存款、造成逾10亿泰铢损失发出逮捕令；经中国驻泰国使馆通报，泰国外交部已将其列入移民关注名单。问询中，她承认离境是为逃避逮捕令，在缅甸停留三年后取得瓦努阿图国籍，并持瓦努阿图护照入境泰国。移民局同时查获其中国旧护照的出入境记录与照片，本人确认属实。报道未披露其姓名与年龄，也未提及逾期居留情节。案件随后移交清迈移民局负责禁止入境与遣返的部门，依1979年移民法推进后续程序。泰国移民总局重申，将持续针对受刑事通缉、非法居留及非法就业或经商的外国人执行移民法。</p></details>
+  <div class="meta">
+    <span>来源：<b>Khaosod English</b></span>
+    <span>推荐理由：事件与报道同日落窗（12-30 17:08），来源为泰国主流英文媒体并援引移民局通报，涉及签证核验与跨境执法协作；未附泰方官方通报原文链接，故不评满分。</span>
+    <a href="https://www.khaosodenglish.com/news/2026/12/30/chinese-suspect-in-billion-baht-fraud-case-arrested-in-chiang-mai" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://thai.news/news/thailand/thailand-clears-3162-explosive-devices-cambodian-border-2026" target="_blank" rel="noopener">泰柬边境年度清除爆炸物三千余件</a></h4>
+  </div>
+  <div class="title-en">Thailand Clears 3,162 Explosive Devices Along Cambodian Border in 2026</div>
+  <div class="chips"><span class="chip">泰柬边境</span><span class="chip">人道排雷</span><span class="chip">杀伤人员地雷</span><span class="chip">边境居民</span><span class="chip">停火联合声明</span><span class="chip">未爆弹药</span><span class="chip">安全返乡</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。THAI.NEWS 12月30日援引泰国扫雷行动中心（TMAC）年度作业统计报道，2026年泰方在泰柬边境六府清除爆炸物3162件，其中杀伤人员地雷2907件、未爆弹药251件、反车辆地雷4件。清障范围涵盖素林、武里南、四色菊、乌汶、沙缴和达叻六府，背景为2025年两轮边境武装冲突及同年12月27日总边界委员会停火联合声明中的人道排雷与流离失所平民安全返乡承诺。中心表示，作业旨在消除威胁边境居民生命安全的爆炸遗留物，恢复安全土地使用与正常生活，相关排查与销毁工作已延续至2026年10月1日开始的2027财年。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。泰国扫雷行动中心（TMAC）12月30日发布2026年边境排雷年度统计，THAI.NEWS同日汇总报道，并注明原始数据源自The Nation Thailand与Khaosod English当日报道。全年在泰柬边界的素林、武里南、四色菊、乌汶、沙缴、达叻六府共检出并销毁爆炸物3162件，其中杀伤人员地雷2907件，占91.9%；未爆弹药251件，占7.9%；反车辆地雷4件，占约0.1%。排雷行动发生在2025年两轮边境武装冲突之后；2025年12月27日泰柬总边界委员会停火联合声明重申人道排雷与流离失所平民安全返乡承诺，并同意通过联合工作组加快清雷。中心说明，清障旨在消除继续威胁边境社区平民与军警生命的爆炸遗留物、保护生命财产、恢复受影响土地的安全可及性，使当地社区恢复正常生活；探测、起获与销毁任务已进入自2026年10月1日开始的2027财年。通报未列明清除面积、作业次数、各府分布及2026年雷伤伤亡统计，也未披露双边联合工作组的最新进展。对边境安全态势而言，排雷进度关系边境社区安全与流离人员返乡条件的评估。</p></details>
+  <div class="meta">
+    <span>来源：<b>THAI.NEWS（援引泰国扫雷行动中心及The Nation Thailand、Khaosod English当日报道）</b></span>
+    <span>推荐理由：12-30 TMAC年度数据发布与报道同日落窗，3162件及各分类数据经两家泰国媒体同源报道核对无误，关系边境社区安全与流离人员返乡条件；但属年终汇总排雷统计而非移民或口岸管控突发动态，且为二手汇总、未附TMAC原始公告，故评为3分。</span>
+    <a href="https://thai.news/news/thailand/thailand-clears-3162-explosive-devices-cambodian-border-2026" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://news.qq.com/rain/a/20261230A0G22W00" target="_blank" rel="noopener">越南解除二十五万起欠税出境限制</a></h4>
+  </div>
+  <div class="title-en">Vietnam Lifts Exit Bans on Over 250,000 Tax-Debt Cases via Data Linkage</div>
+  <div class="chips"><span class="chip">越南</span><span class="chip">出入境管理</span><span class="chip">欠税出境限制</span><span class="chip">数据互联</span><span class="chip">第51号决议</span><span class="chip">税务部门</span><span class="chip">公民流动</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。越南公安部出入境管理局12月30日在出入境与航空安全行政手续现场对话中通报，随着税务部门与出入境管理系统数据互联，自政府第51号决议12月25日生效以来，已解除逾25万起欠税人员出境暂缓案件，目前仍有逾9万起处于暂缓状态。符合条件者由税务部门审核解禁后，数据自动同步至出入境系统，不必再完全依赖跨部门人工传递与重复核对。决议对不在登记地址经营且欠税本金低于规定门槛的个体户、企业合作社，以及拟永久定居海外或已定居海外的越南公民，阶段性暂缓适用出境限制，政策适用至2028年6月30日。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。12月30日上午，越南公安部出入境管理局举行出入境管理和航空安全行政手续现场对话，副局长阮伯俊少将介绍，该局已与税务部门建立长期协调机制并实现相关系统互联。流程为税务部门依据新政策审核纳税人、解除符合条件的出境暂缓措施并更新数据，出入境管理系统随即自动同步解除对应限制，不再完全依赖跨部门人工传递与重复核对。截至12月30日，已有超过25万起案件完成解禁，仍有超过9万起案件维持暂缓出境。政策依据为越南政府12月25日签署并生效的第51/2026/NQ-CP号决议，其第六条针对特定纳税人暂缓适用出境限制至2028年6月30日：不在登记地址经营、欠税本金低于5000万越南盾的个体经营者；不在登记地址经营、欠税本金低于5亿越南盾的企业与合作社；以及准备永久定居海外或已在海外定居、欠税本金低于5000万越南盾的越南公民。有关金额仅指税款本金，不含滞纳金与罚款。决议另对已在海外定居但仍未清缴税务义务者设置180天特别安排，但已被主管机关认定逃税或税务欺诈者不适用。此次调整并非全面取消欠税出境限制，而是以部门数据联动提高合规人员流动效率，同时保留对高风险欠税情形的管控。</p></details>
+  <div class="meta">
+    <span>来源：<b>腾讯新闻（VietLook越南观察）</b></span>
+    <span>推荐理由：事件与报道同日落窗，含具体发布场合、官员与决议条款；来源为中文二手转述越南公安出入境管理局通报，未能取得越南官方原文链接。</span>
+    <a href="https://news.qq.com/rain/a/20261230A0G22W00" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.akchabar.kg/en/news/v-talasskoj-oblasti-otkrili-novuyu-pogranichnuyu-zastavu-eqkwbtbajbcgrnye" target="_blank" rel="noopener">吉尔吉斯斯坦启用科克赛边防哨所</a></h4>
+  </div>
+  <div class="title-en">Kyrgyzstan Commissions New Kok-Sai Border Outpost in Talas Region</div>
+  <div class="chips"><span class="chip">吉尔吉斯斯坦</span><span class="chip">边防哨所</span><span class="chip">塔拉斯州</span><span class="chip">吉哈边界</span><span class="chip">吉乌边界</span><span class="chip">边境基础设施</span><span class="chip">警犬巡逻</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。吉尔吉斯斯坦国家边防局12月30日在塔拉斯州艾特马托夫区启用新建的科克赛边防哨所，负责同时守护吉哈、吉乌两段国界。该设施于2025年7月至2026年12月以共和国预算建成，配有营房、食堂、体育馆、小型足球场、浴洗与洗衣综合楼及后勤用房，并设警犬舍与马厩，支持警犬与骑马巡逻。吉方称，该哨所是边境基础设施现代化计划的一部分，2026年边防局所属36处设施开展新建或大修，其中11处建成或翻修投用，2027年计划再完成25处。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据Akchabar 12月30日16时04分报道，新建科克赛边防哨所于12月30日在塔拉斯州艾特马托夫区正式启用，承担吉尔吉斯斯坦与哈萨克斯坦、吉尔吉斯斯坦与乌兹别克斯坦两段国界的守卫任务。综合体于2025年7月动工、2026年12月竣工，资金来自共和国预算，按遂行作战执勤与人员驻住标准配置工程管线，建有营房、食堂、体育馆、小型足球场、浴洗与洗衣综合楼、后勤用房，以及供军官、准尉及家属使用的宿舍和儿童游乐场。为支撑边防执勤，场内另设警犬舍及带饲料库的马厩，可部署警犬与骑马巡逻。该哨所启用属于吉国边境基础设施现代化计划：2026年边防局所属36处设施开展新建或大修，其中11处建成或翻修投用；2027年计划再完成25处新建或大修。吉方表示，边境基础设施建设旨在提升国界管控效能并改善军人及家属执勤生活条件。</p></details>
+  <div class="meta">
+    <span>来源：<b>Akchabar（援引吉尔吉斯斯坦国家边防局）</b></span>
+    <span>推荐理由：哨所启用事件与报道均明确落在12-30，Akchabar全文载明建造周期、预算来源与设施明细，属边境管控能力建设动态；非突发执法事件，故不评满分。</span>
+    <a href="https://www.akchabar.kg/en/news/v-talasskoj-oblasti-otkrili-novuyu-pogranichnuyu-zastavu-eqkwbtbajbcgrnye" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=285024" target="_blank" rel="noopener">韩国下调明年外籍劳工引进配额</a></h4>
+  </div>
+  <div class="title-en">South Korea to Bring In 192,000 Foreign Workers in 2027</div>
+  <div class="chips"><span class="chip">韩国</span><span class="chip">E-9雇佣许可制</span><span class="chip">外籍劳工配额</span><span class="chip">2027年引进计划</span><span class="chip">采石业试点</span><span class="chip">就业影响评估</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。据Business Korea 12月30日20时43分报道，韩国政府审定2027年非专业外籍劳工总引进规模约19.2万人，其中雇佣许可制E-9配额由2026年的8万人下调5000人至7.5万人。E-9按行业分配7万人（制造业5万、农畜业1万、渔业7000，另含建筑业与服务业名额）并设5000人弹性调配额度，若2027年出现突发需求激增将考虑追加；季节工E-8为117064人，与2026年的117113人基本持平；船员就业E-10维持23300人。2026年E-9实际签发5.5万份，低于当年配额。雇佣劳动部将于2027年分析外籍用工对本国就业的影响，研究分阶段下调企业现场外籍用工比例上限，并计划自2027年第三轮雇佣许可申请起在石材采掘业试点引入E-9。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据Business Korea 12月30日20时43分报道，韩国政府公布2027年外国人力引进与运营计划，将明年非专业外籍劳工总引进规模定为约19.2万人。雇佣许可制E-9配额定为7.5万人，较2026年的8万人减少5000人，降幅约6.3%。其中7万人按行业分配，制造业5万、农业和畜牧业1万、渔业7000，另设5000人弹性额度调剂各行业余缺；若2027年出现意外需求激增导致配额不足，政府将考虑追加引进。季节性劳工E-8定为117064人，与2026年的117113人接近；海员就业E-10维持23300人。政府公布2026年实际签发E-9就业许可5.5万份，低于当年配额。制度调整方面，雇佣劳动部将分析2027年外籍雇工对本国就业的影响，并根据现场使用情况研究分阶段缩减企业层面外籍工人聘用上限，计划在2027年上半年提交外籍劳动力政策委员会敲定；采石业将自2027年第三轮就业许可申请起试点引入E-9，适用对象为持有土石采掘许可的非金属矿产采掘企业中的采石作业，并在指定派遣国与职业培训机构后实施。该配额收紧与本土就业保护之间的平衡，将成为韩国明年外籍劳工治理的主要议题。</p></details>
+  <div class="meta">
+    <span>来源：<b>Business Korea</b></span>
+    <span>推荐理由：韩国政府正式审定2027年外籍劳工引进计划，涉及用工配额收缩与采石业试点，对区域劳务流动具有直接指标意义；一手韩媒报道发布时间明确。</span>
+    <a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=285024" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-china_neighbors-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.koreaherald.com/article/10984632" target="_blank" rel="noopener">韩国整合出入境政务平台强化安保</a></h4>
+  </div>
+  <div class="title-en">Justice Ministry to overhaul immigration websites after data breach</div>
+  <div class="chips"><span class="chip">韩国</span><span class="chip">出入境政务平台</span><span class="chip">个人信息泄露</span><span class="chip">HiKorea</span><span class="chip">签证门户</span><span class="chip">网络安全</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。韩国法务部12月30日宣布，将把韩国签证门户、HiKorea外国人居留服务网站与社会统合信息网整合为单一出入境行政平台，作为对近期网络攻击致近40万条个人信息泄露的整改。该三年项目自2027年启动，总投入320亿韩元，其中2027年安排144亿韩元，新平台在设计阶段即把个人信息保护与网络安全置于首位，覆盖申请提交至结果确认全流程。法务部已暂时限制非注册用户访问部分在线信息并加强网络攻击监测，待强化身份核验等安全措施到位后恢复相关服务，同时已通知受影响者并配合个人信息保护委员会与警方调查。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据韩国先驱报（The Korea Herald）12月30日报道，韩国法务部当日表示，在出入境行政网站遭网络攻击、近40万条个人信息疑似泄露后，将对在线出入境服务进行全面改版。自2027年起，法务部把韩国签证门户、HiKorea外国人居留服务网站与社会统合信息网合并为统一平台，三年项目总投入320亿韩元，其中2027年预算144亿韩元。新平台强调从设计阶段起把数据保护与安全置于首位，使外国人在提交申请、补正材料到查询处理结果的全流程处于统一安全管理之下，减少多站点并行带来的暴露面。在紧急处置方面，法务部已暂时屏蔽非注册用户查询部分在线信息，并加强对网络威胁的监测；待完成强化本人身份核验等安全措施后，暂停的服务将恢复。法务部称已逐一通知受影响者，并配合个人信息保护委员会及警方调查。对在韩外籍劳工、留学生与签证申请人而言，后续签证与居留办理入口将逐步收敛，短期内部分在线查询受限，需留意官方公告并防范冒充出入境部门的钓鱼信息。</p></details>
+  <div class="meta">
+    <span>来源：<b>The Korea Herald</b></span>
+    <span>推荐理由：涉及近40万条外国人个人信息疑似泄露后的出入境系统实质性整改，直接关系在韩外籍人员签证与居留办理；韩媒当日报道。</span>
+    <a href="https://www.koreaherald.com/article/10984632" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-china_neighbors" class="collapse-btn" data-collapse="sec-china_neighbors">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-global_south">
+  <summary>
+    <span class="sec-title">🌏 全球南方国家动态</span>
+    <span class="sec-desc">拉美、非洲、中东等地区移民治理与边境管理动态</span>
+    <span class="sec-count">6 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-global_south-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border" target="_blank" rel="noopener">尼日利亚边境社区因难民抵境分化</a></h4>
+  </div>
+  <div class="title-en">Mahamid Arabs Fleeing Niger Raise Tensions Along Nigeria Border</div>
+  <div class="chips"><span class="chip">尼日尔</span><span class="chip">尼日利亚</span><span class="chip">马哈米德阿拉伯人</span><span class="chip">边境口岸关闭</span><span class="chip">离境令</span><span class="chip">跨境贸易</span><span class="chip">社区分歧</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。半岛电视台30日报道，尼日尔当局要求迪法地区马哈米德阿拉伯人在12月底前离境，大批家庭越境进入尼日利亚约贝州，令当地边境社区在安全诉求与跨境亲属生计之间出现分歧。尼日利亚政府12月28日（周一）宣布关闭部分对尼日尔口岸，但强调并非全面封边。盖达姆、尤苏法里、卡纳马与马奇纳等地居民受访时，有人要求增派安保强化管控，也有人指出封锁打断集市贸易与通婚往来；先前临时关闭一处口岸曾使餐饮摊贩当日无法营业。尼日尔当局指控该社群部分成员与乍得湖地区武装组织有关联，马哈米德社群予以否认。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。据半岛电视台12月30日发自尼日利亚东北部约贝州的报道，尼日尔当局以涉嫌与乍得湖地区武装组织有关联为由，要求迪法地区马哈米德阿拉伯社群在12月底前离境；该社群否认指控。随大批家庭进入约贝州，尼日利亚政府在安全通报后于12月28日（周一）宣布关闭与尼日尔的部分边境口岸，并说明此举并非全面封边。报道走访盖达姆、尤苏法里、卡纳马和马奇纳四地边境居民，呈现明显分歧：74岁的盖达姆居民乌马尔·布拉马指出，马哈米德人在指控出现前早已与当地通婚共居，与尼日尔迈内索拉等地往来悠久，政策应顾及这些纽带；52岁的亚·马利·莫莫杜-阿吉亚认为关闭口岸无法解决湖区暴力，呼吁区域政府共同协商；尤苏法里45岁的居民卡亚里·巴巴卡卡则称边境长期疏松，需要增派安全力量。卡纳马居民伊德里斯·亚哈亚回忆，此前一处口岸曾在周二关闭一整天，令餐饮与食品摊贩失去客源；马奇纳居民易卜拉欣·奇罗马担心封锁会波及与尼日尔杜姆朱亚、巴纳里、瓦西里等邻村的往来。也有居民穆罕默德·马加吉支持从严管控，认为限制措施本应在人员入境前宣布。截至报道发布，离境期限迫近，社群归属与口岸安排仍未明朗。</p></details>
+  <div class="meta">
+    <span>来源：<b>Al Jazeera</b></span>
+    <span>推荐理由：事件与报道同日落窗，采用一手实地采访与官方表态，完整呈现边境管控与人道流动张力，来源为半岛电视台原文。</span>
+    <a href="https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_south-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.the-star.co.ke/2026-12-30-duale-kuwaits-move-confirms-kenyas-success-in-containing-ebola" target="_blank" rel="noopener">科威特解除肯尼亚埃博拉旅行限制</a></h4>
+  </div>
+  <div class="title-en">Kuwait Lifts Ebola-Related Travel Restrictions on Kenya</div>
+  <div class="chips"><span class="chip">科威特</span><span class="chip">肯尼亚</span><span class="chip">旅行限制</span><span class="chip">埃博拉疫情</span><span class="chip">外交照会</span><span class="chip">口岸筛查</span><span class="chip">强化监测</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。肯尼亚卫生部长阿登·杜阿莱12月30日发表声明，宣布科威特已解除因埃博拉疫情对肯尼亚实施的入境旅行限制，肯尼亚公民赴科威特不再需要先在第三国停留21天。科方决定通过12月28日致肯尼亚外交与侨民事务部的外交照会正式通知，此前限制于11月2日宣布实施。肯尼亚已于12月23日宣布本迪布焦型埃博拉疫情结束，但仍进入90天强化监测期并保留口岸筛查；政府表示将继续与其他实施类似旅行限制的国家接触，争取解除限制。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。肯尼亚卫生部长阿登·杜阿莱于12月30日发布声明，欢迎科威特解除针对肯尼亚的埃博拉相关旅行限制。根据科威特政府12月28日致肯尼亚外交与侨民事务部的外交照会，肯尼亚公民即日起可恢复直赴科威特，不必再按11月2日宣布的限制先在无埃博拉国家停留21天。杜阿莱表示，科方决定是在肯尼亚12月23日宣布本迪布焦型埃博拉疫情结束数日后作出，体现国际社会对肯方疫情处置的信心；他称赞卫生人员将感染控制在单一传染链内、未发生社区传播。杜阿莱同时提醒，刚果（金）疫情仍在持续，输入风险未消，肯尼亚已进入90天强化监测期，各入境口岸继续筛查、隔离设施保持待命并调查可疑病例。肯尼亚政府表示，将继续与其他在疫情期间实施类似旅行限制的国家接触，争取解除限制，以恢复正常人员往来。</p></details>
+  <div class="meta">
+    <span>来源：<b>The Star（肯尼亚星报）</b></span>
+    <span>推荐理由：解除限制声明与报道同日发生，直接关系肯尼亚公民赴海湾国家通行与跨境往来，肯尼亚主流媒体引述卫生部长原话与外交照会细节。</span>
+    <a href="https://www.the-star.co.ke/2026-12-30-duale-kuwaits-move-confirms-kenyas-success-in-containing-ebola" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_south-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.thenewsbooth.co.ke/article/11-ethiopian-nationals-convicted-for-being-unlawfully-in-kenya" target="_blank" rel="noopener">肯尼亚法院判定十一名埃塞人非法居留</a></h4>
+  </div>
+  <div class="title-en">Eleven Ethiopian Nationals Convicted of Unlawful Presence in Kenya</div>
+  <div class="chips"><span class="chip">肯尼亚</span><span class="chip">埃塞俄比亚</span><span class="chip">非法居留</span><span class="chip">马萨比特法院</span><span class="chip">莫亚莱通道</span><span class="chip">移民法</span><span class="chip">罚款判决</span></div>
+  <p class="summary"><b>内容提要</b>　报道12-30（定罪结果当日披露，抓捕发生于12-9）。肯尼亚检察机关通报，马萨比特地方法院裁定11名埃塞俄比亚籍人员非法居留罪名成立，每人罚款4万肯尼亚先令，无力缴纳则替代监禁3个月。检方称，这11人于12月9日在马萨比特县贾尔代萨公路检查点被刑事调查局截获，当时乘车辆自莫亚莱驶往内罗毕，未持有有效旅行证件或居留许可，车内另有一名约三岁儿童。裁决由高级首席治安法官克里斯蒂娜·韦凯萨作出，11人均认罪，涉及2011年《肯尼亚公民身份与移民法》第53条。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>报道12-30（定罪结果当日披露，判决日期未单列）。据肯尼亚媒体12月30日报道，肯尼亚公诉机关在马萨比特地方法院取得对11名埃塞俄比亚籍人员的非法居留定罪。检方介绍，刑事调查局官员于12月9日约14时在马萨比特县贾尔代萨的肯尼亚广播公司路障处拦截一辆红色马自达CX-5，车上载有11名埃塞俄比亚公民及一名约三岁儿童，车辆正沿莫亚莱至内罗毕路线行驶。经核查，该批人员未持有效旅行证件或准予在肯居留的移民许可，遂依2011年《肯尼亚公民身份与移民法》第53条第1款第j项及第2款被控。出庭的6名男性与5名女性在高级首席治安法官克里斯蒂娜·韦凯萨面前认罪，法院逐一判处每人4万肯尼亚先令罚款，若未缴纳则改处3个月监禁。由助理公诉主任约瑟夫·姆布鲁古负责的检方表示，该案源于边境走廊稽查。报道同时列出11名被告姓名，未提及后续遣返安排及是否另有蛇头被追诉。</p></details>
+  <div class="meta">
+    <span>来源：<b>The News Booth</b></span>
+    <span>推荐理由：定罪结果于12-30披露并见诸报道，引用法院、法条与检察官员信息；原抓捕发生于12月9日且判决日期未单列，来源为肯尼亚地方媒体，故评分略降。</span>
+    <a href="https://www.thenewsbooth.co.ke/article/11-ethiopian-nationals-convicted-for-being-unlawfully-in-kenya" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_south-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger" target="_blank" rel="noopener">苏丹年末流离失所与援助缺口公布</a></h4>
+  </div>
+  <div class="title-en">Sudan Ends 2026 as World&#x27;s Largest Humanitarian Crisis With 33.7 Million in Need</div>
+  <div class="chips"><span class="chip">苏丹</span><span class="chip">流离失所</span><span class="chip">人道危机</span><span class="chip">无人机袭击</span><span class="chip">粮食短缺</span><span class="chip">返乡</span><span class="chip">援助资金</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。半岛电视台12月30日汇总联合国与国际移民组织数据指出，苏丹以3370万人需要人道援助结束2026年，为全球最大人道危机。国际移民组织统计境内流离失所者近870万人，其中约650万人自2023年4月战事爆发后离家，达尔富尔五州占64%；另有约550万人返乡，半数以上返回喀土穆。联合国人权高专办确认1至10月逾2230名平民遇难，其中约73%死于无人机袭击。约1950万人在2至5月面临严重粮食短缺，基本食品篮价格一年上涨288%，仅约1500万人获得至少一种援助。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。半岛电视台12月30日依据联合国、国际移民组织、世界粮食计划署及综合粮食安全阶段分类等机构数据，梳理苏丹2026年战乱与流离失所态势。联合国统计全年有3370万人需要人道援助，成为全球规模最大的人道主义危机；苏丹武装部队与快速支援部队自2023年4月开战已进入第四年，战事今年集中于科尔多凡并蔓延至邻近埃塞俄比亚边境的青尼罗州。国际移民组织数据显示，境内流离失所者近870万人，其中约650万人为2023年4月以后新增，达尔富尔五州容纳64%；与此同时约550万人已返乡，半数以上回到喀土穆州，但青尼罗州流离人数由10月的44.35万增至11月底的55.32万。联合国人权高专办确认1至10月逾2230名平民死亡，无人机袭击造成其中1630余人遇难，占73%。粮食方面，1950万人在2至5月处于严重缺粮，13.5万人达到最高饥饿级别，南达尔富尔两处流离失所营地儿童急性营养不良率分别为38%和30.8%，超过30%的饥荒阈值；世界粮食计划署称截至11月基本食品篮价格同比上涨288%，高粱涨470%。在资金约束下，仅约1500万人获得至少一类援助，返乡与持续流离并存的局面仍难逆转。</p></details>
+  <div class="meta">
+    <span>来源：<b>Al Jazeera</b></span>
+    <span>推荐理由：12-30年终权威数据汇总，覆盖境内流离、返乡、伤亡与粮价等多维指标，全部引自联合国及国际组织，来源为半岛电视台原文。</span>
+    <a href="https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_south-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://english.news.cn/20261230/7bbc21294d994f5bafdb3814d2eac06d/c.html" target="_blank" rel="noopener">蒙古国宣布自古巴撤回本国公民</a></h4>
+  </div>
+  <div class="title-en">Mongolia to Repatriate Citizens From Cuba After U.S. Strike</div>
+  <div class="chips"><span class="chip">蒙古国</span><span class="chip">古巴</span><span class="chip">撤侨</span><span class="chip">侨民保护</span><span class="chip">留学生</span><span class="chip">跨境撤离</span><span class="chip">外交协调</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。新华社12月30日报道，蒙古国总理尼亚姆-奥索尔·乌赫拉尔当日表示，鉴于美国28日（周一）对古巴发动军事打击，蒙方将组织撤离在古巴的本国公民。目前共有21名蒙古国公民在古巴，其中15人为留学生。总理已指示外交部长巴特蒙赫·巴特策策格组织安全、迅速的撤侨与回国安排。报道未披露撤侨交通方式与时间表，相关安排属侨民保护与跨境撤离。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。新华社乌兰巴托12月30日18时50分电，蒙古国总理尼亚姆-奥索尔·乌赫拉尔当天表示，在美国周一（12月28日）对古巴发动军事打击后，蒙古国将撤回滞留古巴的本国公民。乌赫拉尔说明，目前在古巴的蒙古国公民共21人，其中15人为留学生；他已责成外交部长巴特蒙赫·巴特策策格组织安全、迅速的回国安排。报道未披露撤侨交通方式、经停安排与具体时间表，也未说明其他在古外国使团的协同情况。该决定属于侨民保护与紧急人员撤离，涉及本国公民滞留古巴后的跨境转运与回国行程。</p></details>
+  <div class="meta">
+    <span>来源：<b>新华社（Xinhua）</b></span>
+    <span>推荐理由：总理表态与报道同日落窗，来源为新华社原文，事实清晰；属小范围撤侨宣布，尚无执行细节，故评为4分。</span>
+    <a href="https://english.news.cn/20261230/7bbc21294d994f5bafdb3814d2eac06d/c.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-global_south-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★☆☆</span>
+    <h4><a href="https://data.unhcr.org/en/documents/details/125416" target="_blank" rel="noopener">两机构发布西非大西洋航线说明书</a></h4>
+  </div>
+  <div class="title-en">IOM and UNHCR Publish Western African Atlantic Route Factsheet</div>
+  <div class="chips"><span class="chip">西非大西洋航线</span><span class="chip">国际移民组织</span><span class="chip">联合国难民署</span><span class="chip">混合流动</span><span class="chip">循证响应</span><span class="chip">保护数据</span><span class="chip">流动监测</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。联合国难民署行动数据门户12月30日上线国际移民组织与难民署联合编制的《西非大西洋航线情况说明书（2026年1至6月）》。该文件系欧盟资助的「从路线到循证响应：理解混合流动」项目成果，综合政府官方统计、两机构一线行动数据、调查、保护数据与流动监测等资料，用于分析西非大西洋路线上的难民与移民混合流动。页面标注发布日期与上架日期均为12月30日，未披露具体伤亡或抵达数字。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。联合国难民署行动数据门户12月30日发布并上架国际移民组织与联合国难民署共同编制的《西非大西洋航线情况说明书（2026年1至6月）》。该说明书在欧盟资助的「从路线到循证响应：理解混合流动」项目框架下完成，整合官方政府统计、两机构行动数据、调查、保护数据、流动监测及其他补充资料，面向难民与移民混合流动的路线级分析。门户页面标注该文件发布日期与上架日期均为12月30日，语言为英文，并提供PDF全文下载；页面未披露具体死亡、抵达或救助人数，相关量化结论需以报告正文为准。由于统计区间为2026年上半年而发布于年末，该说明书属于国际组织对路线态势的阶段性证据汇总与政策参考文件，并非单日突发新闻事件。</p></details>
+  <div class="meta">
+    <span>来源：<b>UNHCR Operational Data Portal（联合国难民署行动数据门户）</b></span>
+    <span>推荐理由：发布时间明确落在12-30且为国际组织官网原文，但内容为上半年数据汇总的官方文件上架，非突发性新闻事件，故评分较低。</span>
+    <a href="https://data.unhcr.org/en/documents/details/125416" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-global_south" class="collapse-btn" data-collapse="sec-global_south">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-tech">
+  <summary>
+    <span class="sec-title">🤖 移民与边境技术</span>
+    <span class="sec-desc">生物识别、智慧边境、AI 审查、电子签证、边境监控技术应用与争议</span>
+    <span class="sec-count">6 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-tech-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://news.yunnan.cn/system/2026/12/30/034236905.shtml" target="_blank" rel="noopener">深圳与中国香港统一指纹通关标准</a></h4>
+  </div>
+  <div class="title-en">Shenzhen and Hong Kong, China Align Fingerprint Standards for Authorized Biometric Data Linkage at Huanggang Port</div>
+  <div class="chips"><span class="chip">生物识别</span><span class="chip">指纹标准</span><span class="chip">皇岗口岸</span><span class="chip">中国香港</span><span class="chip">授权同意</span><span class="chip">数据联通</span><span class="chip">自助通关</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。12月30日22时26分，大湾区之声经云南网发布报道，披露皇岗口岸自助通关与跨境车辆清关提速背后的技术标准衔接。报道引述中国香港海关皇岗车辆组署理高级督察钟元方介绍，有跨境司机使用车道信息采集一体机，约一分钟即完成全部清关手续。中国香港特区政府保安局局长邓炳强表示，两地已统一指纹等通关技术标准，在获得使用者授权同意后相关资料可实现两地联通，并称希望在新的关口采用这种方式。此前旅客需两地两检，在深圳与中国香港两侧各排一次队、各查验一次并乘坐接驳车，如今自助通关只需排一次队、检查一次证件、核实一次身份即可一次办结两地出入境手续。该案例显示生物识别标准统一与授权同意机制正成为口岸一体化提速的关键支撑。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。这篇12月30日晚间播出的报道以皇岗口岸通关速度切入，回顾了过去两地两检模式下旅客需在深圳与中国香港两侧各排一次队、各查验一次并乘坐接驳车的流程，指出目前旅客自助通关已可排一次队、检查一次证件、核实一次身份，一次性完成两地全部出入境手续。中国香港海关皇岗车辆组署理高级督察钟元方分享了一个跨境司机案例：司机使用车道信息采集一体机约一分钟完成全部清关手续，车闸抬起时反问「这就完成了？」中国香港特区政府保安局局长邓炳强解释，一分钟清关不只是设备更先进，两地已在通关标准方面统一指纹等通关技术标准，在获得使用者授权同意后相关资料可以实现两地联通，他称「这是一个很大的突破」，并表示未来希望在新关口采用同样方式。报道还引述中国香港特区政府运输及物流局局长陈美宝介绍北环线支线连接皇岗口岸、洪水桥规划新建跨境铁路连通深圳前海等交通安排，并述及中国香港首份五年规划与国际调解院论坛等背景。从技术治理角度看，该案例的要点在于跨法域生物特征采集标准的对齐，以及将身份资料联通明确限定在使用者授权同意的前提之下，为跨境身份数据互通提供了合规路径；车道信息采集一体机与一次性身份核验叠加，则把车辆清关压缩至约一分钟。需说明的是，报道同时提及皇岗口岸正式开通，12月30日报道聚焦运行实践与标准细节，并非当日新开通事件。</p></details>
+  <div class="meta">
+    <span>来源：<b>大湾区之声（云南网转载）</b></span>
+    <span>推荐理由：披露两地指纹等通关技术标准统一及授权同意后资料联通的官方表述，生物识别与数据合规交叉价值较高；但系媒体专题梳理既有运行实践，非新政策发布，故评4分。</span>
+    <a href="https://news.yunnan.cn/system/2026/12/30/034236905.shtml" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://news.qq.com/rain/a/20261230A0BLGT00" target="_blank" rel="noopener">长春机场海关落地八合一智慧旅检</a></h4>
+  </div>
+  <div class="title-en">Changchun Longjia Airport Customs Deploys Eight-in-One Smart Travel Inspection System</div>
+  <div class="chips"><span class="chip">智慧旅检</span><span class="chip">人脸识别</span><span class="chip">先期机检</span><span class="chip">风险研判</span><span class="chip">无感通关</span><span class="chip">大冬会</span><span class="chip">海关监管</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。央广网12月30日报道（腾讯新闻央广网官方账号14时26分转载），随着长春2027第33届世界大学生冬季运动会进入倒计时，作为赛事官方出入境口岸的长春龙嘉国际机场已完成旅检现场智慧化升级，全面进入通关保障冲刺状态。长春龙嘉机场海关落地进境「双预检」、出境「一次过检」智慧监管体系：进境配置「八合一」智能一体化通道，8秒完成卫生检疫、健康申报、证件识别、人脸录入、手提行李预检、核辐射探测等8项功能；将CT机、X光机嵌入托运行李分拣线实现「先期机检」，并设现场智数中心集中审像、风险研判，形成「中心＋现场」监管模式。出境实施「一机双屏，一次过检」，合规人员无感通关，异常行李精准拦截。旅检二科科长李佳霖、副关长黄建峰分别介绍通关体验与监管定位。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。央广网记者郭明彤12月30日从长春发出报道，指出长春2027第33届世界大学生冬季运动会进入倒计时，长春龙嘉国际机场作为赛事官方出入境口岸已完成旅检现场智慧化升级，海关依托智慧海关建设落地进境「双预检」、出境「一次过检」智慧监管体系。进境端配置「八合一」智能一体化通道，8秒内完成卫生检疫、健康申报、证件识别、人脸录入、手提行李预检、核辐射探测等8项功能；CT机与X光机等大型分拣设备嵌入托运行李分拣线，实现托运行李「先期机检」；现场设立智数中心负责集中审像与风险研判，形成「中心＋现场」监管新模式。出境端实施「一机双屏，一次过检」，海关将业务流程融合至值机、安检等环节，合规人员无感通关，异常行李精准拦截。长春龙嘉机场海关旅检二科科长李佳霖表示，对绝大多数合规旅客而言无需额外停留等候，取到行李即可通行，实现从「排队等候」到「提箱即走」；副关长黄建峰称，智慧旅检是把海关监管环节融入旅客正常通行流程，既履行监管职责又创造便利条件。现场还设置大冬会专用通道和专用窗口，为参赛人员及物资提供优先申报、优先查验、优先放行「一站式」服务，下一步将持续优化流程、深化实战演练。从技术路径看，该体系将8项功能集成于单一通道，把CT机、X光机嵌入托运行李分拣线实现先期机检，由现场智数中心集中审像与风险研判，并以风险研判结果支撑无感放行与精准拦截，是大型国际赛事口岸生物识别与智能审图协同应用的样本。</p></details>
+  <div class="meta">
+    <span>来源：<b>央广网（腾讯新闻官方账号转载）</b></span>
+    <span>推荐理由：同时涵盖人脸录入、智能审图、集中风险研判与无感通关，给出8秒等可核验细节及海关一线负责人引述，技术覆盖度与信息一手性均较强，评5分。</span>
+    <a href="https://news.qq.com/rain/a/20261230A0BLGT00" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://www.nmg.gov.cn/zwyw/ymjnmg/202612/t20261230_2997174.html" target="_blank" rel="noopener">内蒙古边境无人机赋能智慧管控</a></h4>
+  </div>
+  <div class="title-en">Inner Mongolia Deploys Drones, AGVs and Smart Platforms for Border Control</div>
+  <div class="chips"><span class="chip">边境监控</span><span class="chip">无人机</span><span class="chip">热成像</span><span class="chip">自动导向车</span><span class="chip">智能管控平台</span><span class="chip">智慧口岸</span><span class="chip">强边固防</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。内蒙古自治区人民政府网站12月30日08时47分转载的新华网报道，披露内蒙古以数字化赋能强边固防的科技体系与实战数据。包头市公安局石拐分局「数智卫士」由数字平台、无人机及无人机机场、警车智能车机等终端以及实战知识库、智能体组成，战鹰分队队员苗瀛天介绍，该体系已支撑处置警情900余起，警力投入较应用前减少28%，出警时间从10分钟缩短至3.4分钟。此前雪夜深山救援中，无人机启用热成像回传被困人员坐标，并以探照灯和喊话器指引汇合。锡林郭勒盟西乌珠穆沁旗依托无人机分时段巡航监测车流人流；甘其毛都口岸落地自动导向车跨境无人运输，二连浩特口岸使用无人机开展场站巡查；全区建成边境智能管控平台、实战指挥平台、基础信息平台，构建「空中有监控、地面有巡逻、边境有卡点、群众有参与」的立体化防控体系。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。新华网记者贺书琛12月30日播发的报道指出，内蒙古内接八省区、外邻俄蒙，有4200多公里边境线，约占全国陆地边境线的五分之一，是全国边境管理区面积最大的省区；自治区以数字化赋能提升强边固防科技实力，形成兼顾安全与发展的多元防控体系。报道披露了多项具体应用与指标：包头市石拐区公安干警近日开展雪夜深山救援时，3辆大货车因路面结冰被困、5人滞留山中，无人机升空启用热成像使人体热源显形，坐标第一时间回传至指挥大屏，探照灯照亮下山路线、喊话器指引被困人员与民警汇合。石拐分局「数智卫士」由数字平台、无人机及无人机机场、警车智能车机等终端，以及实战知识库、智能体和配套运行机制构成；战鹰分队队员苗瀛天称该体系已支撑处置警情900余起，警力投入较应用前减少28%，出警时间从10分钟缩短至3.4分钟；报道同时列出2025年以来石拐区刑事、治安发案分别下降41%、66%，连续3年命案「零发生」。在锡林郭勒盟西乌珠穆沁旗，公安机关依托无人机分时段升空巡航、监测车流人流，覆盖警车难以驶入的草原纵深盲区并开展远程劝导；沿边口岸方面，甘其毛都口岸落地自动导向车跨境无人运输，二连浩特口岸使用无人机开展场站巡查。内蒙古已建成边境智能管控平台、实战指挥平台、基础信息平台，推动边境管控从「人海战术」迈向「智慧精兵」。报道客观呈现了空中传感、地面终端与指挥平台联动的技术集成路径及其在救援、巡防、口岸监管中的效能表现。</p></details>
+  <div class="meta">
+    <span>来源：<b>新华网（内蒙古自治区人民政府网站转载）</b></span>
+    <span>推荐理由：覆盖无人机、红外热成像、智能车机、自动导向车与边境管控平台等多类监控技术，并给出警情处置数量、警力降幅与出警时长等可核验指标，评5分。</span>
+    <a href="https://www.nmg.gov.cn/zwyw/ymjnmg/202612/t20261230_2997174.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://gzdaily.dayoo.com/pc/html/2026-12/30/content_866_919792.htm" target="_blank" rel="noopener">白云边检智慧服务引入数字人答疑</a></h4>
+  </div>
+  <div class="title-en">Baiyun Border Inspection Upgrades Smart Services with AI Digital Human and Pre-clearance</div>
+  <div class="chips"><span class="chip">AI数字人</span><span class="chip">智慧边检</span><span class="chip">前置审理</span><span class="chip">分区分类查验</span><span class="chip">过境免签</span><span class="chip">白云机场</span><span class="chip">通关效率</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。广州日报12月30日头版报道，披露广州白云机场口岸出入境客流与白云边检站智慧化服务进展。报道称，白云边检站构建「线上智询＋线下导办＋现场速办」全方位服务体系，通过AI数字人答疑、窗口专人解读、入境前置指引等方式讲解免签政策与过境通行举措；联动驻场航司提前掌握相关信息、进行前置审理，实现「数据多跑路、旅客少等待」；试点外籍人员「分区分类查验，专人专岗引导」通关新模式，查验效率比以往提升近三成。今年以来，该站为超100万人次中外旅客提供24小时直接过境免办边检手续便利，同比增长23.2%；白云机场口岸入出境外国人超800万人次，同比增长29.5%。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。广州日报记者张丹羊、通讯员林圣敏与徐旭宇12月30日在头版刊文，报道广州空港口岸客流连续5年保持两位数增长、多项纪录创新高，以及白云边检站以智慧化手段提升通关效率的做法。数据显示，今年以来白云机场口岸入出境外国人超800万人次，同比增长29.5%，占口岸出入境人员总量比重超42%，两项均刷新口岸开通以来纪录；享受系列免签政策的外国人超226万人次，同比增长53%。效能方面，白云边检站为一名印度尼西亚家电采购商提供临时入境许可受理签发与入境边检手续「一次办结」服务，一行人仅用8分钟完成通关；今年以来为超100万人次中外旅客提供24小时直接过境免办边检手续便利，同比增长23.2%。技术举措上，该站立足双航站楼、五跑道联动运行格局，持续迭代智慧边检建设，构建「线上智询＋线下导办＋现场速办」全方位服务体系，通过AI数字人答疑、窗口专人解读、入境前置指引等方式精准讲解免签政策与过境通行；联动驻场航司提前掌握信息、开展前置审理，推动数据前置流转；试点外籍人员「分区分类查验，专人专岗引导」通关新模式，查验效率比以往提升近三成，并持续升级「爱心通、急行通、中转通」与多语种执勤警力配置。报道另提及2027年2月1日起适用海南入境免签政策的外国人可经白云机场中转入出境，该政策系此前公告，仅作背景。整体看，AI数字人承担政策问答分流，前置审理把部分核验前移，分区分类查验按分区分类原则配置通道与专岗，形成线上咨询、数据预审、现场快速放行的闭环。</p></details>
+  <div class="meta">
+    <span>来源：<b>广州日报（数字报）</b></span>
+    <span>推荐理由：覆盖人工智能数字人答疑、前置审理与分区分类查验等边检数字化应用并给出效率与客流数据；但属年度成效综合报道，技术升级并非当日单独发布，评4分。</span>
+    <a href="https://gzdaily.dayoo.com/pc/html/2026-12/30/content_866_919792.htm" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://society.yunnan.cn/system/2026/12/30/034236902.shtml" target="_blank" rel="noopener">昆明口岸大数据预警优化通关保障</a></h4>
+  </div>
+  <div class="title-en">Kunming Changshui Port Uses Big Data Forecasting to Optimize Border Clearance</div>
+  <div class="chips"><span class="chip">大数据研判</span><span class="chip">高峰预警</span><span class="chip">智能查验设备</span><span class="chip">入境卡网填</span><span class="chip">过境免签</span><span class="chip">口岸数字化</span><span class="chip">昆明长水</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。昆明日报12月30日22时03分经云南网发布报道，披露昆明出入境边防检查站依托大数据研判航班动态与客流峰值、建立高峰勤务预警机制的做法。报道显示，该站按航班落地时间动态调配警力、增开查验通道，落实中国公民出入境通关排队不超过30分钟承诺；优化240小时过境免签专用通道，推行外籍旅客业务一站式办理；全面推行入境卡网上填报提前办、掌上办、引导办，并开设英、泰、老、缅多语种服务岗。执勤五队队长李中亚表示，下一步将深化智能查验设备应用、升级国际中转查验流程。报道同时披露，截至12月27日17时36分，昆明长水国际机场今年出入境人员突破400万人次，同比增长约9.86%。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。昆明日报12月30日晚间经云南网发布的报道（记者12月29日从昆明出入境边防检查站获悉），以昆明长水国际机场口岸年度客流突破为背景，重点披露昆明出入境边防检查站的数字化勤务机制。报道援引昆明出入境边防检查站消息称，截至12月27日17时36分，昆明长水国际机场2026年出入境人员突破400万人次，为2020年以来首次突破，同比增长约9.86%，日均出入境人员1.1万人次，累计查验出入境航班3.16万架次，2月22日单日突破1.5万人次为全年客流峰值；出入境外籍人员突破141万人次占总量35%，享受免签政策入境外国人50.8万人次占入境外国人总量71%；1至11月国际中转旅客139.6万人次，其中国际转国际中转旅客增长44.4%。面对客流增长，该站依托大数据研判航班动态和客流峰值，建立高峰勤务预警机制，按航班落地时间动态调配警力、增开查验通道，落实中国公民出入境通关排队不超过30分钟承诺；优化240小时过境免签专用通道，推行外籍旅客业务一站式办理；全面推行入境卡网上填报提前办、掌上办、引导办，开设英、泰、老、缅多语种服务岗，并为老人、孕妇和急难旅客开通绿色通道。执勤五队队长李中亚表示，下一步将深化智能查验设备应用、升级国际中转查验流程。从技术运营角度看，以航班计划与实时客流数据驱动警力排班和通道启闭，把排队时长承诺转化为可调度指标；入境卡网上填报前置采集旅客信息，为现场核验和风险评估提供数据基础；智能查验设备与国际中转流程升级则指向枢纽口岸中转效率的进一步提升。其中400万人次节点发生于12月27日，作为背景数据列示，本期事件口径为12月30日对该数字化勤务机制的披露。</p></details>
+  <div class="meta">
+    <span>来源：<b>昆明日报（云南网转载）</b></span>
+    <span>推荐理由：披露大数据客流预警、入境卡网上填报与智能查验设备升级计划，体现口岸数字化运营；但400万人次节点发生于12月27日仅作背景，核心披露为12月30日报道，评4分。</span>
+    <a href="https://society.yunnan.cn/system/2026/12/30/034236902.shtml" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-tech-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://www.biometricupdate.com/202612/ai-coding-agents-take-on-legacy-government-digital-identity-systems" target="_blank" rel="noopener">人工智能编程代理改造政府身份系统</a></h4>
+  </div>
+  <div class="title-en">AI Coding Agents Modernize Legacy Government Digital Identity Systems</div>
+  <div class="chips"><span class="chip">人工智能代理</span><span class="chip">数字身份</span><span class="chip">生物识别数据</span><span class="chip">数据治理</span><span class="chip">遗留系统迁移</span><span class="chip">隐私保护</span><span class="chip">审计追踪</span></div>
+  <p class="summary"><b>内容提要</b>　事件12-30、报道12-30。北京时间12月30日4时10分（美东时间12月29日15时10分），Biometric Update刊发报道，披露身份技术厂商Idemia民用身份业务使用AWS旗下Kiro编程代理，为美国某州身份系统改造支撑其生物识别功能的遗留影像存储服务，相关系统已投入生产运行。报道引述Idemia民用身份业务人工智能与云服务副总裁Kyle Larson称，此次迁移涉及逾2000万条记录，团队将Java 8应用升级至Java 17并开发校验工具，工具在影响迁移质量前发现两处缺陷；案例研究称功能开发速度较内部试点基线快约69%。报道同时强调敏感数据治理：Idemia禁止将Kiro接入生产账户，通过数据设计、访问策略与人工智能治理三层控制，并保留智能体操作审计与五级停止机制，以防范身份凭证与个人资料进入模型上下文。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>事件12-30、报道12-30。Biometric Update于美东时间12月29日15时10分（北京时间12月30日4时10分）刊发报道，文中引述对Idemia民用身份业务人工智能与云服务副总裁Kyle Larson的采访，披露人工智能编程代理进入人口级政府身份系统改造的具体案例。Idemia使用AWS旗下Kiro编程代理，对支撑美国某州身份系统生物识别功能的遗留州级影像存储服务进行现代化改造，涉及逾2000万条记录，该应用原为Java 8并存在库过时、线程安全弱点、重复代码、潜在安全隐患及对定制SOAP服务的依赖，迁移一度停滞。团队借助代理完成Java 17升级、校验工具开发与既有软件文档化；独立校验工具通过抽样检查迁移结果，在影响迁移质量前发现两处缺陷，Larson估计校验与缺陷识别节省约6个月，Java升级节省约两个月、文档与测试节省两至四周。案例研究报告14个功能与22个工作单元合计节省约37个开发人日，测试覆盖率保持88%，文档指标98.5%，功能完成速度较内部试点基线快约69%；一名开发者约5天完成SOAP到REST的多仓库迁移，一名质量保证工程师约1小时完成涵盖登记、自助终端与后台应用的测试周期，此前需一整天。治理与风险方面，AWS杰出开发布道者Darko Mesaros指出，模型读取的应用架构、认证逻辑、接口规范、测试夹具、配置文件与日志可能包含身份凭证或个人信息；Veracode 2026年生成式人工智能代码安全报告称约44%的人工智能生成代码任务在受控测试中出现可检测安全漏洞，OWASP亦提示仓库文件、议题评论与工具响应中的提示注入威胁。Idemia回应称，生产身份数据不进入开发工具，政策禁止Kiro连接生产账户，通过数据设计、访问策略与人工智能治理三层控制、默认拒绝的网关规则、审计留痕及覆盖单工具至支出额度的五级停止机制实施管控，所有人工智能辅助变更均由工程师审核批准。该案例对承载签证与出入境生物信息的身份基础设施具有合规参考价值。</p></details>
+  <div class="meta">
+    <span>来源：<b>Biometric Update</b></span>
+    <span>推荐理由：聚焦政府级身份与生物识别系统采用人工智能编程代理后的数据边界与治理风险，补足身份数据合规与隐私议题；但事件系厂商案例披露、非边境主管部门公告，评4分。</span>
+    <a href="https://www.biometricupdate.com/202612/ai-coding-agents-take-on-legacy-government-digital-identity-systems" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-tech" class="collapse-btn" data-collapse="sec-tech">▴ 收起本板块</a></div>
+  </div>
+</details>
+<details class="section" id="sec-research">
+  <summary>
+    <span class="sec-title">📚 移民与边境研究</span>
+    <span class="sec-desc">全球智库报告、学术论文、研究数据：移民治理与边境安全前沿研究成果</span>
+    <span class="sec-count">10 条</span>
+    <span class="sec-arrow">▾</span>
+  </summary>
+  <div class="sec-body">
+    
+<article class="item" id="item-research-1">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★★</span>
+    <h4><a href="https://migrationobservatory.ox.ac.uk/resources/commentaries/the-uks-proposed-criminal-record-requirements-for-settlement/" target="_blank" rel="noopener">英国永居犯罪记录新规比较研究</a></h4>
+  </div>
+  <div class="title-en">The UK&#x27;s proposed criminal record requirements for settlement</div>
+  <div class="chips"><span class="chip">英国永居</span><span class="chip">犯罪记录</span><span class="chip">定居政策</span><span class="chip">轻罪罚金</span><span class="chip">国际比较</span><span class="chip">移民观察站</span><span class="chip">法律确定性</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-16。牛津大学移民观察站研究员米赫内亚·库伊布什（Mihnea Cuibus）与本·布林德尔（Ben Brindle）发表评论，分析英国政府2026年11月公布的永居（定居）改革方案拟引入的犯罪记录要求。方案拟将任何犯罪记录列为永居障碍，不仅涵盖原有严重罪行，还扩展至法院判处的罚金、附条件释放和警告；超速、人行道骑行或乱扔垃圾等定额罚款通知若未及时缴纳而诉至法院并转为罚金，也可能触发排除，庭外结案者则不计。作者指出，警方国家计算机数据库显示每年有数万条针对非英国公民的警告与定罪记录，但缺乏按移民身份细分及法院轻罪罚金的数据，无法估算受影响人数；政府亦未明确此类排除是否永久适用。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-16。该评论源于英国上议院司法与内政委员会的补充书面证据请求，系统梳理拟议新规与现行规则的差异。现行制度下，被判一年及以上监禁或缓刑罚者被永久排除，其他犯罪记录由内政部酌情决定；而新方案似乎取消酌处空间，把法院罚金、附条件释放与警告一并纳入硬性排除范围。作者强调数据缺口：截至2026年6月止的一年，英格兰与威尔士共判处罚金92.36万笔，其中78%为轻微交通违法，但既无国籍与移民身份交叉统计，也无处于永居申请路径上的非公民罚金数据，因此难以量化冲击规模。横向比较方面，研究检视老欧盟十四国、挪威、瑞士、加拿大、澳大利亚、新西兰与美国，未发现另一高收入民主国家对包括法院罚金和附条件警告在内的任何犯罪记录实行无酌处余地的永久永居禁令。多数国家采用有限罪名范围、可豁免条款或延后申请而非永久禁止，例如挪威对部分罚金设六至二十四个月延迟，新西兰对一定刑期以上罪行设强制等待期但允许豁免，加拿大允许五至二十年后申请删除记录，德国、西班牙以个案权衡并设记录失效期，丹麦、荷兰对轻微罚金不作排除，法国、意大利与爱尔兰则依公共秩序作自由裁量。评论认为，新规的严格程度在国际比较中显著偏离常规，其实际影响仍取决于后续实施细则与是否承认记录已失效。</p></details>
+  <div class="meta">
+    <span>来源：<b>牛津大学移民观察站（Migration Observatory）</b></span>
+    <span>推荐理由：牛津大学移民观察站基于一手政策文件与多国制度比较，数据来源清晰，填补了英国永居犯罪记录门槛的量化与比较空白。</span>
+    <a href="https://migrationobservatory.ox.ac.uk/resources/commentaries/the-uks-proposed-criminal-record-requirements-for-settlement/" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-2">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.53483/acty3639" target="_blank" rel="noopener">边境局社媒监控与数字威权研究</a></h4>
+  </div>
+  <div class="title-en">Digital Surveillance Beyond Borders: How Frontex Exploits Liberal Vulnerabilities in its Social Media Monitoring Operations</div>
+  <div class="chips"><span class="chip">边境局</span><span class="chip">社交媒体监控</span><span class="chip">数字监控</span><span class="chip">数据保护</span><span class="chip">高风险迁移</span><span class="chip">非自由主义</span><span class="chip">欧盟边境治理</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-16。都柏林圣三一学院助理教授莉兹·卡尔霍恩（Liz Calhoun）在《Journal of Illiberalism Studies》2026年秋季刊发表论文，以欧盟边境与海岸警卫局利用社交媒体数据预测「高风险」迁移模式为案例，分析自由民主制度中的数字监控扩张。作者基于多年公开的官方往来文件，梳理边境局与欧洲数据保护监督员围绕第三国公民社媒数据使用的反复交涉，指出社交平台兴起把言论自由与防范国家越权之间的张力转移到极不稳定的平台治理之上，执法机构得以自行解读并调动平台数据以推进自身议程。研究认为，边境局建立的内部化问责机制意在阻断外部监督机构介入，表明其数据议程已非偶发偏差，而是演变为形式上合法合规、实质却带有非自由主义特征的监控体系。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-16。文章提出一个理解自由民主语境中数字非自由主义实践扩展的分析框架，核心命题是执法机构并非简单绕开法律，而是利用自由制度自身的结构性脆弱点扩大监控权。作者将焦点置于社交媒体与平台治理：平台的内容审核、数据可及性与商业规则高度变动，使言论自由与防止国家权力滥用的传统平衡失去稳固支点，执法部门因而获得更大的解释空间，可将平台上关于第三国公民的公开或半公开信息转化为风险预测素材。实证部分依据已公开的机构文件，重建边境局与欧洲数据保护监督员之间历时数年的往返争辩，涉及以社媒监测识别所谓高风险迁移模式的数据采集与处理。论文的关键观察在于，边境局逐步建立内部化合规与问责安排，把监督逻辑收拢至机构内部，以降低外部数据保护机构的干预能力。作者据此主张，这种内部化机制是判断监控实践性质转变的关键证据：它使本来可能被视作个案越界的数据行动，固化为一种既遵循形式合法性、又弱化外部制衡的常规治理技术。文章为评估欧盟边境数字化与移民风险画像的制度风险提供了法律与治理视角，其结论基于已披露文件的文本分析，并未对具体算法准确率或个案执法后果作量化评估。</p></details>
+  <div class="meta">
+    <span>来源：<b>Journal of Illiberalism Studies（2026年秋季刊，第6卷第3期）</b></span>
+    <span>推荐理由：以官方往来文件为基础考证欧盟边境机构社媒监控的制度演进，视角明确，可为数字边境治理风险提供参考，但属单案例规范性分析。</span>
+    <a href="https://doi.org/10.53483/acty3639" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-3">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.21670/ref.2618196" target="_blank" rel="noopener">美墨边境走私旧车黑市治理</a></h4>
+  </div>
+  <div class="title-en">“Chocolate cars”: a lesser-known black market on the Mexico-United States border</div>
+  <div class="chips"><span class="chip">美墨边境</span><span class="chip">旧车走私</span><span class="chip">非正式经济</span><span class="chip">关税规避</span><span class="chip">双边执法</span><span class="chip">边境治理</span><span class="chip">法治挑战</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-17。华雷斯城自治大学的托尼·帕扬（Tony Payan）与莱斯大学的罗德里戈·蒙特斯·德·奥卡·阿博莱亚（Rodrigo Montes de Oca Arboleya）、阿方索·奥尔蒂斯·布伦纳（Alfonso Ortiz Brenner）在《Estudios Fronterizos》第27卷发表研究，考察美墨边境被称为「巧克力车」的旧车走私黑市。这类多为车龄较长、常属报废或事故修复状态的车辆，从美国未经合法进口程序、未缴纳关税且未满足监管标准即被运入墨西哥。作者结合市场条件建模、促成走私的官方文件梳理与关键行动者深度访谈，分析这一长期被忽视的非正式经济及其边境治理含义。研究发现，此类车辆扰乱墨西哥合法新旧汽车市场，并与更广泛的经济、政治、环境、犯罪及法治挑战相互交织；治理需同时推进监管改革、双边协作以及针对底层社会经济动因的定向干预。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-17。研究以批判性视角切入美墨边境一类鲜少进入政策讨论的跨境非法贸易：被称作巧克力车的美国老旧或报废车辆，通过规避海关申报、关税缴纳与技术合规检验进入墨西哥市场。作者采用混合方法，一方面对黑市运行条件进行建模并梳理为贸易提供便利的制度与官方文件，另一方面与链条上的关键行动者开展访谈，以还原市场的组织方式与激励结构。论文指出，这一现象并非单纯的偷逃税问题，而是嵌入两国边境地区长期存在的监管落差、收入差距与执法资源不均之中。大量低价车辆冲击墨西哥正规新车与二手车经销体系，同时带来道路安全、污染物排放与报废车辆处置等环境外部性；走私链条还为更广泛的跨境有组织非法活动提供物流与腐败土壤，削弱边境法治与公众信任。作者认为，单纯依靠查扣难以奏效，有效治理需要美墨双方协调车辆登记与跨境报废信息、统一或衔接检验与关税规则，并针对需求端的经济动因实施定向措施。该研究的价值在于将边境安全讨论从毒品、人口走私等高显著性议题扩展到日常化的货物非法流动，提示边境治理评估应纳入非正式经济对制度公信力的累积侵蚀。</p></details>
+  <div class="meta">
+    <span>来源：<b>Estudios Fronterizos（第27卷）</b></span>
+    <span>推荐理由：以一手访谈和市场建模揭示美墨边境被忽视的跨境非法贸易类型，实证路径完整，对边境非传统安全治理有补充价值。</span>
+    <a href="https://doi.org/10.21670/ref.2618196" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-4">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1017/rep.2026.10120" target="_blank" rel="noopener">黎巴嫩多姆难民返乡障碍研究</a></h4>
+  </div>
+  <div class="title-en">Architectures of Invisibility: Syrian Dom Refugees in North Lebanon and the Uneven Pathways of Post-Assad Return</div>
+  <div class="chips"><span class="chip">多姆难民</span><span class="chip">黎巴嫩</span><span class="chip">叙利亚返乡</span><span class="chip">无国籍</span><span class="chip">族群歧视</span><span class="chip">人道援助</span><span class="chip">焦点小组</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-23。黎巴嫩美国大学移民研究所的贾斯敏·莉莲·迪亚布（Jasmin Lilian Diab）与阿斯莉·萨班（Asli Saban）在《The Journal of Race, Ethnicity, and Politics》发表研究，考察2024年12月叙利亚政局变动后，黎巴嫩北部叙利亚多姆（Dom）难民对返乡前景的评估。作者于2025年11月至12月在阿卡尔地区开展质性田野调查，包括5场焦点小组、共51名参与者，分析结构性不可见、法律排斥与根深蒂固的歧视如何塑造其日常生存与未来意愿。结果显示，因缺乏民事证件、识字率偏低与族群污名叠加，多姆难民基本被排除在人道援助体系、法律保护框架和正规劳动力市场之外，生计高度不稳定，住房与法律安全感持续恶化；女性承受不成比例的创收与无酬照护负担。研究指出，将叙利亚流离与返乡叙述为均质过程的叙事掩盖了边缘族群的分化处境。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-23。研究以黎巴嫩北部的叙利亚多姆难民为对象，质疑将叙利亚难民返乡视为统一、可逆过程的政策想象。多姆群体处于族群歧视、无国籍状态、性别化剥削与极端社会经济脆弱性的交叉位置，是黎巴嫩难民格局中最被忽视的社群之一。作者基于2025年11月至12月在阿卡尔开展的质性田野调查，组织5场焦点小组讨论，覆盖51名参与者，考察结构性不可见与法律排除如何影响其生存策略与返乡判断。田野材料显示，缺少民事登记与身份证件、低识字率以及持续的族群污名构成相互强化的障碍，使多姆难民既难以进入人道援助登记与法律保护体系，也难以获得正规就业机会，只能依赖高度不稳定的临时生计；不安全住房与法律地位的不确定性进一步把慢性脆弱状态常态化。性别维度加剧了上述不平等，多姆女性在创收与无酬家庭照护之间承担双重压力，其返乡决策也受到家庭安全与证件可获性的制约。文章据此提出，后阿萨德时期的返乡政策若不以族群与证件障碍为起点，将系统性遗漏最弱势群体，并把形式上的自愿返乡转化为新的排斥过程。作者强调样本限于阿卡尔地区，结论不宜直接外推至黎巴嫩其他区域。</p></details>
+  <div class="meta">
+    <span>来源：<b>The Journal of Race, Ethnicity, and Politics</b></span>
+    <span>推荐理由：基于51人焦点小组的一手田野资料，揭示返乡政策中被遮蔽的族群与证件排斥机制，对难民保护评估具有现实启示。</span>
+    <a href="https://doi.org/10.1017/rep.2026.10120" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-5">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.56943/jlte.v5si1.1115" target="_blank" rel="noopener">印尼边境移民裁量权规范重构</a></h4>
+  </div>
+  <div class="title-en">Reconstructing Indonesia&#x27;s Immigration Border Law: Discretion, Legal Certainty, and Accountability</div>
+  <div class="chips"><span class="chip">印尼移民法</span><span class="chip">边境检查</span><span class="chip">行政裁量</span><span class="chip">法律确定性</span><span class="chip">问责机制</span><span class="chip">口岸执法</span><span class="chip">规范法学</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-24。印度尼西亚移民与惩教理工学院的阿尔林·坦布南（Alrin Tambunan）、科斯莫约·蓬科·阿吉（Koesmoyo Ponco Aji）、德维娜·尤卡·乌塔米（Devina Yuka Utami）与阿宁迪托·里兹基·维拉普特拉（Anindito Rizki Wiraputra）在《Journal of Law Theory and Law Enforcement》发表规范法学研究，分析印尼移民边境检查中的行政裁量权及其法治约束。文章指出，2011年第6号《移民法》（经2023年与2024年法律修订）第8、9、13、16、75条及2013年第31号政府条例（经2023年第40号条例修订）确立了实质边境权力，而2014年第30号法律第22至32条仅规定一般行政裁量原则，两者均未对口岸一线检查给出可操作标准。作者以制定法与概念分析结合定性系统—规范方法，提出四层重构模型，主张在法律中厘清权限边界、明确裁量准则并强化程序保障与问责，以兼顾边境响应效率与法律确定性。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-24。研究聚焦移民边境管制的法治张力：国家需要维持口岸查验的即时响应能力，但一线裁量若缺乏明确边界，又会侵蚀法律确定性与可问责性。作者指出，既有的边境合法性研究与一般迁移治理文献尚未提供区分印尼口岸检查中受约束权限、事实判断与行政裁量的教义学框架。为此，文章系统检视2011年第6号《移民法》及其2023年、2024年修订，2013年第31号政府条例及其2023年修订，以及2014年第30号法律关于一般行政裁量的条款，确认前者授予实质边境权力、后者提供一般性裁量规范，却都没有针对口岸检查设定操作标准，形成制度空白。在方法上，研究采用规范法学的制定法路径与概念路径，并辅以定性系统—规范分析，构建四层重构模型：首先在移民基本法中明确各类边境权力的法定边界，其次在2013年第31号政府条例中依2014年第30号法律第24条设定明示的裁量准则，再以标准化理由说明与数字化记录要求约束个案决定，最后通过行政、监察专员与司法审查协同机制提升可审查性。作者认为，该模型可在不削弱边境主权与通关效率的前提下，把个案放行与拒绝决定纳入可预期、可复核的法治轨道。文章属规范建言，尚未以口岸实测数据检验模型的可执行性，其价值主要在于为印尼及周边国家移民边境立法修订提供条文层面的参照。</p></details>
+  <div class="meta">
+    <span>来源：<b>Journal of Law Theory and Law Enforcement</b></span>
+    <span>推荐理由：逐条核对印尼移民与行政法条文，提出可操作的裁量权规范重构方案，对口岸执法的法治化具有参考价值。</span>
+    <a href="https://doi.org/10.56943/jlte.v5si1.1115" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-6">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1080/15562948.2026.2781241" target="_blank" rel="noopener">希腊庇护治理与难民就业困境</a></h4>
+  </div>
+  <div class="title-en">From Reception to Precarity: How Asylum Governance Shapes Refugee Labour-Market Incorporation in Greece</div>
+  <div class="chips"><span class="chip">希腊庇护制度</span><span class="chip">难民就业</span><span class="chip">接待设施</span><span class="chip">语言障碍</span><span class="chip">证件不确定</span><span class="chip">非正规就业</span><span class="chip">质性访谈</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-29。希腊雅典哈罗科皮奥大学地理系的瓦西利基·阿普·卡科西穆（Vasiliki Ap. Kakosimou）在《Journal of Immigrant &amp; Refugee Studies》发表研究，基于2022年2月至2023年6月在希腊四处大陆接待设施开展的79次质性访谈（含52名设施居民、23名工作人员与4名移民与庇护行政部门高级官员），分析庇护治理如何塑造难民融入劳动力市场的过程。文章主张，就业不稳定源自法律身份、接待安排、行政障碍、薄弱的就业中介与有限制度支持之间的相互作用；语言构成通往雇主、信息、服务与社会网络的基础设施。研究发现，指引碎片化、证件不确定、技能认证不足以及获得庇护身份后的骤然过渡，共同制约稳定就业，反而推动非正规就业与继续迁移。作者据此提出，有效融入需要将接待、语言供给与就业支持衔接为协调体系。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-29。研究以希腊四处难民接待设施为田野点，在2022年2月至2023年6月完成79次质性访谈，覆盖52名设施居民、23名工作人员与4名移民与庇护行政部门高级官员，追踪庇护申请与认定阶段制度安排对难民就业路径的塑形作用。作者挑战将就业困难简单归因于个人技能或语言水平的解释，提出不稳定就业是多重制度接口失灵的复合结果：法律身份的暂时性限制求职范围，接待体系内部指引分散且信息不一致，行政程序造成证件与许可的不确定性，劳动力市场中介缺位，而机构支持强度在正式获得庇护身份后反而骤降，形成所谓认定后的过渡断层。语言在研究中不仅是沟通技能，更被视为接入雇主、劳动力市场信息、公共服务与社会关系的制度性基础设施，其供给不足会放大其他障碍。受访者因难以获得稳定合同与技能认定，往往转向非正规工作，或在跨境流动中继续寻找更有利的庇护与生计条件。文章的政策含义在于，接待、语言培训与就业服务不能彼此割裂，而应形成从安置到长期就业的连续支持链，并特别关注庇护决定作出后的衔接窗口。作者亦提示，单次访谈资料反映特定时期与设施情境，不宜直接外推至希腊全部地区。</p></details>
+  <div class="meta">
+    <span>来源：<b>Journal of Immigrant &amp; Refugee Studies（Taylor &amp; Francis）</b></span>
+    <span>推荐理由：以79次一手访谈支撑，将庇护治理与非正规就业、二次流动相联系，对欧盟难民融入政策具实证价值。</span>
+    <a href="https://doi.org/10.1080/15562948.2026.2781241" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-7">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1080/08865655.2026.2777370" target="_blank" rel="noopener">梅利利亚与兰佩杜萨纪念政治</a></h4>
+  </div>
+  <div class="title-en">The Border Remembers: Civil Society&#x27;s Commemorative Acts in the Mediterranean Borderlands of Melilla and Lampedusa</div>
+  <div class="chips"><span class="chip">兰佩杜萨</span><span class="chip">梅利利亚</span><span class="chip">边境纪念</span><span class="chip">公民社会</span><span class="chip">边境景观</span><span class="chip">安全化</span><span class="chip">集体记忆</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-18。瑞士纳沙泰尔大学瑞士移民与人口研究论坛的安娜·马里诺（Anna Marino）在《Journal of Borderlands Studies》发表比较研究，分析西地中海与中地中海两处边境地带的公民社会纪念行动：2013年10月3日兰佩杜萨沉船事件纪念与2022年6月24日梅利利亚事件纪念。研究结合两地民族志观察及对公民社会行动者言论行为与符号实践的诉求分析，以边境景观视角考察纪念如何成为叙述和重释边界的实践。文章指出，两类叙事不同程度提供了相对于危机化报道的替代框架：梅利利亚明确质疑危机与安全化框定，指认责任并要求正义；兰佩杜萨侧重维护遇难者尊严、抵抗其被抹除，却在一定程度上延续人道主义话语。两地行动者均试图把移民身份重新嵌入当地边境社会的地方认同。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-18。研究将纪念仪式视作边境政治的组成部分，而非单纯哀悼活动，比较兰佩杜萨2013年10月3日沉船纪念与梅利利亚2022年6月24日事件纪念两起案例。方法上，作者在两地开展民族志观察，记录仪式中的言论行为、标语与象征实践，并分析公民社会行动者借由这些符号性行动提出的责任归属与正义诉求；理论框架采用边境景观路径，强调边界不仅由管控设施界定，也由叙事与记忆不断重释。比较发现，两地叙事对主流危机化报道的抵抗程度存在差异：梅利利亚的纪念行动明确拒绝将事件简化为突发危机或安全威胁，直接指认制度性责任并要求问责与司法调查；兰佩杜萨的纪念重在赋予遇难者姓名与尊严、反对死亡被统计化抹除，但部分仍沿用把移民定位为受难者的人道主义语汇，较少触及政策责任。尽管策略不同，两地行动者都试图把移民重新写入当地社区的地方身份，使边境社会承认自身与迁移历史的关联。文章据此说明，记忆政治是理解地中海边境治理合法性与社会争议的重要维度，也是观察公民社会如何重塑边境意义的一条路径。</p></details>
+  <div class="meta">
+    <span>来源：<b>Journal of Borderlands Studies（Taylor &amp; Francis）</b></span>
+    <span>推荐理由：以两地民族志与符号实践比较揭示边境记忆政治的分化，为理解地中海边境安全化争议提供文化治理视角。</span>
+    <a href="https://doi.org/10.1080/08865655.2026.2777370" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-8">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1057/s41599-026-09681-9" target="_blank" rel="noopener">气候致女性迁移驱动因素综述</a></h4>
+  </div>
+  <div class="title-en">Drivers of climate-induced female migration: a scoping review of global evidence</div>
+  <div class="chips"><span class="chip">气候迁移</span><span class="chip">性别不平等</span><span class="chip">女性迁移</span><span class="chip">范围综述</span><span class="chip">水资源稀缺</span><span class="chip">生计不安全</span><span class="chip">治理失灵</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-30。拉合尔大学拉合尔研究分析研究所的萨普娜·穆姆塔兹（Sapna Mumtaz）与赛义德·拉加布·阿里（Syed Raghab Ali），以及马来西亚苏丹再纳阿比丁大学的哈菲扎·阿纳姆·马苏德（Hafiza Anam Masood）在《Humanities and Social Sciences Communications》发表范围综述，系统梳理2010至2025年关于气候致女性迁移驱动因素的全球证据。研究遵循PRISMA-ScR框架与阿克西与奥马利方法，检索Scopus、Web of Science、Taylor &amp; Francis Online、OpenAlex、Dimensions、PubMed与CORE等数据库，并辅以机构报告与参考文献手工检索，最终纳入16项研究。主题分析识别出六类驱动：环境冲击与退化、生计与经济不安全、水资源与资源稀缺、社会文化与性别角色、安全与心理福祉、制度与治理失灵。作者强调，环境变化极少构成迁移的唯一原因，其影响经由性别不平等、家庭内部权力关系与资源获取差异传导；现有研究多集中于南亚且以质性方法为主，其他区域尚待补充。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-30。综述针对气候与迁移研究中长期存在的性别盲区，以女性为分析中心，回答环境、社会经济与制度因素如何共同影响气候相关女性迁移。研究按PRISMA-ScR规范与阿克西与奥马利的范围综述流程，覆盖2010至2025年同行评议文献，跨七个数据库检索并补充机构报告与引文追溯，最终纳入16项研究进入综合。主题分析归纳出六条相互交织的驱动路径：极端环境冲击与生态退化、家庭生计与经济不安全、水资源与资源稀缺、社会文化规范与性别角色分工、人身安全及心理福祉考量，以及制度与治理失灵。作者以女性主义政治生态学与交叉性视角解释，环境变化本身很少单独触发迁移，其作用往往通过家庭内部权力结构、资源获取差异与照护责任分配被放大或缓冲，因此同一环境冲击对男女的迁移后果并不对称。综述同时指出证据地理分布明显偏重南亚，研究方法以质性为主，缺乏其他区域与量化比较，未来需扩展跨区域与混合方法研究。该文对把性别维度纳入气候流离风险预测与适应性政策具有方法学参考意义。</p></details>
+  <div class="meta">
+    <span>来源：<b>Humanities and Social Sciences Communications（Nature Portfolio）</b></span>
+    <span>推荐理由：采用规范范围综述方法系统汇总十六项研究的性别化驱动证据，并明确指出区域与方法缺口，适合作为气候迁移政策参考。</span>
+    <a href="https://doi.org/10.1057/s41599-026-09681-9" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-9">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.15507/2413-1407.26344.732-751" target="_blank" rel="noopener">欧洲国家遣返接收机制效能评估</a></h4>
+  </div>
+  <div class="title-en">Readmission as a Tool for Managing Migration Processes in European Countries</div>
+  <div class="chips"><span class="chip">遣返接收</span><span class="chip">非正规迁移</span><span class="chip">欧盟移民法</span><span class="chip">第三国协议</span><span class="chip">中地中海路线</span><span class="chip">人权保障</span><span class="chip">比较法</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-30。俄罗斯科学院非洲研究所的加利娜·M·西多罗娃（Galina M. Sidorova）在《Russian Journal of Regional Studies》第34卷第4期（第732–751页）发表比较法研究，评估遣返接收机制在管理欧洲非正规迁移中的作用与效能。研究以比荷卢三国与意大利的国内立法、双边及欧盟遣返协议，以及国际移民组织、联合国难民署、非洲联盟与欧盟边境与海岸警卫局文件和统计数据为经验基础，采用比较法学、事件分析与交叉引证方法。结果显示，欧盟内部遣返程序比依托第三国协议的遣返更快，后者受法律框架薄弱与行政壁垒制约；截至2025年2月，欧盟非正规越境下降25%至约2.5万例，但中地中海路线上升48%。意大利与比利时案例显示，部分国家拒收本国公民，资金与证件持续短缺，一些由边境局促成的安排亦缺乏正式国际协定地位。作者认为，遣返接收可助力稳定迁移态势，但并非万能工具，须与重返社会融合、签证与贸易激励及人权保障协同。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-30。文章将遣返接收置于欧洲非正规迁移治理框架中考察，关注其法律效力、执行效率与人权合规之间的张力。经验材料涵盖比荷卢三国与意大利的国内立法、欧盟及双边遣返协议，以及国际移民组织、联合国难民署、非洲联盟与欧盟边境与海岸警卫局的公开文件与统计，方法上综合比较法分析、事件分析与交叉引证。研究发现，欧盟成员国之间的遣返程序依托较成熟的共同规则，执行速度明显快于与第三国签署的接收协议，后者常因条约约束力不足、身份认定争议与行政协作障碍而受阻。统计层面呈现分化态势：截至2025年2月，欧盟非正规越境总量较此前下降约25%至2.5万例左右，但中地中海路线逆势上升48%，说明总量下降并未均匀反映在主要通道上。意大利与比利时案例进一步暴露系统性瓶颈，包括原籍国拒收本国公民、遣返资金与旅行证件短缺，以及部分经边境局推动的安排不具备正式国际协定地位。学界对遣返接收的评价亦存在分歧，一派视其为兼顾人道与效率的工具，另一派强调其对难民保护义务的潜在风险。作者结论是，遣返接收只能作为组合政策的一环，需与重返社会融合支持、签证与贸易激励以及人权监督配套，方能形成可持续治理效果。</p></details>
+  <div class="meta">
+    <span>来源：<b>Russian Journal of Regional Studies（第34卷第4期）</b></span>
+    <span>推荐理由：基于多国立法与国际组织文件开展比较法评估，并有具体通道数据支撑，对欧盟遣返机制局限的归纳较为平衡。</span>
+    <a href="https://doi.org/10.15507/2413-1407.26344.732-751" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+<article class="item" id="item-research-10">
+  <div class="item-head">
+    <span class="rate" title="推荐指数">★★★★☆</span>
+    <h4><a href="https://doi.org/10.1111/anti.70266" target="_blank" rel="noopener">英国难民仓储基础设施劳工研究</a></h4>
+  </div>
+  <div class="title-en">Becoming Invisible Infrastructure: Refugees, Racialisation and Infrastructural Labour</div>
+  <div class="chips"><span class="chip">难民就业</span><span class="chip">基础设施劳工</span><span class="chip">仓储物流</span><span class="chip">种族化</span><span class="chip">不可见化</span><span class="chip">英国移民政策</span><span class="chip">劳动权益</span></div>
+  <p class="summary"><b>内容提要</b>　发布12-27。艾丹·莫塞尔森（Aidan Mosselson）在《Antipode》第59卷第1期发表论文，以英国难民在配送中心与仓库的工作经历为素材，论证基础设施劳工具有强化种族化身份与社会分工的本体属性。文章将「不可见化」置于被迫流离者所遭受的种族化去人性化过程之中：在英国，难民被要求通过劳动证明自身存在的正当性，但仓储岗位却使其在城市公共视野中消失，工作时间反社会、作业场所隐蔽，高强度体力消耗同时造成身体损伤。作者认为，难民由此被纳入支撑英国社会秩序的基础设施，成为不可见、可弃置且人格地位始终暂定的劳动力，进而揭示就业融入叙事中被忽略的隐性代价。</p>
+  <details class="brief"><summary>📋 详细简报</summary><p>发布12-27。论文从英国难民在配送中心与仓库务工的具体经验出发，提出基础设施劳工并非中性的就业类别，而是带有特定本体属性的社会关系，会调用并固化种族化身份与分工。作者把不可见化界定为被迫流离者遭受种族化去人性的重要机制：在英国政策语境中，难民须以劳动来证明自己值得留在社会，就业因而被塑造为获取社会价值的必经路径；然而当这条路径指向仓储与物流环节时，劳动反而把人推向公共视野之外。受访者多在非正常时段、远离社区视线的场所作业，重复且高强度的体力要求持续损耗身体，使其在支撑城市日常运转的同时被剥夺可见性与社会承认。文章据此指出，难民被整合进英国社会秩序的基础设施层，却以可替代、可耗损、人格地位始终临时的方式存在，就业融入与永久归属之间并不存在自动转化关系。研究把劳动过程、空间遮蔽与身份政治结合起来，为评估难民就业政策提供了超越就业率指标的政治地理学视角，强调应关注岗位质量、职业健康与公共可见性，而非仅以进入劳动力市场视为融入成功。</p></details>
+  <div class="meta">
+    <span>来源：<b>Antipode（第59卷第1期）</b></span>
+    <span>推荐理由：发表于地理学高水平期刊，将难民就业与种族化基础设施劳动关联，补充了以就业率为主的融入评估视角。</span>
+    <a href="https://doi.org/10.1111/anti.70266" target="_blank" rel="noopener">原文链接 ↗</a>
+    <a href="#overview" class="back">返回态势 ↑</a>
+  </div>
+</article>
+    <div class="sec-foot"><a href="#sec-research" class="collapse-btn" data-collapse="sec-research">▴ 收起本板块</a></div>
+  </div>
+</details>
+  <footer>全球移民与边境安全态势感知日报 · 生成时间 2026-12-31 00:03 · 数据仅供研究参考，观点以原文为准</footer>
+</div>
+<button id="toTop" title="回到顶部">↑</button>
+<script>
+(function() {
+  var secs = Array.prototype.slice.call(document.querySelectorAll('details.section'));
+  // 手风琴：展开一个板块时，自动收起其余板块（解决移动端上方板块无法收起的问题）
+  secs.forEach(function(d) {
+    d.addEventListener('toggle', function() {
+      if (d.open) {
+        secs.forEach(function(o) { if (o !== d) o.open = false; });
+        // 收起上方板块后页面高度变化，滚动对齐当前板块头部
+        setTimeout(function() {
+          var top = d.getBoundingClientRect().top + window.pageYOffset - 52;
+          window.scrollTo({ top: top, behavior: 'smooth' });
+        }, 60);
+      }
+    });
+  });
+  // 锚点跳转（导航条/Top榜/收起按钮）：自动展开目标板块，或收起当前板块
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if (!el) return;
+    e.preventDefault();
+    if (a.hasAttribute('data-collapse')) {
+      el.open = false;
+      var top = el.getBoundingClientRect().top + window.pageYOffset - 52;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+      return;
+    }
+    var sec = el.closest ? (el.matches('details.section') ? el : el.closest('details.section')) : null;
+    if (sec && !sec.open) sec.open = true;
+    setTimeout(function() {
+      var top = el.getBoundingClientRect().top + window.pageYOffset - 52;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    }, 60);
+  });
+  // 默认展开第一个板块（桌面宽屏），手机端全部收起以便总览
+  if (window.innerWidth >= 768 && secs.length) secs[0].open = true;
+  // 回到顶部按钮
+  var btn = document.getElementById('toTop');
+  window.addEventListener('scroll', function() {
+    btn.style.display = window.pageYOffset > 600 ? 'block' : 'none';
+  });
+  btn.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+})();
+</script>
+<script>
+(function(){
+  var TODAY = [{"a": "item-global_migration-1", "t": "吉尔吉斯斯坦禁外籍人士代孕", "e": "Kyrgyzstan Backs Ban on Surrogacy for Foreigners After Babies Found in Raids", "s": "全球移民管理热点", "r": 4, "k": ["吉尔吉斯斯坦", "代孕禁令", "外国公民", "辅助生殖", "比什凯克", "人口贩运", "立法"], "src": "路透社（U.S. News & World Report转载）", "u": "https://www.usnews.com/news/world/articles/2026-12-30/kyrgyzstan-backs-ban-on-surrogacy-for-foreigners-after-babies-found-in-raids", "sum": "事件12-30、报道12-30。吉尔吉斯斯坦议会12月30日通过法案，禁止外国公民在该国使用代孕母亲及辅助生殖技术，本国公民代孕仍属合法，法案预计由总统扎帕罗夫签署生效。此前执法部门在首都比什凯克一处私人住宅突击搜查发现22名由代孕母亲所生婴儿，年龄从新生儿至5个月不等；12月29日当局另行发现10名婴儿，已启动刑事调查并逮捕2人，其中一人是前外交部长艾达尔别科夫的妻子。艾达尔别科夫称妻子被捕系政治迫害。格鲁吉亚议员本月亦投票全面禁止代孕，理由是存在人口贩运及剥削妇女儿童风险。", "b": "事件12-30、报道12-30。据路透社12月30日比什凯克报道，吉尔吉斯斯坦议会当日通过法案，禁止外国公民在吉境内使用代孕母亲服务及辅助生殖技术，而代孕对本国公民仍保持合法。法案在议会获批后，预计将由总统扎帕罗夫签署成为法律。这一立法进展紧随系列突击搜查：执法部门此前在比什凯克一处私人住宅发现22名代孕所生婴儿，年龄介于新生儿至5个月大，随后展开刑事调查并逮捕两人；12月29日，当局又通报另行发现10名婴儿。被逮捕者中包括前外交部长、扎帕罗夫批评者艾达尔别科夫的妻子，艾达尔别科夫将其称为政治迫害，并提及2027年1月27日总统选举背景；扎帕罗夫未就逮捕公开置评。路透社同时指出，代孕在多个欧盟国家被禁止，在前苏联地区争议日增；格鲁吉亚议员本月也投票决定全面禁止代孕服务，所列理由包括人口贩运以及剥削儿童和妇女的风险。对外国人而言，该法案意味着跨境辅助生殖服务通道被正式收紧，属涉及外籍人员在居留国法律准入边界的新规，其执行效果仍取决于后续配套与执法细则。"}, {"a": "item-global_migration-2", "t": "菲移民局逮捕二十二名违规外籍人", "e": "Philippine Immigration Bureau Announces Arrest of 22 Foreign Nationals Including 14 Chinese", "s": "全球移民管理热点", "r": 3, "k": ["菲律宾", "移民局", "逾期逗留", "非法务工", "遣返程序", "联合执法", "岁末行动"], "src": "中国侨网综合（凤凰网转载）", "u": "https://news.ifeng.com/c/8zHXFCehOqy", "sum": "事件12-14至12-17、12-30通报新进展、报道12-30。菲律宾移民局12月30日通报，该局情报处于12月14日至17日在全国开展岁末执法行动，共逮捕22名涉嫌违反移民法规的外国人，其中14名为中国公民，另有4名印度公民、2名英国公民、1名韩国公民和1名伊朗公民。行动由移民局与菲律宾武装部队、国家警察联合执行，覆盖13个省市，旨在落实总统马科斯加强边境安全与移民执法的要求。被捕原因涉及逾期逗留、未经许可工作、未持有效证件及提供虚假信息等，截至通报时22人仍被羁押等待遣返程序，尚未公布遣返时间。", "b": "事件12-14至12-17、12-30通报新进展、报道12-30。据中国侨网综合消息，菲律宾移民局12月30日发布通报，披露该局情报处此前于12月14日至17日在全国范围开展的岁末移民执法行动结果：共逮捕22名涉嫌违反移民法规的外籍人员，涉及五个国籍，分别为14名中国公民、4名印度公民、2名英国公民、1名韩国公民及1名伊朗公民。情报处处长小马纳汉向移民局局长维亚多报告了行动情况。此次行动由移民局联合菲律宾武装部队与国家警察实施，范围覆盖13个省市，系落实总统马科斯关于加强边境安全和移民执法的指示。通报称，被捕人员涉嫌逾期逗留、未经许可工作、未持有有效证件、提供虚假信息及其他可构成遣返理由的情形，但未逐一说明每人的具体违规项。同期移民局还公布数起个案，包括12月14日在薄荷岛落网的工作签证与就业许可过期者、在达沃西省因旅游类外国人登记身份证过期且无有效工作签证被捕者，以及12月15日在东萨马省因签证2025年2月已过期被捕的英国公民；通报未明确这三起个案是否计入22人总数。维亚多在12月30日通报中警告，执法部门将持续依情报追查、逮捕并遣返违反居留规定的外国人。截至通报发布，22人仍全部羁押等待遣返程序，具体时间安排尚未公布。"}, {"a": "item-global_migration-3", "t": "泰北榄逮捕逾期居留近三年嫌犯", "e": "Chinese Crypto Money Laundering Suspect Arrested over Visa Overstay", "s": "全球移民管理热点", "r": 3, "k": ["泰国", "北榄府", "逾期居留", "国际刑警红色通报", "加密货币洗钱", "新年前执法", "移民法"], "src": "Khaosod English", "u": "https://www.khaosodenglish.com/news/2026/12/30/chinese-crypto-money-laundering-suspect-arrested-over-visa-overstay", "sum": "事件12-30、报道12-30。泰国北榄府移民警察12月30日在新年打击外籍人员移民违法专项行动中逮捕一名44岁中国籍男子，查明其居留许可已于2024年1月24日到期，累计逾期停留1069天，并涉国际刑警组织红色通报，关联疑似加密货币洗钱网络。警方依1979年移民法第81条以逾期居留罪名起诉，随后移交科坎县警察局继续办理；截至发稿，官方尚未公布红色通报发出国及具体涉案金额。", "b": "事件12-30、报道12-30。据Khaosod English 12月30日北榄府报道，泰国北榄府移民警察在新年针对外籍人员移民违法的专项行动中逮捕一名44岁中国籍男子，身份为Li Dongxu。行动由北榄府移民警察负责人Sumet Jenwongphithak指挥，警方在其位于北榄府的一处住所查获嫌疑人；移民记录显示其在泰合法停留期限已于2024年1月24日届满，累计逾期1069天，约合两年十一个月。进一步核查发现，该人同时为国际刑警组织红色通报对象，关联疑似加密货币洗钱网络。警方依1979年移民法第81条指控其逾期居留，随后移交北榄府科坎县警察局调查。截至当日，官方尚未披露红色通报的申请国、具体境外罪名、涉案加密资产金额或引渡时间表，也未宣布其他逮捕。此案显示泰国在岁末节点将居留状态核查与国际通缉信息比对结合的执法路径。"}, {"a": "item-global_migration-4", "t": "两联合国机构介入甲米获救者保护", "e": "UNHCR and IOM Commend Thai Authorities' Rescue Efforts and Underscore Protection Needs Following Krabi Incident", "s": "全球移民管理热点", "r": 4, "k": ["联合国难民署", "国际移民组织", "泰国甲米", "罗兴亚难民", "人口贩运", "不推回原则", "保护筛查"], "src": "国际移民组织泰国办事处（IOM Thailand）", "u": "https://thailand.iom.int/news/unhcr-and-iom-commend-thai-authorities-rescue-efforts-and-underscore-protection-needs-following-krabi-incident", "sum": "事件12-17起持续、12-30新进展、报道12-30。联合国难民署与国际移民组织12月30日通报，已派工作组赴泰国南部甲米府，为近期在沿海岛屿发现的240名获救人员提供衣物、卫生包与翻译等紧急支持，并于当日与甲米府省长及地方当局会晤。获救者包括罗兴亚难民和孟加拉国公民，系12月17日两名孟加拉国公民逃离拘禁游上岸后引发搜救行动被发现；初步报告显示他们曾被许诺继续转送，随后遭限制人身自由并承受严重匮乏。两机构强调不推回原则，呼吁公平筛查与区域合作，并称2025年安达曼海与孟加拉湾近900名罗兴亚难民死亡或失踪，2026年至10月已再录得至少823人。", "b": "事件12-17起持续、12-30新进展、报道12-30。国际移民组织泰国办事处12月30日发布与联合国难民署的联合通报，称两机构已向泰国南部甲米府派出工作组，评估240名获救人员的人道与保护需求，并在甄别过程中提供衣物、卫生用品包及口译服务。当日两机构与甲米府省长及地方官员会面，肯定泰国政府迅速营救并将人员转移至安全地带；泰方已开展健康检查，并依反贩运法推进受害者识别，当地社区亦捐赠食品与物资。通报回顾，12月17日两名孟加拉国公民据报逃离拘禁游上岸，触发泰方搜救，进而在多处地点发现240人，其中包括罗兴亚难民和孟加拉国公民；初步报告显示，这些人曾被告知可获得继续转送，之后却被限制自由并遭受严重剥夺。联合国难民署驻泰代理代表甘·舒姆表示，罗兴亚难民持续逃离迫害，必须受到保护免遭强制遣返；移民组织驻泰团长坦娅·帕奇菲科指出，营救只是关键第一步，获救者需要照护、可理解语言的信息与保护，无论国籍或身份。两机构对拘禁、虐待与勒索报告表示关切，强调公平有效的甄别程序与不推回原则，任何遣返须自愿、安全、有尊严并经过个体保护评估。通报并称，2017年以来逾百万罗兴亚难民逃离缅甸，2025年安达曼海和孟加拉湾近900人死亡或失踪，2026年至10月至少再录得823人，呼吁加强区域搜救、庇护准入与打击贩运网络合作。"}, {"a": "item-global_migration-5", "t": "韩国拟推国际学生签证新措施", "e": "Seoul to introduce new student visa policy to cultivate foreign talent, meet local labor needs", "s": "全球移民管理热点", "r": 4, "k": ["韩国", "法务部", "国际学生", "留学目的审查", "理工人才", "签证转换", "制造业缺工"], "src": "韩联社", "u": "https://en.yna.co.kr/view/AEN20261230006900315", "sum": "事件12-30、报道12-30。韩国法务部12月30日在首尔简报会宣布国际学生签证新措施，包括入境时严查留学目的，并为符合本土产业用工需求的毕业生留韩就业与定居提供支持。具体措施允许取得韩国高校理工类学位的外籍学生，在满足语言水平等资格后，由就读学位课程的D-2签证转为技术专业岗位E-7签证，进入制造业等劳动力短缺领域工作，同时尽量减少对本地求职者的冲击。韩国国家数据处本月21日数据显示，截至今年5月，在韩居留的15岁以上外籍人员达180.2万人，同比增6.5%，其中就业者118万人、同比增6.4%，44.3%在采矿业和制造业就业。此举与此前以引进低技能外籍劳工为主的路径形成区分，反映韩国引才结构向理工专业技术人才倾斜。", "b": "事件12-30、报道12-30。据韩联社12月30日首尔报道，韩国法务部当日举行简报会，公布面向国际学生的签证新政策，意在培育和留住外籍人才，与此前以引进低技能外籍劳工为主的路径有所区别。具体安排包括三方面：一是在外籍学生入境环节加强对其留学目的的审查；二是为毕业后符合韩国本土产业劳动力需求的外籍留学生提供留韩就业与定居支持；三是调整签证衔接路径，允许从韩国高校取得理工类学位的外籍学生，在达到语言水平等要求后，由学位课程D-2签证转换为面向专业技术岗位的E-7签证。法务部称，这使相关毕业生得以作为专业技术人才进入制造业等存在用工缺口的行业，同时最大限度降低对本地求职者的影响。新华社同日转引韩联社报道并补充，韩国国家数据处12月21日发布的数据显示，截至今年5月，在韩居留的15岁以上外籍人员为180.2万人，同比增加6.5%；其中就业人数118万人，同比增加6.4%，44.3%集中在采矿业和制造业，其次为批发零售、住宿、餐饮及公共服务业。"}, {"a": "item-global_migration-6", "t": "中国香港公布指定培训签证安排", "e": "Government announces implementation arrangements of Designated Training Programme visa category", "s": "全球移民管理热点", "r": 4, "k": ["中国香港", "指定培训计划", "签证类别", "入境事务处", "区域培训中心", "实习限制", "留港就业限制"], "src": "中国香港特区政府新闻公报", "u": "https://www.info.gov.hk/gia/general/202612/30/P2026123000449.htm", "sum": "事件12-30、报道12-30。中国香港特区政府12月30日公布「指定培训计划」签证类别实施方案，由保安局及入境事务处优化入境政策，容许经政府政策局或部门认可的指定培训机构与课程招收非本地学员，助力中国香港发展为区域培训中心。申请人须年满18岁并符合一般入境要求，由获认可机构担任保证人，逗留期限按课程修业期核定且一般不超过12个月，不得带同受养人；除课程实习外不得从事有薪或无薪工作，实习须为技术员级别以上且不超过总时数三成，亦不设留港就业安排。政府预计2027年第一季公布认可机构与课程并接受签证申请。", "b": "事件12-30、报道12-30。中国香港特区政府12月30日16时20分发布新闻公报，公布「指定培训计划」签证类别的实施方案。该签证类别源自2026年《施政报告》，旨在配合中国香港发展为区域培训中心，深化与内地及「一带一路」国家或地区的交流联系，并发挥本地行业特定培训优势。公报强调，该安排由保安局及入境事务处共同推动，定位为便利非本地人士来港参加认可全日制培训，并非引入外来人才的措施；参与机构与课程须先获所属行业相关政策局或部门认可，审核重点包括是否符合政策目标与行业发展需要、机构培训能力及课程质素，并设多部门把关机制，防止影响本地培训机会或滋生非法就业等滥用风险。具体条件包括：申请人须年满18岁、无保安理由拒绝入境并能负担在港费用，由获认可培训机构担任保证人，提交申请前六个月内未曾获发同类签证；入境处按课程实际修业期批出相应逗留期限，一般不超过12个月；不得携带受养人；除课程组成部分的实习外不得接受任何有薪或无薪雇佣工作，亦不得开办或参与业务，实习一般须达技术员级别或以上且时长不超过课程总时数三成；完成培训后不设留港就业安排，拟留港发展者须另行申请其他入境安排。政府预计2027年第一季开始公布指定培训机构与课程，并接受获录取非本地学员的签证或进入许可申请，详情载于入境事务处专题网页。"}, {"a": "item-global_migration-7", "t": "中国香港与意大利启动工作假期计划", "e": "Commencement of Hong Kong/Italy Working Holiday Scheme", "s": "全球移民管理热点", "r": 3, "k": ["中国香港", "意大利", "工作假期计划", "青年流动", "短期工作", "入境事务处", "2027年1月1日"], "src": "中国香港特区政府新闻公报", "u": "https://www.info.gov.hk/gia/general/202612/30/P2026122900254.htm", "sum": "事件12-30、报道12-30。中国香港特区政府12月30日公布，中国香港与意大利双边工作假期计划将于2027年1月1日起接受申请。该计划允许两地青年赴对方经济体旅游及逗留最多12个月，期间可从事短期工作以赚取旅费，或修读短期课程，以扩阔视野并体验不同文化。中国香港申请人可查阅意大利驻中国香港总领事馆网页了解签证手续，意大利申请人可查阅中国香港入境事务处网页。自2001年起，中国香港已先后与新西兰、澳大利亚、爱尔兰、德国、日本、加拿大、韩国、法国、英国、奥地利、匈牙利、瑞典、荷兰及意大利实施工作假期计划，至今已有逾11万名中国香港青年参与。", "b": "事件12-30、报道12-30。中国香港特区政府12月30日11时发布新闻公报，宣布中国香港与意大利双边工作假期计划将于2027年1月1日（星期五）起接受申请。按计划安排，两地青年可前往对方经济体旅游及逗留最多12个月，期间可从事短期工作以赚取旅费及（或）修读短期课程，旨在扩阔视野、体验不同文化，并促进两地青年往来。签证申请渠道方面，中国香港申请人须浏览意大利驻中国香港总领事馆网页了解办理程序，意大利申请人则可浏览中国香港入境事务处网页查询签证要求。公报回顾，自2001年起，中国香港已先后与新西兰、澳大利亚、爱尔兰、德国、日本、加拿大、韩国、法国、英国、奥地利、匈牙利、瑞典、荷兰及意大利共14个经济体实施工作假期计划，至今已有逾11万名中国香港青年参与；计划详情载于中国香港劳工处专题网页。"}, {"a": "item-border_security-1", "t": "斯里兰卡海军逮捕十名印度渔民", "e": "Sri Lankan Navy Arrests Ten Indian Fishermen; Seizes Boats", "s": "全球边境安全热点", "r": 3, "k": ["斯里兰卡海军", "印度渔民", "国际海上边界线", "越界捕鱼", "坎凯桑图赖港", "贾夫纳", "渔业纠纷"], "src": "The New Indian Express（引述斯里兰卡海军声明）", "u": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/30/sri-lankan-navy-arrests-ten-indian-fishermen-seizes-boats", "sum": "事件12-30、报道12-30。斯里兰卡海军12月30日凌晨约1时在印度泰米尔纳德邦科迪亚卡赖以东海域拦截一艘机动渔船，以涉嫌越过国际海上边界线在斯领海捕鱼为由逮捕船上10名渔民并扣押渔船，随后带往斯里兰卡坎凯桑图赖港。据《新印度快报》引述斯里兰卡海军官网声明，被扣者中9人来自纳加帕蒂南县、1人来自图蒂科林，渔民于12月27日从阿卡拉伊佩泰渔港出海。海军称渔民与船只将移交贾夫纳渔业督察作进一步法律处理。", "b": "事件12-30、报道12-30。据《新印度快报》12月30日报道，斯里兰卡海军于当日凌晨约1时在印度泰米尔纳德邦科迪亚卡赖以东海域拦截一艘机动渔船，指其越过国际海上边界线进入斯里兰卡水域捕鱼，逮捕船上全部10名渔民并扣押船只，将人船一并带至坎凯桑图赖港。报道引述斯里兰卡海军官网声明称，被扣人员与船只将移交贾夫纳渔业督察依程序采取进一步法律行动。该船渔民于12月27日从阿卡拉伊佩泰渔港出海，另据《印度教徒报》报道则为12月28日出海；10人中9人来自纳加帕蒂南县，1人来自图蒂科林，名单包括维贾亚潘迪、拉梅什、卡马尔拉杰、塞尔瓦马尼、萨蒂亚西兰、萨蒂什、西瓦巴兰、维贾亚库马尔及阿尔伯特等。事件延续印斯两国围绕帕尔克海峡传统渔场与海上划界的长期争议。此类海上执法行动通常涉及渔船扣押与外交沟通，是南亚海域边境安全与民生交叉的典型议题；本次逮捕与扣押发生在窗口期内，相关信息由斯方官方声明与印度主流媒体交叉印证。"}, {"a": "item-border_security-2", "t": "越中边防季度会谈签署备忘录", "e": "A Cluster of 12 Vietnamese Border Guard Posts Held Regular Talks with Chinese Border Management Forces", "s": "全球边境安全热点", "r": 4, "k": ["越南边防", "百色边境管理支队", "季度会谈", "合作备忘录", "双边巡逻", "非法出入境", "界碑"], "src": "越南.vn（引述高平报 Báo Cao Bằng）", "u": "https://www.vietnam.vn/en/cum-12-don-bien-phong-viet-nam-hoi-dam-dinh-ky-voi-luc-luong-quan-ly-bien-gioi-trung-quoc", "sum": "事件12-30、报道12-30。越南高平省与宣光省12个边防哨所代表12月30日在蜀凡坊与中国百色边境管理支队举行2026年第四季度例行会谈并签署合作备忘录。双方评估2026年9月以来边境管控协作成效：共组织9次双边巡逻、136名官兵参与、踏查51块界碑；协调核查、遣返和接收非法出入境人员16起191人；12月24日还联合开展阻止非法出入境演练。双方同意强化热线与函件联络、复杂地段联合巡逻，并及时通报自然灾害、疫情、森林火灾及边境管理突发情况。此前一日，越方还与广西靖西边境派出所举行季度对话。", "b": "事件12-30、报道12-30。据越南.vn转载《高平报》12月30日报道，越南高平省与宣光省12个边防哨所代表团当日与中方百色边境管理支队代表团在蜀凡坊举行2026年第四季度例行会谈，评估自2026年9月以来边境管理与保护协作成果，并在会上签署合作备忘录。备忘录确认双方保持会晤、磋商及函件和热线信息交换机制；期间共组织9次双边巡逻，136名官兵参加，检查51块界碑；围绕打击犯罪、防范非法出入境、走私及其他违法行为开展常态化协作，越南边防司令部协调核查、遣返与接收非法出入境案件16起、涉及191名公民。报道特别提及，12月24日茶灵国际口岸边防站与百色边境管理支队联合举行防范和打击非法出入境演练，获高平省边防指挥部与广西出入境边防检查站肯定。会谈结束时，双方同意继续落实已签合作协议，加强复杂区域与非法出入境、跨境货物走私高发地段的联合巡逻，并及时通报自然灾害、疫情、森林火灾及边境管理中出现的问题。报道还称，12月29日同一越方代表团与广西靖西边境派出所举行第四季度例行会谈，两项对话共同构成岁末中越边境执法协调机制的运行环节。"}, {"a": "item-border_security-3", "t": "乌摩签两口岸联检议定书", "e": "Ukraine and Moldova Agree on Joint Controls at Two Border Crossings", "s": "全球边境安全热点", "r": 4, "k": ["乌克兰", "摩尔多瓦", "联合管控", "公路口岸", "边检安全", "海关查验", "无人机袭击"], "src": "多瑙河研究所（引述乌克兰国家边防局等）", "u": "https://danube.eu/en/news/ukraine-and-moldova-agree-on-joint-controls-at-two-border-crossings-opening-up-new-opportunities-for-cross-border-cooperation", "sum": "事件12-29签署、12-30发布、报道12-30。乌克兰与摩尔多瓦边防及海关部门12月29日在线签署议定书，在米尔诺耶—塔巴基和克里瓦—马马利加两处国际公路口岸实施联合边检与海关查验，查验在摩尔多瓦境内进行。签字方包括乌克兰国家边防局、国家海关署与摩尔多瓦内务部边防警察总局、财政部海关署。乌国家边防局12月30日发布消息。议定书系落实两国2017年10月6日在基希讷乌签署的关于在共同边境检查站实施联合管控的政府间协定。", "b": "事件12-29签署、12-30发布、报道12-30。多瑙河研究所12月30日刊文称，乌克兰与摩尔多瓦边境和海关部门代表于12月29日通过线上会议签署议定书，约定在米尔诺耶—塔巴基以及克里瓦—马马利加两处国际公路口岸组织联合边防与海关管控，相关查验将在摩尔多瓦领土上实施；乌克兰国家边防局亦于12月30日发布相关消息。文件由乌克兰国家边防局管理局、国家海关署、摩尔多瓦内务部边防警察总局和摩尔多瓦财政部海关署负责人共同签署，系落实两国2017年10月6日在基希讷乌签署的关于在共同边境检查站对人员、车辆、货物及其他物品实施联合管控的政府间协定。米尔诺耶—塔巴基连接乌克兰敖德萨州博尔赫拉德区与摩尔多瓦，克里瓦—马马利加则连接切尔尼夫齐州一侧。基于可得信息，摩方此前曾说明，地区安全局势与乌克兰境内边境基础设施遇袭是推动在摩境内组织联合管控、保护边检人员并维持口岸运转的重要原因。分析认为，联合管控可提升情报交换与资源利用效率，但实际通关效率仍取决于设施、人员与信息系统配套。"}, {"a": "item-border_security-4", "t": "叙德拉查获逾八十万枚兴奋剂", "e": "Syria Seizes over 800,000 Captagon Pills in Daraa Warehouse Raid", "s": "全球边境安全热点", "r": 3, "k": ["叙利亚", "德拉省", "卡普塔贡", "禁毒行动", "仓库突击", "跨境走私", "内政部"], "src": "叙利亚通讯社（SANA）", "u": "https://sana.sy/en/syria/2372586", "sum": "事件12-30、报道12-30。叙利亚内政部禁毒部门12月30日通报，缉毒人员在南部德拉省东部乡村一处仓库突击行动中查获逾80万枚卡普塔贡药片，并逮捕一名被指为当地主要贩运者的嫌疑人，仅以缩写A.M.身份公布。该仓库被指用于储存和走私毒品，药片藏于塑料袋中。叙通讯社称，本月全国5次行动累计查获逾129万枚卡普塔贡，德拉此次为最大一宗；12月其他查获包括伊德利卜约1.63万枚、代尔祖尔5.3万枚及两批来自黎巴嫩的42.2万枚。", "b": "事件12-30、报道12-30。据叙利亚通讯社12月30日德拉报道，叙利亚内政部禁毒部门当天公布，缉毒人员经监视后在德拉省东部乡村一处仓库实施突击检查，查获超过80万枚卡普塔贡药片并逮捕一名涉嫌贩毒人员。通报称，药片被装在塑料袋中藏匿于该仓库，仓库据信被贩运网络用于储存和走私毒品；嫌疑人仅以姓名缩写A.M.公布，被描述为当地主要贩运者，已移交进一步调查与司法程序。按禁毒部门数据，本月叙利亚共开展5次行动，累计查获逾129万枚卡普塔贡，德拉这次为规模最大的一次。其他12月查获包括伊德利卜约1.63万枚、代尔祖尔5.3万枚，以及两批来自黎巴嫩的合计42.2万枚。报道还提及，12月29日内政部禁毒部门负责人哈立德·艾德准将在大马士革主持会议，复盘2026年行动并确定2027年优先事项；11月当局在内政、司法和卫生部门监督下销毁4亿枚卡普塔贡；6月内政部与卫生部启动「没有毒品的叙利亚」全国禁毒与治疗宣传行动。德拉省邻近黎巴嫩与约旦边境，长期是跨境毒品流向周边市场的重要通道，此次仓库查缉显示叙方岁末仍维持高位查控力度。"}, {"a": "item-border_security-5", "t": "泰缅边境三十九处渡口收紧管控", "e": "Thailand Tightens Security at 39 Illegal Crossings Along Myanmar Border", "s": "全球边境安全热点", "r": 3, "k": ["泰国", "缅甸边境", "达府", "非法渡口", "边境管控", "人口贩运", "毒品查缉"], "src": "腾讯新闻（引述泰国边境消息人士）", "u": "https://news.qq.com/rain/a/20261230A08APO00", "sum": "事件12-28起实施、报道12-30。据泰国边境消息人士12月30日披露，自12月28日多部门会议后，泰国在达府与缅甸接壤的5个镇区对39处非法渡口加强安全措施，并限制人员与货物通行，同步开展非法流动调查与抓捕。受限渡口分布在湄索镇31处、咅帕雅3处、塔梢延3处、梅亚梅1处及欧潘1处；非本地居民不得进入。新年期间湄索市内外还将加强随机检查，防范毒品、武器、违禁品及人口贩运。消息人士称达府沿当茵河共59处非法渡口，11月已实地核查并关闭其中17处。", "b": "事件12-28起实施、报道12-30。据腾讯新闻12月30日援引泰国边境消息人士报道，12月28日多部门会议后，泰国方面自当日起对达府与缅甸接壤的5个镇区内39处非法渡口收紧安全措施，对过往人员和货物实施严格检查与限制，并调查、逮捕涉非法流动人员。报道列举分布：湄索镇31处、咅帕雅镇3处、塔梢延镇3处、梅亚梅镇1处、欧潘镇1处；措施明确非本地居民不得进入这些渡口。消息人士称，内政部、达府当局及相关部门随后还将依检查站口径开展执法，新年期间为防止毒品、犯罪、交通事故、武器与非法物品以及人口贩运，湄索市内外将强化安保并实施随机抽查。与此同时，每日仍有数以千计的缅甸民众经妙瓦底—湄索1号友谊大桥进入泰国旅游购物，因此湄索当局同步加强该通道的违禁品查验。报道并称，达府5个镇区沿当茵河一带共存在59处非法渡口，11月泰国当局曾实地检查并关闭其中17处，以控制跨境货物流动。该措施属泰缅边境岁末高压管控的延续，也反映非正规渡口治理与合法口岸通关效率之间的平衡难题。"}, {"a": "item-border_security-6", "t": "英招标二点九亿英镑监控海峡", "e": "Labour Braces for Another Decade of Small Boat Migrants as £290m Deal Tracks Channel Crossings until 2036", "s": "全球边境安全热点", "r": 3, "k": ["英国", "海事与海岸警卫局", "英吉利海峡", "监控合约", "小艇横渡", "海上搜救", "招标"], "src": "GB News", "u": "https://www.gbnews.com/news/migrant-crisis-labour-decade-small-boat-channel-crossings-2036-deal", "sum": "事件12-21招标、12-30披露新进展、报道12-30。英国海事与海岸警卫局在圣诞节前四天发布价值约2.9亿英镑的招标，采购全天候持续监测英吉利海峡小型船只与落水人员的系统，以替代2022年启用的海峡航空应急搜救安排。合同基础期至2034年，并含可延至2036年的选项，长期安排12月30日经媒体披露后引发争议。官方称该合同旨在维持海上搜救与救生能力；在野党则批评其意味着当局预期小艇横渡仍将持续，官方消息人士否认这项采购等同于政策让步。", "b": "事件12-21招标、12-30披露新进展、报道12-30。据GB News 12月30日报道，英国交通部下属海事与海岸警卫局于圣诞节前四天发布总额约2.9亿英镑的采购招标，要求建立对英吉利海峡内小型船艇及水中人员的「持续监测能力」，以取代2022年跨境激增时启用的海峡航空应急搜救项目。该全天候监视计划基础运行期至2034年，并附可选的两年延期至2036年；报道称合同还包含按航线向法国海岸南移而调整监测布局的地理变更要求。消息经披露后引发英国政界争论：改革英国党内政事务发言人齐亚·优素福称合约暴露政府并未打算阻止小艇；影子内政大臣克里斯·菲尔普表示，合同显示当局不预期非法越境终止，只是监视并接至多佛。英国内政部消息人士则回应称，该合同并非承认未来十年仍将持续出现横渡，海事与海岸警卫局强调这是维持有效搜救与挽救海上生命的负责任举措。基于可得信息，2026年小艇抵英人数为25636人，同比下降近38%；自2018年有记录以来累计已有218269人。该招标把海峡监测、搜救与边境管控的长期能力建设写入采购安排，是海路边境治理投入的重要信号。"}, {"a": "item-border_security-7", "t": "泰海关查获二十箱非法电子废料", "e": "Thai Customs Seizes 20 Containers of Illegal Electronic Waste from US Worth Over 69.5 Million Baht", "s": "全球边境安全热点", "r": 3, "k": ["泰国海关", "电子废弃物", "集装箱", "伪报品名", "进口查验", "风险评估", "跨境走私"], "src": "财联社（引述泰国海关）", "u": "https://www.cls.cn/detail/2577238", "sum": "事件12-30、报道12-30。泰国海关12月30日宣布，曼谷海关办公室与海关执法部门联合检查来自美国的20个集装箱，查获总重415吨、价值超过6950万泰铢的未申报电子废弃物，进口申报文件将其伪报为废金属。查获物品包括废旧电子电路板、二手电气设备及零部件、废旧电线和仍带接头的电缆以及二手电器，均未列入进口申报清单。曼谷海关办公室主任普拉温·坦蒂亚蓬表示，此次查获源于持续监控与进口货物风险评估，旨在阻止危险废弃物入境。", "b": "事件12-30、报道12-30。据财联社12月30日报道，泰国海关当日通报，曼谷海关办公室联合海关执法部门对20个自美国进口的集装箱实施检查，发现其中夹带大量未申报的电子废弃物，货物总重415吨，价值超过6950万泰铢。相关进口申报文件将整批货物申报为废金属，而实际查验发现废旧电子电路板、二手电气设备及零部件、废旧电线、仍连接接头的电缆以及二手电器等，均未列入申报清单。曼谷海关办公室主任普拉温·坦蒂亚蓬表示，此次查获是海关持续监控和进口货物风险评估的结果，相关执法旨在防止危险废弃物进入泰国境内。此次行动依托曼谷海关办公室与执法部门的风险研判与联合检查，聚焦以废金属名义申报、实际夹带电子废弃物的伪报手法。电子废弃物跨境转移涉及危险物质与固废管制，属口岸通关环节的重大合规与边境执法议题；泰方未在通报中说明涉案进口商或后续行政处罚细节。"}, {"a": "item-usa-1", "t": "移民执法局官员承认禁令后仍施工", "e": "ICE official confirms under oath that work continued on Hudson facility after a judge ordered it to stop", "s": "美国移民与边境管理", "r": 5, "k": ["移民与海关执法局", "哈德逊拘留中心", "联邦初步禁令", "环境审查", "法庭听证", "私人承包商", "司法监督"], "src": "Yahoo News / 9NEWS", "u": "https://www.yahoo.com/news/us/articles/ice-official-confirms-under-oath-022044772.html", "sum": "事件12-30、报道12-30。美国科罗拉多州联邦法院于美山地时间12月29日举行听证（北京时间12月30日凌晨至上午），移民与海关执法局代理助理外勤主管莫妮克·法布尔宣誓作证，承认在联邦法官12月2日颁布初步禁令后，哈德逊市拟建移民拘留中心的屋顶、电气与管道工程仍持续数日。该设施由联邦政府与私人监狱承包商GEO集团合作推进，科罗拉多州政府于9月提起诉讼，指控项目未完成环境审查。法布尔称自己读过禁令却不清楚其具体禁止范围，也未向主管汇报施工情况；执法局直到12月9日晚才向承包商下达停工令。法布尔还作证称，法官要求举行听证后的次日，现场仍有起重机为多单元热水器安装马达；承包商建设副总裁罗恩·墨萨则称从新闻报道才得知禁令，并辩称封堵开口等作业是为保护纳税人出资购买的模块化单元免受冬季天气损坏。法官表示将于本周内作出裁定。", "b": "事件12-30、报道12-30。雅虎转载科罗拉多九频道（9NEWS）报道于12月30日02时20分UTC发布，对应北京时间10时20分；联邦听证于美山地时间12月29日举行。案件背景为科罗拉多州政府9月提起诉讼要求阻止该项目，地区法官S·卡托·克鲁斯12月2日签发初步禁令，禁止施工、改造与运营直至环境审查完成。法布尔在听证中承认，12月2日至7日间仍进行改造、电气、管道及屋顶作业，执法局办公区作业在12月9日晚下达停工令后停止，但屋顶、电气与管道作业仍在继续；她还表示，在法官要求举行听证后次日，现场仍有起重机为多单元热水器安装马达。墨萨作证称自己从新闻报道才得知禁令，12月9日晚约22时才收到停工令，并称12月2日现场有约四十至六十名工人，听证当日仍有十四人；他辩称封堵建筑开口等作业系按执法局指示进行，为保护模块化单元免受冬季天气损坏。州政府律师莎拉·韦斯就其对禁令的理解及两份命令的优先级进行质询，法官表示将在本周内发布命令。此案折射出行政部门在移民拘留设施扩张中与州政府、司法审查之间的持续张力，其裁定可能影响同类设施的环境合规与施工节奏。"}, {"a": "item-usa-2", "t": "墨西哥演员出狱后遭移民羁押", "e": "Mexican Actor Pablo Lyle's Future Uncertain After Prison Release as ICE Takes Him Into Custody", "s": "美国移民与边境管理", "r": 4, "k": ["移民与海关执法局", "克罗姆处理中心", "签证逾期", "移民拘留令", "遣返程序", "佛州监狱", "公众人物"], "src": "International Business Times UK", "u": "https://www.ibtimes.co.uk/pablo-lyle-ice-custody-after-florida-prison-sentence-1841826", "sum": "事件12-30、报道12-30。墨西哥演员巴勃罗·莱尔服完佛罗里达州过失杀人罪刑期于12月29日出狱后，随即被移民与海关执法局接管，羁押于迈阿密附近的克罗姆处理中心。其佛州监狱档案中2023年登记的移民拘留请求与此次移交相关，其入境所持旅游签证早已过期；拘留请求本身并非最终遣返令。报道指出，当局尚未公开确认最终遣返令或遣返墨西哥的时间，其能否留在美国仍无定论；他另需继续履行刑满后八年的缓刑义务。此案凸显刑事司法与联邦移民执法属于两套独立程序：州级刑罚执行完毕仅结束刑事处罚，并不自动消除逾期滞留与遣返风险。", "b": "事件12-30、报道12-30。国际商业时报英国版于2026年12月30日9时07分GMT发布报道，对应北京时间17时07分；事件本体为12月29日当事人离开佛罗里达州监狱后被移交给联邦移民执法部门，美东时间12月29日对应北京时间12月30日凌晨，故事件与报道均落窗。根据报道，现年40岁的巴勃罗·莱尔因2019年路怒冲突中致63岁古巴男子胡安·里卡多·埃尔南德斯死亡，于2022年10月被判过失杀人，2023年2月被判五年监禁并附加八年缓刑；他于12月29日提前出狱，同日被移民与海关执法局带往迈阿密附近的克罗姆处理中心。据特莱蒙多51台报道，其入境所持旅游签证已经过期；佛州监狱档案中2023年登记的移民拘留请求与此次移交相关，但拘留请求本身仅为通知与移交安排，并非最终遣返决定。报道指出，当局尚未公开确认其是否已有最终遣返令，也未公布可能遣返墨西哥的时间；出狱同日其社区监管开始，八年缓刑义务不因移民羁押而终止。文章强调刑事司法与移民执法两套程序的衔接：州级刑罚执行完毕仅结束刑事处罚，并不自动消除联邦层面的逾期滞留与遣返风险。报道未引用执法局发言人对个案的正式评论，也未给出移民法庭听审日期，相关后续仍属待确认事项。"}, {"a": "item-usa-3", "t": "东圣何塞六小时逮捕十一名移民", "e": "ICE arrests 11 in East San Jose Tuesday", "s": "美国移民与边境管理", "r": 4, "k": ["移民与海关执法局", "东圣何塞", "交通拦停", "车牌扫描", "快速响应网络", "庇护城市", "地方抗议"], "src": "Yahoo News / KRON4", "u": "https://www.yahoo.com/news/us/articles/ice-arrests-11-east-san-011415660.html", "sum": "事件12-30、报道12-30。美国加利福尼亚州东圣何塞周二上午至下午发生密集移民执法行动，圣克拉拉县快速响应网络记录到十一起经确认的逮捕，多数发生在同一片区的独立交通拦停中。该组织称执法人员疑似扫描车牌并在移民数据库中核查车主姓名。圣何塞市长马特·马汉与市议会发表联合声明，谴责执法行动并要求立即告知被拘留者理由与羁押地点。执法局发言人向当地电视台表示，其任务是执行移民法律以维护国家安全、公共安全与经济实力，合法在美且无其他违法行为的非公民无需担忧。快速响应网络已为受影响家庭提供免费紧急法律支持。按美西太平洋时间换算，十一起逮捕记录自北京时间12月29日23时至12月30日5时陆续发生，其中前两起略早于窗口起点，其余九起及市长与执法局表态均落在窗口内，属窗内持续推进并有明确新进展的执法行动。", "b": "事件12-30、报道12-30。雅虎新闻转载KRON4报道，发布时间为2026年12月30日01时14分UTC，对应北京时间9时14分。行动发生在美西时间12月29日周二，圣克拉拉县快速响应网络公布的十一起确认逮捕时间从上午7时持续到下午1时，地点包括斯托里路沿线多个商场与超市停车场、阿尔姆洛克大道与杰克逊大道路口、南金路与迈阿密大道路口等，其中同一路口出现两次记录。按太平洋时间UTC-8换算，上述时段对应北京时间12月29日23时至12月30日5时，7时与7时15分两起记录略早于窗口起点，7时30分起其余九起逮捕以及市长声明与执法局回应均落入窗口，行动在窗内持续产生明确新进展。快速响应网络指出，这些是同一区域内彼此独立的拦车事件，并认为执法人员似乎在扫描车牌、比对移民数据库以锁定无证移民名下车辆。圣何塞市长马特·马汉与市议会联合声明称，圣诞后第四天发生此类逮捕令家庭分离，要求执法局停止在社区开展此类行动并立即披露拘留理由与羁押地点；市政府还表示，移民群体担忧驾车上班与送子女上学的安全。执法局发言人回应称，执法目标取决于是否非法居留，合法在美且未触犯其他法律的非公民无需恐惧，并强调机构致力于推进史上最大规模遣返行动。该组织表示正向受影响家庭提供免费紧急法律援助。事件显示车牌识别与交通拦停正成为内陆城市移民执法的重要方式，也加剧了地方政府与联邦执法之间的摩擦。"}, {"a": "item-usa-4", "t": "印第安纳移民拘留所被控医疗忽视", "e": "'They treat us like animals': ICE detainees accuse 'Speedway Slammer' prison of abuse", "s": "美国移民与边境管理", "r": 5, "k": ["移民与海关执法局", "迈阿密惩教所", "医疗忽视", "单独关押", "集体诉讼", "国土安全部", "羁押条件"], "src": "The Guardian", "u": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees", "sum": "事件12-30、报道12-30。卫报12月30日11时（格林尼治时间，北京时间当日19时）刊发调查：移民与民权律师请求联邦法官立即介入，要求改善印第安纳州邦克希尔迈阿密惩教所的医疗照护与单独关押做法。该惩教所由印第安纳州运营，自2025年10月起划出区域供移民与海关执法局羁押，最多容纳一千人，国土安全部以邻近印第安纳波利斯赛车场称其为「赛道监狱」。诉讼卷宗含数百页法庭文件与近四十份声明，五名被羁押男子向卫报陈述医疗延误、长期单独关押与看守虐待；柬埔寨籍洛思·西姆与越南籍裴文俊先后死亡，裴文俊4月1日倒地后多名声明人称医护逾十分钟才到场且准备不足。医疗承包商为森图里昂健康公司，印第安纳州十月同意追加三百五十万美元增聘医护；执法局合同显示每人每日付费二百九十一点二四美元，约为州刑事犯每日七十五美元的四倍。国土安全部称恶劣条件指控「完全不实」，并称报道所引除一名印度籍人士外其余人均有犯罪前科。联邦与州政府预计明年一月答辩。", "b": "事件12-30、报道12-30。卫报12月30日（北京时间当日19时，最后更新时间为格林尼治时间13时50分）刊发调查。印第安纳州邦克希尔迈阿密惩教所由州政府运营，自2025年10月起划出区域供移民与海关执法局羁押，容量最多一千人，其余区域关押州刑事犯；国土安全部以邻近印第安纳波利斯赛车场将其称作「赛道监狱」。十月下旬移民与民权团体在印第安纳北区联邦地区法院起诉国土安全部、执法局与州政府，请求集体诉讼并宣告条件违宪；律师现进一步请求法官立即介入改善医疗与单独关押。报道依据数百页法庭文件、近四十份声明及对五名被羁押男子的采访：柬埔寨籍洛思·西姆与越南籍裴文俊先后死亡，其中裴文俊4月1日倒地后，多名声明人称两名护士逾十分钟才到场且准备不足；另有伊拉克籍被羁押者10月12日疑似自杀未遂，国土安全部称其两天后获释。前护士艾米莉·布兰特在声明中称基本医疗需求未获满足；医疗承包商为森图里昂健康公司，印第安纳州十月同意追加三百五十万美元增聘医护。执法局合同显示每人每日付费二百九十一点二四美元，约为州刑事犯每日七十五美元的四倍。国土安全部回应称恶劣条件指控「完全不实」，被羁押者获三餐、饮水与医疗，并称报道中除一名印度籍人士外其余被引用者均有犯罪前科。联邦与州政府预计明年一月答辩。"}, {"a": "item-usa-5", "t": "犹他移民法庭庇护获批率降至百分之五", "e": "Utah Immigration Court Asylum Approval Rate Drops to 5% Through November 2026", "s": "美国移民与边境管理", "r": 4, "k": ["犹他移民法庭", "庇护获批率", "放弃申请", "法官差异", "移动路径", "十日举证期", "庇护程序"], "src": "Latin Times", "u": "https://www.latintimes.com/utah-immigration-court-asylum-approval-rate-falls-603670", "sum": "事件12-30、报道12-30。拉丁时报12月30日9时12分（美东时间，北京时间当日22时12分）报道，援引犹他公共广播同日披露的非营利组织「移动路径」法庭统计：2026年一月至十一月犹他移民法庭庇护获批率约百分之五，低于2025年的百分之十五与2024年的百分之四十九，仍高于同期全国百分之二。下滑主要源于申请按「放弃」结案增多，而非驳回比例上升；国会研究处统计2025年10月至2026年6月全美防御性庇护案有九万二千零八十一件被认定放弃，占近百分之三十七。移民审理执行办公室11月23日备忘录设定十日举证期限，已遭美国移民律师协会等起诉。", "b": "事件12-30、报道12-30。拉丁时报12月30日9时12分（美东时间，北京时间当日22时12分）报道，援引犹他公共广播同日披露的非营利组织「移动路径」法庭统计。据该组数据，犹他移民法庭2026年一月至十一月庇护获批率约百分之五，低于2025年的百分之十五和2024年的百分之四十九，仍高于同期全国百分之二。下滑主要因缺席听审或未缴年度庇护费而被按放弃结案增多；国会研究处统计，2025年10月至2026年6月防御性庇护案共九万二千零八十一件被认定放弃，占近百分之三十七，为最常见结案结果。法官差异突出：2026年9月上任的洛伦·克拉夫特尚未批准任何庇护申请，同事获批率在百分之三至百分之十一之间；该庭现有七名法官，较特朗普2025年就任时多两名。委内瑞拉申请人在盐湖城法庭获批率由一月至八月的百分之十降至九月至十一月的百分之五；移民上诉委员会9月4日裁定马杜罗下台构成国情变化，律师娜塔莉亚·斯帕诺斯认为部分法官据此推定风险消失，但裁决仍要求逐案评估。移民审理执行办公室11月23日备忘录要求被羁押案件当事人通常在排期令后十日内答复指控，若指控成立再有十日提交庇护申请；美国移民律师协会等已起诉要求停止。全国层面，TRAC分析显示2026年6月仅七百七十一人获庇护，占裁决百分之五点五。"}, {"a": "item-usa-6", "t": "圣迭戈边境巡逻调整资源强化公路查缉", "e": "San Diego Sector Border Patrol highlights major drug busts as 2026 ends", "s": "美国移民与边境管理", "r": 3, "k": ["边境巡逻", "圣迭戈分区", "圣克莱门特检查站", "资源调配", "缉毒查获", "可卡因", "甲基苯丙胺"], "src": "Yahoo News / FOX 5 San Diego & KUSI", "u": "https://www.yahoo.com/news/us/articles/san-diego-sector-border-patrol-013120193.html", "sum": "事件12-30、报道12-30。雅虎新闻12月30日1时31分（世界协调时，北京时间当日9时31分）转载福克斯五台与KUSI报道，边境巡逻圣迭戈分区官员年末通报查缉成果与资源调配。该分区称，10月在圣克莱门特检查站查获逾一千四百磅可卡因，估值近一千万美元，两名司机被捕后移交缉毒局面临联邦起诉。公共事务官埃里克·科尔特斯表示，因边境非法越境降至数十年来最低，巡逻部门得以把资源从边界线调往公路检查站并保持站点开放；本财年迄今已查获约一千六百磅甲基苯丙胺，有望超过上一财年全年。", "b": "事件12-30、报道12-30。雅虎新闻12月30日1时31分（世界协调时，北京时间当日9时31分）转载福克斯五台与KUSI报道，边境巡逻圣迭戈分区在年末通报查缉与部署情况。报道指出，日历年末恰逢边境巡逻新财年开端，圣迭戈县公路沿线出现多起大宗毒品查获，其中10月在圣克莱门特检查站缴获逾一千四百磅可卡因，估值近一千万美元，两名被捕司机已由缉毒局接管并面临联邦起诉；分区方面预计该检查站将创下毒品查获纪录。公共事务官埃里克·科尔特斯说，由于边境非法入境已降至数十年来最低水平，巡逻部门得以把人力从边界线调至内陆检查站，并使这些站点保持开放，而此前因边境压力无法做到。上一财年甲基苯丙胺是圣迭戈分区查获最多的毒品，本财年迄今已查获约一千六百磅，若趋势延续将超过2025财年全年总量。对于走私手法，科尔特斯称「卡特尔不在乎用人员还是车辆走私，只在乎利润」，并强调截获毒品即保护社区。该通报显示，美墨边境非法越境压力下降后，边境巡逻的执法重心正明显向内陆固定检查站与毒品拦截倾斜。"}, {"a": "item-eu-1", "t": "法国设新警队拦截偷渡接送船", "e": "New police unit set up in Normandy to intercept people-smuggling 'taxi boats'", "s": "欧盟移民与边境管理", "r": 5, "k": ["法国警察", "诺曼底", "出租车船", "英吉利海峡", "英法移民协议", "人口走私", "海上拦截"], "src": "The Guardian", "u": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk", "sum": "事件12-30、报道12-30。英国内政部12月30日披露，法国将在西北部诺曼底组建专门海上警察单位，拦截偷渡团伙使用的「出租车船」，阻止其在更西段海岸接驳移民后横渡英吉利海峡。英方称，加来与敦刻尔克一带严打后，走私网络有向西转移迹象，今年早些时候已有从诺曼底出发的船只抵达汉普郡朴茨茅夫与戈斯波特并引发抗议。新单位将动用自春季起使用的专门技术，在船只过度拥挤前安全介入使其失能，兵力规模与具体拦截方式未披露。经费来自英法按结果付费协议，该三年协议总额约六亿六千二百万英镑。前一日公布的数据显示，截至12月28日，2026年经小船抵达英国人数为二万五千六百三十六人，较2025年同期四万一千四百七十二人降约三成八，为六年最低。", "b": "事件12-30、报道12-30。卫报于2026年12月30日10时58分GMT发布，对应北京时间18时58分；英国内政部于同日公布新警队设立消息，事件与报道双落窗。根据英国内政部说法，新警队驻扎诺曼底，重点针对所谓「出租车船」：走私者仅派一名驾驶员驾驶小艇沿岸航行，到预先指定的偏僻海滩后由移民涉水登船，借此规避警方监视。近年绝大多数横渡从加来、敦刻尔克附近启航，那里海峡最窄；但随着执法压力加大，官方担忧团伙向西转移，尽管航程可达约一百六十公里。今年早些时候从诺曼底出发的船只被送往朴茨茅夫与戈斯波特，触发当地抗议。内政部发言人称，新单位将使用自春季以来已成功部署的专门技术，在船只变得危险拥挤前安全介入、使船只失能，但拒绝透露警力人数及海上拦截的具体手段。该计划通过英法按结果付费协议筹资，并将在春至夏的渡海高峰季增派法国警员至西部海滩。英方于今年四月与法国签署三年约六亿六千二百万英镑协议，内容包括在海滩部署防暴警察阻止移民登船。前一日公布的数据显示，截至12月28日，2026年乘小船抵达英国者为二万五千六百三十六人，低于2025年的四万一千四百七十二人，降幅约三成八，创六年新低；英国内政大臣马哈茂德称这是政府恢复边境控制的结果，同时表示2027年仍需继续行动。数据亦显示，即便在风浪条件适宜的日子，今年平均抵达人数亦为2021年以来最低，说明执法与欧洲整体入境下降共同发挥作用。该举措对欧盟外部边界与申根区北部海峡通道的管控协作具有直接意义。"}, {"a": "item-eu-2", "t": "巴利阿里反对梅利利亚未成年人转入", "e": "Balearic Islands adds two resources against transfers of minors from Melilla and raises the total to nine", "s": "欧盟移民与边境管理", "r": 4, "k": ["巴利阿里群岛", "梅利利亚", "无人陪伴未成年人", "行政诉讼", "地域公平", "接待容量", "西班牙移民法"], "src": "Demócrata", "u": "https://www.democrata.es/en/politics/balearic-islands-adds-two-resources-against-transfers-of-minors-from-melilla-and-raises-the-total-to-nine", "sum": "事件12-30、报道12-30。西班牙巴利阿里群岛自治区治理委员会周三批准自治区检察长办公室就两项来自梅利利亚的无人陪伴未成年移民转移决定提起行政诉讼，累计诉讼增至九起。自治区政府质疑，梅利利亚政府代表12月9日与10日作出的转移决议案卷缺失当事人个人与家庭状况及脆弱性评估，年龄认定存疑，且未考虑两名未成年人希望转往西班牙其他地区的意愿，也未审查协助返乡与家庭团聚可能。当局还批评分配机制通过算法自动指定巴利阿里，未充分体现国家法律中的地域公平修正因素。根据第556/2026号皇家法令，群岛普通接待容量为四百三十四人，而12月18日实际照管九百一十人，超过额定容量一倍以上。此前八起诉讼中六起涉及加那利群岛、两起涉及梅利利亚。", "b": "事件12-30、报道12-30。西班牙巴利阿里群岛自治区治理委员会于12月30日周三召开会议，授权自治区检察长办公室就梅利利亚政府代表处两项无人陪伴未成年移民转移决议提起新的行政诉讼，政府发言人安东尼·科斯塔在会后记者会上通报，至此该自治区针对此类转移已累计提起九起诉讼，其中六起针对加那利群岛、三起针对梅利利亚。被诉的两项决议分别作出于2026年12月9日与10日，要求将两名无证件未成年人移交巴利阿里群岛，由自治区服务部门承担监护与照管。自治区方面主张，案卷缺乏关于当事人个人与家庭处境、可能脆弱因素的基本信息；两名年轻人没有身份证明文件，登记年龄数据准确性存疑，应在继续程序前澄清年龄，因为名额仅面向未成年人；同时，当事人曾表示希望被转往西班牙其他地区，其意愿未被纳入考量，家庭状况与通过协助返乡实现亲属团聚的可能性亦未审查。诉状还质疑分配由一套使用算法的信息系统自动完成，未充分考虑国家法律规定的地域公平修正因素，尤其未顾及岛屿地区的特殊处境。自治区政府指出，第556/2026号皇家法令为群岛设定的普通接待容量为四百三十四名无人陪伴外国未成年人，而截至12月18日当地保护与监护体系实际服务九百一十人，超过额定容量一倍以上，因此认为容量测算依据不足且无法保障地域公平。此案反映西班牙强制分摊未成年人安置机制在自治区层面遭遇的持续法律阻力。"}, {"a": "item-eu-3", "t": "休达临时收容点延长运转至二月底", "e": "Spain to keep Ceuta migrant shelters open until February despite end of emergency system", "s": "欧盟移民与边境管理", "r": 4, "k": ["休达", "临时收容设施", "紧急授权", "无人陪伴未成年人", "遣返", "海上屏障", "地方分摊"], "src": "Hespress English", "u": "https://en.hespress.com/151966-spain-to-keep-ceuta-migrant-shelters-open-until-february-despite-end-of-emergency-system.html", "sum": "事件12-30、报道12-30。西班牙政府驻休达代表戴维·德拉恩西纳披露，尽管统一指挥体系将于12月31日终止，休达余下临时移民收容设施仍将依据西班牙包容、社会保障与移民部签发的紧急授权继续运转至2月28日。三处临时收容点已拆除，包括洛马科尔梅纳尔在内的其他设施继续运作，各政府机构自1月1日起恢复常规行政协调。马德里已于12月21日宣布，将于12月31日结束休达国家安全紧急状态并终止今年8月为应对移民危机设立的统一指挥体系，理由是特别措施约百分之八十五的目标已经达成。官方称，统一指挥体系启动以来已有两万余人通过遣返、驱逐及其他行政程序离开休达；截至12月20日仍有三千五百七十二人留在收容体系，其中四百二十名为由国家设施照管的无人陪伴未成年人。", "b": "事件12-30、报道12-30。据赫斯普雷斯英文版报道，西班牙政府驻休达代表戴维·德拉恩西纳表示，尽管统一指挥体系将于年底终止，余下临时移民收容设施仍将依据西班牙包容、社会保障与移民部签发的紧急授权继续运转至2月28日。三处临时收容点已拆除，包括洛马科尔梅纳尔在内的其他设施继续运作，各政府机构自1月1日起回归常规行政协调。马德里于12月21日宣布，将在12月31日结束休达国家安全紧急状态，称特别措施约百分之八十五的目标已经达成；该统一指挥体系于今年8月为管理休达移民危机而设立。政府数据显示，统一指挥体系启动以来已有两万余人通过遣返、驱逐及其他行政程序离开休达；危机高峰时收容容量由约五百个床位扩至十二处设施共八千个位置；截至12月20日，仍有三千五百七十二人留在收容体系，其中四百二十名为由国家设施照管的无人陪伴未成年人，休达地方儿童保护体系另照管三千九百八十五人。领土政策大臣安赫尔·维克托·托雷斯呼吁各自治区落实修订后移民法第三十五条，在全国分摊无人陪伴移民儿童。西班牙并推进五百万欧元工程，强化休达与摩洛哥边界塔拉哈尔和本苏段海上屏障，将现有障碍由五十米延至一百五十米，两处过境点各增三百五十米浮动屏障，向海中延伸约半公里；施工预计冬季假期后恢复，因天气与海域条件未定完工日期。紧急指挥虽将落幕，欧盟外部边界的收容与未成年人安置压力仍将延续至明年。"}, {"a": "item-eu-4", "t": "荷兰比伦庇护夜宿点连续数日空置", "e": "Beilen asylum night shelter empty for days, a first since August", "s": "欧盟移民与边境管理", "r": 3, "k": ["荷兰红十字会", "比伦夜宿点", "特阿佩尔", "紧急收容", "首次庇护申请", "荷兰中央统计局", "收容调度"], "src": "NLnow", "u": "https://nlnow.nl/a/beilen-asylum-night-shelter-empty-for-days-a-first-since-august", "sum": "事件12-30、报道12-30。荷兰红十字会披露，比伦紧急夜宿点自12月24日起连续数日无人入住，为8月初以来首次；特阿佩尔申请中心人数近日首次自7月以来低于二千上限，暂无启用紧急床位的必要。比伦是10月12日以来荷兰唯一的紧急夜宿点，12月中旬尚有逾一百人过夜。红十字会称当前安静属「例外」情形，但预计入住人数将很快回升。荷兰中央统计局数据显示，11月首次庇护申请为二千三百六十件，低于上年同期的二千四百八十五件。", "b": "事件12-30、报道12-30。据荷兰新闻站报道，荷兰红十字会表示，自12月24日起比伦紧急夜宿点已连续数日无人入住，并将此称为「例外」情形；就在12月中旬，仍有超过一百人在该处过夜，上一次连续多日空置还是8月初。庇护申请人仍被安置在特阿佩尔申请中心，但近日该中心人数首次自7月以来低于二千人上限，因此无需启用紧急床位。红十字会提醒平静可能难以持续，预计夜宿点入住人数将很快回升。自10月12日起，比伦是荷兰唯一的紧急夜宿点；此前多点并行，包括兹德沃尔德、罗登、佩克拉与瓦尔弗姆。报道援引荷兰中央统计局数据称，2026年11月全国首次庇护申请为二千三百六十件，略低于2025年11月的二千四百八十五件；2025年12月录得二千五百七十件高点，2026年6月低至一千八百一十件，10月为二千三百七十五件。此次空置反映庇护申请压力阶段性缓解，但也可能随申请量反弹迅速逆转。"}, {"a": "item-eu-5", "t": "莱斯博斯岛新庇护规则执行争议加剧", "e": "‘They think you are lying’: Life under Europe’s new asylum rules on Lesbos", "s": "欧盟移民与边境管理", "r": 4, "k": ["莱斯博斯岛", "欧盟庇护公约", "边境筛查", "事实拘留", "律师付费", "自愿返乡", "瓦斯特里亚收容中心"], "src": "The Irish Times", "u": "https://www.irishtimes.com/world/europe/2026/12/30/they-think-you-are-lying-life-under-europes-new-asylum-rules-on-lesbos", "sum": "事件12-30、报道12-30。《爱尔兰时报》刊发希腊莱斯博斯岛实地调查，披露欧盟《移民与庇护公约》落地后的筛查延误、事实拘留与律师付费激励等执行争议。爱琴海非政府组织网络指出，登记期限普遍未达标，新抵者常等待数日至数周才启动筛查，期间不得离开营地形成事实拘留，官方口译服务因多种语言译员不足在岛内设施缺席约一年。希腊7月新框架向注册律师每次初步法律指导支付一百六十欧元，若申请人随后申请自愿离境并完成返乡，律师可另获二百五十欧元加增值税；人权团体认为构成劝返激励。希腊当局未回应置评请求。", "b": "事件12-30、报道12-30。《爱尔兰时报》刊发希腊莱斯博斯岛实地调查，采访了去年夏天从喀麦隆经土耳其乘充气艇抵岛的护士克里斯塔。她称曾因工作遭绑架并数次重复接受面试，导致惊恐发作，最终在非政府组织协助下于今年夏天获得庇护身份，但未聘请律师。去年6月生效的欧盟《移民与庇护公约》引入外部边界筛查与加速程序，乐施会欧盟移民协调员尼克·范德斯滕霍芬称实施最初数周「极其混乱」，服务部门不知如何操作、系统失灵，未完成登记者不得离开设施，等同事实拘留。爱琴海非政府组织网络九月报告亦称最初数月尤其混乱，部分人被限制至一个月；在莱斯博斯岛，伙伴机构称登记期限很少兑现，新抵者往往数日至数周才获筛查，官方口译服务因多种语言译员不足缺席约一年，医疗亦堪忧。按照希腊7月新框架，注册律师为申请人提供免费初步法律指导，每次获一百六十欧元标准费用；若申请人随后申请自愿离境并完成返乡，律师可另获二百五十欧元加增值税。希腊政府称此举旨在告知庇护程序与权利，人权人士批评其制造劝返诱因，部分希腊律师公开拒绝该激励。菲尼克斯人道法律援助莱斯沃斯项目负责人艾比·菲尔德指出，公约首次确立全欧盟「安全来源国」共同清单，加剧对同性恋等申请人「不管说什么都被当成撒谎」的处境，且与希腊收紧非法入境与滞留刑责的法律叠加。岛上的瓦斯特里亚新收容中心仍在建设中，远离米蒂利尼且位于极易燃烧的松林中；莱斯沃斯法律中心四月公布二十五家组织联合声明，称其「直接威胁基本人权」，希腊移民与庇护部为此批复五十八万六千欧元火灾探测系统合同，被批评为「被动而非主动」的应对。爱尔兰时报就文中问题向希腊当局求评，未获回应。"}, {"a": "item-china_neighbors-1", "t": "泰国清迈查获瓦努阿图护照通缉者", "e": "Thai Immigration Arrests Fugitive Holding Vanuatu Passport in Chiang Mai", "s": "中国周边国家动态", "r": 4, "k": ["泰国清迈", "移民执法", "瓦努阿图护照", "签证延期", "跨境追逃", "禁止入境名单", "非法吸收公众存款"], "src": "Khaosod English", "u": "https://www.khaosodenglish.com/news/2026/12/30/chinese-suspect-in-billion-baht-fraud-case-arrested-in-chiang-mai", "sum": "事件12-30、报道12-30。泰国清迈移民局30日11时30分在移民办公室办理签证延期时，拘留一名持瓦努阿图护照的女子。泰方核查发现，该女子系中国北京市丰台区公安机关于2018年6月27日以涉嫌非法吸收公众存款、造成逾10亿泰铢损失签发的逮捕令所列嫌疑人；经中国驻泰国使馆通报，她被列入泰国外交部移民关注名单。她承认因逃避逮捕令离境，在缅甸停留三年后取得瓦努阿图国籍并持该护照入境泰国，以泰国尊享卡特权入境签证在泰居留约四年。移民局另查到其中国旧护照的出入境记录及照片，本人予以确认。案件随后移交清迈移民局禁止入境与遣返部门，依1979年移民法继续处理。", "b": "事件12-30、报道12-30。据Khaosod English 12月30日17时08分报道，清迈移民局接获线索称一名被中国警方通缉的瓦努阿图护照持有人将到移民办公室办理签证延期，遂于当日11时30分将其拘留问询。该女子此前以泰国尊享卡项目签发的特权入境签证在泰居留约四年。核查显示，中国北京市丰台区公安机关于2018年6月27日就其涉嫌非法吸收公众存款、造成逾10亿泰铢损失发出逮捕令；经中国驻泰国使馆通报，泰国外交部已将其列入移民关注名单。问询中，她承认离境是为逃避逮捕令，在缅甸停留三年后取得瓦努阿图国籍，并持瓦努阿图护照入境泰国。移民局同时查获其中国旧护照的出入境记录与照片，本人确认属实。报道未披露其姓名与年龄，也未提及逾期居留情节。案件随后移交清迈移民局负责禁止入境与遣返的部门，依1979年移民法推进后续程序。泰国移民总局重申，将持续针对受刑事通缉、非法居留及非法就业或经商的外国人执行移民法。"}, {"a": "item-china_neighbors-2", "t": "泰柬边境年度清除爆炸物三千余件", "e": "Thailand Clears 3,162 Explosive Devices Along Cambodian Border in 2026", "s": "中国周边国家动态", "r": 3, "k": ["泰柬边境", "人道排雷", "杀伤人员地雷", "边境居民", "停火联合声明", "未爆弹药", "安全返乡"], "src": "THAI.NEWS（援引泰国扫雷行动中心及The Nation Thailand、Khaosod English当日报道）", "u": "https://thai.news/news/thailand/thailand-clears-3162-explosive-devices-cambodian-border-2026", "sum": "事件12-30、报道12-30。THAI.NEWS 12月30日援引泰国扫雷行动中心（TMAC）年度作业统计报道，2026年泰方在泰柬边境六府清除爆炸物3162件，其中杀伤人员地雷2907件、未爆弹药251件、反车辆地雷4件。清障范围涵盖素林、武里南、四色菊、乌汶、沙缴和达叻六府，背景为2025年两轮边境武装冲突及同年12月27日总边界委员会停火联合声明中的人道排雷与流离失所平民安全返乡承诺。中心表示，作业旨在消除威胁边境居民生命安全的爆炸遗留物，恢复安全土地使用与正常生活，相关排查与销毁工作已延续至2026年10月1日开始的2027财年。", "b": "事件12-30、报道12-30。泰国扫雷行动中心（TMAC）12月30日发布2026年边境排雷年度统计，THAI.NEWS同日汇总报道，并注明原始数据源自The Nation Thailand与Khaosod English当日报道。全年在泰柬边界的素林、武里南、四色菊、乌汶、沙缴、达叻六府共检出并销毁爆炸物3162件，其中杀伤人员地雷2907件，占91.9%；未爆弹药251件，占7.9%；反车辆地雷4件，占约0.1%。排雷行动发生在2025年两轮边境武装冲突之后；2025年12月27日泰柬总边界委员会停火联合声明重申人道排雷与流离失所平民安全返乡承诺，并同意通过联合工作组加快清雷。中心说明，清障旨在消除继续威胁边境社区平民与军警生命的爆炸遗留物、保护生命财产、恢复受影响土地的安全可及性，使当地社区恢复正常生活；探测、起获与销毁任务已进入自2026年10月1日开始的2027财年。通报未列明清除面积、作业次数、各府分布及2026年雷伤伤亡统计，也未披露双边联合工作组的最新进展。对边境安全态势而言，排雷进度关系边境社区安全与流离人员返乡条件的评估。"}, {"a": "item-china_neighbors-3", "t": "越南解除二十五万起欠税出境限制", "e": "Vietnam Lifts Exit Bans on Over 250,000 Tax-Debt Cases via Data Linkage", "s": "中国周边国家动态", "r": 4, "k": ["越南", "出入境管理", "欠税出境限制", "数据互联", "第51号决议", "税务部门", "公民流动"], "src": "腾讯新闻（VietLook越南观察）", "u": "https://news.qq.com/rain/a/20261230A0G22W00", "sum": "事件12-30、报道12-30。越南公安部出入境管理局12月30日在出入境与航空安全行政手续现场对话中通报，随着税务部门与出入境管理系统数据互联，自政府第51号决议12月25日生效以来，已解除逾25万起欠税人员出境暂缓案件，目前仍有逾9万起处于暂缓状态。符合条件者由税务部门审核解禁后，数据自动同步至出入境系统，不必再完全依赖跨部门人工传递与重复核对。决议对不在登记地址经营且欠税本金低于规定门槛的个体户、企业合作社，以及拟永久定居海外或已定居海外的越南公民，阶段性暂缓适用出境限制，政策适用至2028年6月30日。", "b": "事件12-30、报道12-30。12月30日上午，越南公安部出入境管理局举行出入境管理和航空安全行政手续现场对话，副局长阮伯俊少将介绍，该局已与税务部门建立长期协调机制并实现相关系统互联。流程为税务部门依据新政策审核纳税人、解除符合条件的出境暂缓措施并更新数据，出入境管理系统随即自动同步解除对应限制，不再完全依赖跨部门人工传递与重复核对。截至12月30日，已有超过25万起案件完成解禁，仍有超过9万起案件维持暂缓出境。政策依据为越南政府12月25日签署并生效的第51/2026/NQ-CP号决议，其第六条针对特定纳税人暂缓适用出境限制至2028年6月30日：不在登记地址经营、欠税本金低于5000万越南盾的个体经营者；不在登记地址经营、欠税本金低于5亿越南盾的企业与合作社；以及准备永久定居海外或已在海外定居、欠税本金低于5000万越南盾的越南公民。有关金额仅指税款本金，不含滞纳金与罚款。决议另对已在海外定居但仍未清缴税务义务者设置180天特别安排，但已被主管机关认定逃税或税务欺诈者不适用。此次调整并非全面取消欠税出境限制，而是以部门数据联动提高合规人员流动效率，同时保留对高风险欠税情形的管控。"}, {"a": "item-china_neighbors-4", "t": "吉尔吉斯斯坦启用科克赛边防哨所", "e": "Kyrgyzstan Commissions New Kok-Sai Border Outpost in Talas Region", "s": "中国周边国家动态", "r": 4, "k": ["吉尔吉斯斯坦", "边防哨所", "塔拉斯州", "吉哈边界", "吉乌边界", "边境基础设施", "警犬巡逻"], "src": "Akchabar（援引吉尔吉斯斯坦国家边防局）", "u": "https://www.akchabar.kg/en/news/v-talasskoj-oblasti-otkrili-novuyu-pogranichnuyu-zastavu-eqkwbtbajbcgrnye", "sum": "事件12-30、报道12-30。吉尔吉斯斯坦国家边防局12月30日在塔拉斯州艾特马托夫区启用新建的科克赛边防哨所，负责同时守护吉哈、吉乌两段国界。该设施于2025年7月至2026年12月以共和国预算建成，配有营房、食堂、体育馆、小型足球场、浴洗与洗衣综合楼及后勤用房，并设警犬舍与马厩，支持警犬与骑马巡逻。吉方称，该哨所是边境基础设施现代化计划的一部分，2026年边防局所属36处设施开展新建或大修，其中11处建成或翻修投用，2027年计划再完成25处。", "b": "事件12-30、报道12-30。据Akchabar 12月30日16时04分报道，新建科克赛边防哨所于12月30日在塔拉斯州艾特马托夫区正式启用，承担吉尔吉斯斯坦与哈萨克斯坦、吉尔吉斯斯坦与乌兹别克斯坦两段国界的守卫任务。综合体于2025年7月动工、2026年12月竣工，资金来自共和国预算，按遂行作战执勤与人员驻住标准配置工程管线，建有营房、食堂、体育馆、小型足球场、浴洗与洗衣综合楼、后勤用房，以及供军官、准尉及家属使用的宿舍和儿童游乐场。为支撑边防执勤，场内另设警犬舍及带饲料库的马厩，可部署警犬与骑马巡逻。该哨所启用属于吉国边境基础设施现代化计划：2026年边防局所属36处设施开展新建或大修，其中11处建成或翻修投用；2027年计划再完成25处新建或大修。吉方表示，边境基础设施建设旨在提升国界管控效能并改善军人及家属执勤生活条件。"}, {"a": "item-china_neighbors-5", "t": "韩国下调明年外籍劳工引进配额", "e": "South Korea to Bring In 192,000 Foreign Workers in 2027", "s": "中国周边国家动态", "r": 4, "k": ["韩国", "E-9雇佣许可制", "外籍劳工配额", "2027年引进计划", "采石业试点", "就业影响评估"], "src": "Business Korea", "u": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285024", "sum": "事件12-30、报道12-30。据Business Korea 12月30日20时43分报道，韩国政府审定2027年非专业外籍劳工总引进规模约19.2万人，其中雇佣许可制E-9配额由2026年的8万人下调5000人至7.5万人。E-9按行业分配7万人（制造业5万、农畜业1万、渔业7000，另含建筑业与服务业名额）并设5000人弹性调配额度，若2027年出现突发需求激增将考虑追加；季节工E-8为117064人，与2026年的117113人基本持平；船员就业E-10维持23300人。2026年E-9实际签发5.5万份，低于当年配额。雇佣劳动部将于2027年分析外籍用工对本国就业的影响，研究分阶段下调企业现场外籍用工比例上限，并计划自2027年第三轮雇佣许可申请起在石材采掘业试点引入E-9。", "b": "事件12-30、报道12-30。据Business Korea 12月30日20时43分报道，韩国政府公布2027年外国人力引进与运营计划，将明年非专业外籍劳工总引进规模定为约19.2万人。雇佣许可制E-9配额定为7.5万人，较2026年的8万人减少5000人，降幅约6.3%。其中7万人按行业分配，制造业5万、农业和畜牧业1万、渔业7000，另设5000人弹性额度调剂各行业余缺；若2027年出现意外需求激增导致配额不足，政府将考虑追加引进。季节性劳工E-8定为117064人，与2026年的117113人接近；海员就业E-10维持23300人。政府公布2026年实际签发E-9就业许可5.5万份，低于当年配额。制度调整方面，雇佣劳动部将分析2027年外籍雇工对本国就业的影响，并根据现场使用情况研究分阶段缩减企业层面外籍工人聘用上限，计划在2027年上半年提交外籍劳动力政策委员会敲定；采石业将自2027年第三轮就业许可申请起试点引入E-9，适用对象为持有土石采掘许可的非金属矿产采掘企业中的采石作业，并在指定派遣国与职业培训机构后实施。该配额收紧与本土就业保护之间的平衡，将成为韩国明年外籍劳工治理的主要议题。"}, {"a": "item-china_neighbors-6", "t": "韩国整合出入境政务平台强化安保", "e": "Justice Ministry to overhaul immigration websites after data breach", "s": "中国周边国家动态", "r": 4, "k": ["韩国", "出入境政务平台", "个人信息泄露", "HiKorea", "签证门户", "网络安全"], "src": "The Korea Herald", "u": "https://www.koreaherald.com/article/10984632", "sum": "事件12-30、报道12-30。韩国法务部12月30日宣布，将把韩国签证门户、HiKorea外国人居留服务网站与社会统合信息网整合为单一出入境行政平台，作为对近期网络攻击致近40万条个人信息泄露的整改。该三年项目自2027年启动，总投入320亿韩元，其中2027年安排144亿韩元，新平台在设计阶段即把个人信息保护与网络安全置于首位，覆盖申请提交至结果确认全流程。法务部已暂时限制非注册用户访问部分在线信息并加强网络攻击监测，待强化身份核验等安全措施到位后恢复相关服务，同时已通知受影响者并配合个人信息保护委员会与警方调查。", "b": "事件12-30、报道12-30。据韩国先驱报（The Korea Herald）12月30日报道，韩国法务部当日表示，在出入境行政网站遭网络攻击、近40万条个人信息疑似泄露后，将对在线出入境服务进行全面改版。自2027年起，法务部把韩国签证门户、HiKorea外国人居留服务网站与社会统合信息网合并为统一平台，三年项目总投入320亿韩元，其中2027年预算144亿韩元。新平台强调从设计阶段起把数据保护与安全置于首位，使外国人在提交申请、补正材料到查询处理结果的全流程处于统一安全管理之下，减少多站点并行带来的暴露面。在紧急处置方面，法务部已暂时屏蔽非注册用户查询部分在线信息，并加强对网络威胁的监测；待完成强化本人身份核验等安全措施后，暂停的服务将恢复。法务部称已逐一通知受影响者，并配合个人信息保护委员会及警方调查。对在韩外籍劳工、留学生与签证申请人而言，后续签证与居留办理入口将逐步收敛，短期内部分在线查询受限，需留意官方公告并防范冒充出入境部门的钓鱼信息。"}, {"a": "item-global_south-1", "t": "尼日利亚边境社区因难民抵境分化", "e": "Mahamid Arabs Fleeing Niger Raise Tensions Along Nigeria Border", "s": "全球南方国家动态", "r": 5, "k": ["尼日尔", "尼日利亚", "马哈米德阿拉伯人", "边境口岸关闭", "离境令", "跨境贸易", "社区分歧"], "src": "Al Jazeera", "u": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border", "sum": "事件12-30、报道12-30。半岛电视台30日报道，尼日尔当局要求迪法地区马哈米德阿拉伯人在12月底前离境，大批家庭越境进入尼日利亚约贝州，令当地边境社区在安全诉求与跨境亲属生计之间出现分歧。尼日利亚政府12月28日（周一）宣布关闭部分对尼日尔口岸，但强调并非全面封边。盖达姆、尤苏法里、卡纳马与马奇纳等地居民受访时，有人要求增派安保强化管控，也有人指出封锁打断集市贸易与通婚往来；先前临时关闭一处口岸曾使餐饮摊贩当日无法营业。尼日尔当局指控该社群部分成员与乍得湖地区武装组织有关联，马哈米德社群予以否认。", "b": "事件12-30、报道12-30。据半岛电视台12月30日发自尼日利亚东北部约贝州的报道，尼日尔当局以涉嫌与乍得湖地区武装组织有关联为由，要求迪法地区马哈米德阿拉伯社群在12月底前离境；该社群否认指控。随大批家庭进入约贝州，尼日利亚政府在安全通报后于12月28日（周一）宣布关闭与尼日尔的部分边境口岸，并说明此举并非全面封边。报道走访盖达姆、尤苏法里、卡纳马和马奇纳四地边境居民，呈现明显分歧：74岁的盖达姆居民乌马尔·布拉马指出，马哈米德人在指控出现前早已与当地通婚共居，与尼日尔迈内索拉等地往来悠久，政策应顾及这些纽带；52岁的亚·马利·莫莫杜-阿吉亚认为关闭口岸无法解决湖区暴力，呼吁区域政府共同协商；尤苏法里45岁的居民卡亚里·巴巴卡卡则称边境长期疏松，需要增派安全力量。卡纳马居民伊德里斯·亚哈亚回忆，此前一处口岸曾在周二关闭一整天，令餐饮与食品摊贩失去客源；马奇纳居民易卜拉欣·奇罗马担心封锁会波及与尼日尔杜姆朱亚、巴纳里、瓦西里等邻村的往来。也有居民穆罕默德·马加吉支持从严管控，认为限制措施本应在人员入境前宣布。截至报道发布，离境期限迫近，社群归属与口岸安排仍未明朗。"}, {"a": "item-global_south-2", "t": "科威特解除肯尼亚埃博拉旅行限制", "e": "Kuwait Lifts Ebola-Related Travel Restrictions on Kenya", "s": "全球南方国家动态", "r": 5, "k": ["科威特", "肯尼亚", "旅行限制", "埃博拉疫情", "外交照会", "口岸筛查", "强化监测"], "src": "The Star（肯尼亚星报）", "u": "https://www.the-star.co.ke/2026-12-30-duale-kuwaits-move-confirms-kenyas-success-in-containing-ebola", "sum": "事件12-30、报道12-30。肯尼亚卫生部长阿登·杜阿莱12月30日发表声明，宣布科威特已解除因埃博拉疫情对肯尼亚实施的入境旅行限制，肯尼亚公民赴科威特不再需要先在第三国停留21天。科方决定通过12月28日致肯尼亚外交与侨民事务部的外交照会正式通知，此前限制于11月2日宣布实施。肯尼亚已于12月23日宣布本迪布焦型埃博拉疫情结束，但仍进入90天强化监测期并保留口岸筛查；政府表示将继续与其他实施类似旅行限制的国家接触，争取解除限制。", "b": "事件12-30、报道12-30。肯尼亚卫生部长阿登·杜阿莱于12月30日发布声明，欢迎科威特解除针对肯尼亚的埃博拉相关旅行限制。根据科威特政府12月28日致肯尼亚外交与侨民事务部的外交照会，肯尼亚公民即日起可恢复直赴科威特，不必再按11月2日宣布的限制先在无埃博拉国家停留21天。杜阿莱表示，科方决定是在肯尼亚12月23日宣布本迪布焦型埃博拉疫情结束数日后作出，体现国际社会对肯方疫情处置的信心；他称赞卫生人员将感染控制在单一传染链内、未发生社区传播。杜阿莱同时提醒，刚果（金）疫情仍在持续，输入风险未消，肯尼亚已进入90天强化监测期，各入境口岸继续筛查、隔离设施保持待命并调查可疑病例。肯尼亚政府表示，将继续与其他在疫情期间实施类似旅行限制的国家接触，争取解除限制，以恢复正常人员往来。"}, {"a": "item-global_south-3", "t": "肯尼亚法院判定十一名埃塞人非法居留", "e": "Eleven Ethiopian Nationals Convicted of Unlawful Presence in Kenya", "s": "全球南方国家动态", "r": 4, "k": ["肯尼亚", "埃塞俄比亚", "非法居留", "马萨比特法院", "莫亚莱通道", "移民法", "罚款判决"], "src": "The News Booth", "u": "https://www.thenewsbooth.co.ke/article/11-ethiopian-nationals-convicted-for-being-unlawfully-in-kenya", "sum": "报道12-30（定罪结果当日披露，抓捕发生于12-9）。肯尼亚检察机关通报，马萨比特地方法院裁定11名埃塞俄比亚籍人员非法居留罪名成立，每人罚款4万肯尼亚先令，无力缴纳则替代监禁3个月。检方称，这11人于12月9日在马萨比特县贾尔代萨公路检查点被刑事调查局截获，当时乘车辆自莫亚莱驶往内罗毕，未持有有效旅行证件或居留许可，车内另有一名约三岁儿童。裁决由高级首席治安法官克里斯蒂娜·韦凯萨作出，11人均认罪，涉及2011年《肯尼亚公民身份与移民法》第53条。", "b": "报道12-30（定罪结果当日披露，判决日期未单列）。据肯尼亚媒体12月30日报道，肯尼亚公诉机关在马萨比特地方法院取得对11名埃塞俄比亚籍人员的非法居留定罪。检方介绍，刑事调查局官员于12月9日约14时在马萨比特县贾尔代萨的肯尼亚广播公司路障处拦截一辆红色马自达CX-5，车上载有11名埃塞俄比亚公民及一名约三岁儿童，车辆正沿莫亚莱至内罗毕路线行驶。经核查，该批人员未持有效旅行证件或准予在肯居留的移民许可，遂依2011年《肯尼亚公民身份与移民法》第53条第1款第j项及第2款被控。出庭的6名男性与5名女性在高级首席治安法官克里斯蒂娜·韦凯萨面前认罪，法院逐一判处每人4万肯尼亚先令罚款，若未缴纳则改处3个月监禁。由助理公诉主任约瑟夫·姆布鲁古负责的检方表示，该案源于边境走廊稽查。报道同时列出11名被告姓名，未提及后续遣返安排及是否另有蛇头被追诉。"}, {"a": "item-global_south-4", "t": "苏丹年末流离失所与援助缺口公布", "e": "Sudan Ends 2026 as World's Largest Humanitarian Crisis With 33.7 Million in Need", "s": "全球南方国家动态", "r": 5, "k": ["苏丹", "流离失所", "人道危机", "无人机袭击", "粮食短缺", "返乡", "援助资金"], "src": "Al Jazeera", "u": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger", "sum": "事件12-30、报道12-30。半岛电视台12月30日汇总联合国与国际移民组织数据指出，苏丹以3370万人需要人道援助结束2026年，为全球最大人道危机。国际移民组织统计境内流离失所者近870万人，其中约650万人自2023年4月战事爆发后离家，达尔富尔五州占64%；另有约550万人返乡，半数以上返回喀土穆。联合国人权高专办确认1至10月逾2230名平民遇难，其中约73%死于无人机袭击。约1950万人在2至5月面临严重粮食短缺，基本食品篮价格一年上涨288%，仅约1500万人获得至少一种援助。", "b": "事件12-30、报道12-30。半岛电视台12月30日依据联合国、国际移民组织、世界粮食计划署及综合粮食安全阶段分类等机构数据，梳理苏丹2026年战乱与流离失所态势。联合国统计全年有3370万人需要人道援助，成为全球规模最大的人道主义危机；苏丹武装部队与快速支援部队自2023年4月开战已进入第四年，战事今年集中于科尔多凡并蔓延至邻近埃塞俄比亚边境的青尼罗州。国际移民组织数据显示，境内流离失所者近870万人，其中约650万人为2023年4月以后新增，达尔富尔五州容纳64%；与此同时约550万人已返乡，半数以上回到喀土穆州，但青尼罗州流离人数由10月的44.35万增至11月底的55.32万。联合国人权高专办确认1至10月逾2230名平民死亡，无人机袭击造成其中1630余人遇难，占73%。粮食方面，1950万人在2至5月处于严重缺粮，13.5万人达到最高饥饿级别，南达尔富尔两处流离失所营地儿童急性营养不良率分别为38%和30.8%，超过30%的饥荒阈值；世界粮食计划署称截至11月基本食品篮价格同比上涨288%，高粱涨470%。在资金约束下，仅约1500万人获得至少一类援助，返乡与持续流离并存的局面仍难逆转。"}, {"a": "item-global_south-5", "t": "蒙古国宣布自古巴撤回本国公民", "e": "Mongolia to Repatriate Citizens From Cuba After U.S. Strike", "s": "全球南方国家动态", "r": 4, "k": ["蒙古国", "古巴", "撤侨", "侨民保护", "留学生", "跨境撤离", "外交协调"], "src": "新华社（Xinhua）", "u": "https://english.news.cn/20261230/7bbc21294d994f5bafdb3814d2eac06d/c.html", "sum": "事件12-30、报道12-30。新华社12月30日报道，蒙古国总理尼亚姆-奥索尔·乌赫拉尔当日表示，鉴于美国28日（周一）对古巴发动军事打击，蒙方将组织撤离在古巴的本国公民。目前共有21名蒙古国公民在古巴，其中15人为留学生。总理已指示外交部长巴特蒙赫·巴特策策格组织安全、迅速的撤侨与回国安排。报道未披露撤侨交通方式与时间表，相关安排属侨民保护与跨境撤离。", "b": "事件12-30、报道12-30。新华社乌兰巴托12月30日18时50分电，蒙古国总理尼亚姆-奥索尔·乌赫拉尔当天表示，在美国周一（12月28日）对古巴发动军事打击后，蒙古国将撤回滞留古巴的本国公民。乌赫拉尔说明，目前在古巴的蒙古国公民共21人，其中15人为留学生；他已责成外交部长巴特蒙赫·巴特策策格组织安全、迅速的回国安排。报道未披露撤侨交通方式、经停安排与具体时间表，也未说明其他在古外国使团的协同情况。该决定属于侨民保护与紧急人员撤离，涉及本国公民滞留古巴后的跨境转运与回国行程。"}, {"a": "item-global_south-6", "t": "两机构发布西非大西洋航线说明书", "e": "IOM and UNHCR Publish Western African Atlantic Route Factsheet", "s": "全球南方国家动态", "r": 3, "k": ["西非大西洋航线", "国际移民组织", "联合国难民署", "混合流动", "循证响应", "保护数据", "流动监测"], "src": "UNHCR Operational Data Portal（联合国难民署行动数据门户）", "u": "https://data.unhcr.org/en/documents/details/125416", "sum": "事件12-30、报道12-30。联合国难民署行动数据门户12月30日上线国际移民组织与难民署联合编制的《西非大西洋航线情况说明书（2026年1至6月）》。该文件系欧盟资助的「从路线到循证响应：理解混合流动」项目成果，综合政府官方统计、两机构一线行动数据、调查、保护数据与流动监测等资料，用于分析西非大西洋路线上的难民与移民混合流动。页面标注发布日期与上架日期均为12月30日，未披露具体伤亡或抵达数字。", "b": "事件12-30、报道12-30。联合国难民署行动数据门户12月30日发布并上架国际移民组织与联合国难民署共同编制的《西非大西洋航线情况说明书（2026年1至6月）》。该说明书在欧盟资助的「从路线到循证响应：理解混合流动」项目框架下完成，整合官方政府统计、两机构行动数据、调查、保护数据、流动监测及其他补充资料，面向难民与移民混合流动的路线级分析。门户页面标注该文件发布日期与上架日期均为12月30日，语言为英文，并提供PDF全文下载；页面未披露具体死亡、抵达或救助人数，相关量化结论需以报告正文为准。由于统计区间为2026年上半年而发布于年末，该说明书属于国际组织对路线态势的阶段性证据汇总与政策参考文件，并非单日突发新闻事件。"}, {"a": "item-tech-1", "t": "深圳与中国香港统一指纹通关标准", "e": "Shenzhen and Hong Kong, China Align Fingerprint Standards for Authorized Biometric Data Linkage at Huanggang Port", "s": "移民与边境技术", "r": 4, "k": ["生物识别", "指纹标准", "皇岗口岸", "中国香港", "授权同意", "数据联通", "自助通关"], "src": "大湾区之声（云南网转载）", "u": "https://news.yunnan.cn/system/2026/12/30/034236905.shtml", "sum": "事件12-30、报道12-30。12月30日22时26分，大湾区之声经云南网发布报道，披露皇岗口岸自助通关与跨境车辆清关提速背后的技术标准衔接。报道引述中国香港海关皇岗车辆组署理高级督察钟元方介绍，有跨境司机使用车道信息采集一体机，约一分钟即完成全部清关手续。中国香港特区政府保安局局长邓炳强表示，两地已统一指纹等通关技术标准，在获得使用者授权同意后相关资料可实现两地联通，并称希望在新的关口采用这种方式。此前旅客需两地两检，在深圳与中国香港两侧各排一次队、各查验一次并乘坐接驳车，如今自助通关只需排一次队、检查一次证件、核实一次身份即可一次办结两地出入境手续。该案例显示生物识别标准统一与授权同意机制正成为口岸一体化提速的关键支撑。", "b": "事件12-30、报道12-30。这篇12月30日晚间播出的报道以皇岗口岸通关速度切入，回顾了过去两地两检模式下旅客需在深圳与中国香港两侧各排一次队、各查验一次并乘坐接驳车的流程，指出目前旅客自助通关已可排一次队、检查一次证件、核实一次身份，一次性完成两地全部出入境手续。中国香港海关皇岗车辆组署理高级督察钟元方分享了一个跨境司机案例：司机使用车道信息采集一体机约一分钟完成全部清关手续，车闸抬起时反问「这就完成了？」中国香港特区政府保安局局长邓炳强解释，一分钟清关不只是设备更先进，两地已在通关标准方面统一指纹等通关技术标准，在获得使用者授权同意后相关资料可以实现两地联通，他称「这是一个很大的突破」，并表示未来希望在新关口采用同样方式。报道还引述中国香港特区政府运输及物流局局长陈美宝介绍北环线支线连接皇岗口岸、洪水桥规划新建跨境铁路连通深圳前海等交通安排，并述及中国香港首份五年规划与国际调解院论坛等背景。从技术治理角度看，该案例的要点在于跨法域生物特征采集标准的对齐，以及将身份资料联通明确限定在使用者授权同意的前提之下，为跨境身份数据互通提供了合规路径；车道信息采集一体机与一次性身份核验叠加，则把车辆清关压缩至约一分钟。需说明的是，报道同时提及皇岗口岸正式开通，12月30日报道聚焦运行实践与标准细节，并非当日新开通事件。"}, {"a": "item-tech-2", "t": "长春机场海关落地八合一智慧旅检", "e": "Changchun Longjia Airport Customs Deploys Eight-in-One Smart Travel Inspection System", "s": "移民与边境技术", "r": 5, "k": ["智慧旅检", "人脸识别", "先期机检", "风险研判", "无感通关", "大冬会", "海关监管"], "src": "央广网（腾讯新闻官方账号转载）", "u": "https://news.qq.com/rain/a/20261230A0BLGT00", "sum": "事件12-30、报道12-30。央广网12月30日报道（腾讯新闻央广网官方账号14时26分转载），随着长春2027第33届世界大学生冬季运动会进入倒计时，作为赛事官方出入境口岸的长春龙嘉国际机场已完成旅检现场智慧化升级，全面进入通关保障冲刺状态。长春龙嘉机场海关落地进境「双预检」、出境「一次过检」智慧监管体系：进境配置「八合一」智能一体化通道，8秒完成卫生检疫、健康申报、证件识别、人脸录入、手提行李预检、核辐射探测等8项功能；将CT机、X光机嵌入托运行李分拣线实现「先期机检」，并设现场智数中心集中审像、风险研判，形成「中心＋现场」监管模式。出境实施「一机双屏，一次过检」，合规人员无感通关，异常行李精准拦截。旅检二科科长李佳霖、副关长黄建峰分别介绍通关体验与监管定位。", "b": "事件12-30、报道12-30。央广网记者郭明彤12月30日从长春发出报道，指出长春2027第33届世界大学生冬季运动会进入倒计时，长春龙嘉国际机场作为赛事官方出入境口岸已完成旅检现场智慧化升级，海关依托智慧海关建设落地进境「双预检」、出境「一次过检」智慧监管体系。进境端配置「八合一」智能一体化通道，8秒内完成卫生检疫、健康申报、证件识别、人脸录入、手提行李预检、核辐射探测等8项功能；CT机与X光机等大型分拣设备嵌入托运行李分拣线，实现托运行李「先期机检」；现场设立智数中心负责集中审像与风险研判，形成「中心＋现场」监管新模式。出境端实施「一机双屏，一次过检」，海关将业务流程融合至值机、安检等环节，合规人员无感通关，异常行李精准拦截。长春龙嘉机场海关旅检二科科长李佳霖表示，对绝大多数合规旅客而言无需额外停留等候，取到行李即可通行，实现从「排队等候」到「提箱即走」；副关长黄建峰称，智慧旅检是把海关监管环节融入旅客正常通行流程，既履行监管职责又创造便利条件。现场还设置大冬会专用通道和专用窗口，为参赛人员及物资提供优先申报、优先查验、优先放行「一站式」服务，下一步将持续优化流程、深化实战演练。从技术路径看，该体系将8项功能集成于单一通道，把CT机、X光机嵌入托运行李分拣线实现先期机检，由现场智数中心集中审像与风险研判，并以风险研判结果支撑无感放行与精准拦截，是大型国际赛事口岸生物识别与智能审图协同应用的样本。"}, {"a": "item-tech-3", "t": "内蒙古边境无人机赋能智慧管控", "e": "Inner Mongolia Deploys Drones, AGVs and Smart Platforms for Border Control", "s": "移民与边境技术", "r": 5, "k": ["边境监控", "无人机", "热成像", "自动导向车", "智能管控平台", "智慧口岸", "强边固防"], "src": "新华网（内蒙古自治区人民政府网站转载）", "u": "https://www.nmg.gov.cn/zwyw/ymjnmg/202612/t20261230_2997174.html", "sum": "事件12-30、报道12-30。内蒙古自治区人民政府网站12月30日08时47分转载的新华网报道，披露内蒙古以数字化赋能强边固防的科技体系与实战数据。包头市公安局石拐分局「数智卫士」由数字平台、无人机及无人机机场、警车智能车机等终端以及实战知识库、智能体组成，战鹰分队队员苗瀛天介绍，该体系已支撑处置警情900余起，警力投入较应用前减少28%，出警时间从10分钟缩短至3.4分钟。此前雪夜深山救援中，无人机启用热成像回传被困人员坐标，并以探照灯和喊话器指引汇合。锡林郭勒盟西乌珠穆沁旗依托无人机分时段巡航监测车流人流；甘其毛都口岸落地自动导向车跨境无人运输，二连浩特口岸使用无人机开展场站巡查；全区建成边境智能管控平台、实战指挥平台、基础信息平台，构建「空中有监控、地面有巡逻、边境有卡点、群众有参与」的立体化防控体系。", "b": "事件12-30、报道12-30。新华网记者贺书琛12月30日播发的报道指出，内蒙古内接八省区、外邻俄蒙，有4200多公里边境线，约占全国陆地边境线的五分之一，是全国边境管理区面积最大的省区；自治区以数字化赋能提升强边固防科技实力，形成兼顾安全与发展的多元防控体系。报道披露了多项具体应用与指标：包头市石拐区公安干警近日开展雪夜深山救援时，3辆大货车因路面结冰被困、5人滞留山中，无人机升空启用热成像使人体热源显形，坐标第一时间回传至指挥大屏，探照灯照亮下山路线、喊话器指引被困人员与民警汇合。石拐分局「数智卫士」由数字平台、无人机及无人机机场、警车智能车机等终端，以及实战知识库、智能体和配套运行机制构成；战鹰分队队员苗瀛天称该体系已支撑处置警情900余起，警力投入较应用前减少28%，出警时间从10分钟缩短至3.4分钟；报道同时列出2025年以来石拐区刑事、治安发案分别下降41%、66%，连续3年命案「零发生」。在锡林郭勒盟西乌珠穆沁旗，公安机关依托无人机分时段升空巡航、监测车流人流，覆盖警车难以驶入的草原纵深盲区并开展远程劝导；沿边口岸方面，甘其毛都口岸落地自动导向车跨境无人运输，二连浩特口岸使用无人机开展场站巡查。内蒙古已建成边境智能管控平台、实战指挥平台、基础信息平台，推动边境管控从「人海战术」迈向「智慧精兵」。报道客观呈现了空中传感、地面终端与指挥平台联动的技术集成路径及其在救援、巡防、口岸监管中的效能表现。"}, {"a": "item-tech-4", "t": "白云边检智慧服务引入数字人答疑", "e": "Baiyun Border Inspection Upgrades Smart Services with AI Digital Human and Pre-clearance", "s": "移民与边境技术", "r": 4, "k": ["AI数字人", "智慧边检", "前置审理", "分区分类查验", "过境免签", "白云机场", "通关效率"], "src": "广州日报（数字报）", "u": "https://gzdaily.dayoo.com/pc/html/2026-12/30/content_866_919792.htm", "sum": "事件12-30、报道12-30。广州日报12月30日头版报道，披露广州白云机场口岸出入境客流与白云边检站智慧化服务进展。报道称，白云边检站构建「线上智询＋线下导办＋现场速办」全方位服务体系，通过AI数字人答疑、窗口专人解读、入境前置指引等方式讲解免签政策与过境通行举措；联动驻场航司提前掌握相关信息、进行前置审理，实现「数据多跑路、旅客少等待」；试点外籍人员「分区分类查验，专人专岗引导」通关新模式，查验效率比以往提升近三成。今年以来，该站为超100万人次中外旅客提供24小时直接过境免办边检手续便利，同比增长23.2%；白云机场口岸入出境外国人超800万人次，同比增长29.5%。", "b": "事件12-30、报道12-30。广州日报记者张丹羊、通讯员林圣敏与徐旭宇12月30日在头版刊文，报道广州空港口岸客流连续5年保持两位数增长、多项纪录创新高，以及白云边检站以智慧化手段提升通关效率的做法。数据显示，今年以来白云机场口岸入出境外国人超800万人次，同比增长29.5%，占口岸出入境人员总量比重超42%，两项均刷新口岸开通以来纪录；享受系列免签政策的外国人超226万人次，同比增长53%。效能方面，白云边检站为一名印度尼西亚家电采购商提供临时入境许可受理签发与入境边检手续「一次办结」服务，一行人仅用8分钟完成通关；今年以来为超100万人次中外旅客提供24小时直接过境免办边检手续便利，同比增长23.2%。技术举措上，该站立足双航站楼、五跑道联动运行格局，持续迭代智慧边检建设，构建「线上智询＋线下导办＋现场速办」全方位服务体系，通过AI数字人答疑、窗口专人解读、入境前置指引等方式精准讲解免签政策与过境通行；联动驻场航司提前掌握信息、开展前置审理，推动数据前置流转；试点外籍人员「分区分类查验，专人专岗引导」通关新模式，查验效率比以往提升近三成，并持续升级「爱心通、急行通、中转通」与多语种执勤警力配置。报道另提及2027年2月1日起适用海南入境免签政策的外国人可经白云机场中转入出境，该政策系此前公告，仅作背景。整体看，AI数字人承担政策问答分流，前置审理把部分核验前移，分区分类查验按分区分类原则配置通道与专岗，形成线上咨询、数据预审、现场快速放行的闭环。"}, {"a": "item-tech-5", "t": "昆明口岸大数据预警优化通关保障", "e": "Kunming Changshui Port Uses Big Data Forecasting to Optimize Border Clearance", "s": "移民与边境技术", "r": 4, "k": ["大数据研判", "高峰预警", "智能查验设备", "入境卡网填", "过境免签", "口岸数字化", "昆明长水"], "src": "昆明日报（云南网转载）", "u": "https://society.yunnan.cn/system/2026/12/30/034236902.shtml", "sum": "事件12-30、报道12-30。昆明日报12月30日22时03分经云南网发布报道，披露昆明出入境边防检查站依托大数据研判航班动态与客流峰值、建立高峰勤务预警机制的做法。报道显示，该站按航班落地时间动态调配警力、增开查验通道，落实中国公民出入境通关排队不超过30分钟承诺；优化240小时过境免签专用通道，推行外籍旅客业务一站式办理；全面推行入境卡网上填报提前办、掌上办、引导办，并开设英、泰、老、缅多语种服务岗。执勤五队队长李中亚表示，下一步将深化智能查验设备应用、升级国际中转查验流程。报道同时披露，截至12月27日17时36分，昆明长水国际机场今年出入境人员突破400万人次，同比增长约9.86%。", "b": "事件12-30、报道12-30。昆明日报12月30日晚间经云南网发布的报道（记者12月29日从昆明出入境边防检查站获悉），以昆明长水国际机场口岸年度客流突破为背景，重点披露昆明出入境边防检查站的数字化勤务机制。报道援引昆明出入境边防检查站消息称，截至12月27日17时36分，昆明长水国际机场2026年出入境人员突破400万人次，为2020年以来首次突破，同比增长约9.86%，日均出入境人员1.1万人次，累计查验出入境航班3.16万架次，2月22日单日突破1.5万人次为全年客流峰值；出入境外籍人员突破141万人次占总量35%，享受免签政策入境外国人50.8万人次占入境外国人总量71%；1至11月国际中转旅客139.6万人次，其中国际转国际中转旅客增长44.4%。面对客流增长，该站依托大数据研判航班动态和客流峰值，建立高峰勤务预警机制，按航班落地时间动态调配警力、增开查验通道，落实中国公民出入境通关排队不超过30分钟承诺；优化240小时过境免签专用通道，推行外籍旅客业务一站式办理；全面推行入境卡网上填报提前办、掌上办、引导办，开设英、泰、老、缅多语种服务岗，并为老人、孕妇和急难旅客开通绿色通道。执勤五队队长李中亚表示，下一步将深化智能查验设备应用、升级国际中转查验流程。从技术运营角度看，以航班计划与实时客流数据驱动警力排班和通道启闭，把排队时长承诺转化为可调度指标；入境卡网上填报前置采集旅客信息，为现场核验和风险评估提供数据基础；智能查验设备与国际中转流程升级则指向枢纽口岸中转效率的进一步提升。其中400万人次节点发生于12月27日，作为背景数据列示，本期事件口径为12月30日对该数字化勤务机制的披露。"}, {"a": "item-tech-6", "t": "人工智能编程代理改造政府身份系统", "e": "AI Coding Agents Modernize Legacy Government Digital Identity Systems", "s": "移民与边境技术", "r": 4, "k": ["人工智能代理", "数字身份", "生物识别数据", "数据治理", "遗留系统迁移", "隐私保护", "审计追踪"], "src": "Biometric Update", "u": "https://www.biometricupdate.com/202612/ai-coding-agents-take-on-legacy-government-digital-identity-systems", "sum": "事件12-30、报道12-30。北京时间12月30日4时10分（美东时间12月29日15时10分），Biometric Update刊发报道，披露身份技术厂商Idemia民用身份业务使用AWS旗下Kiro编程代理，为美国某州身份系统改造支撑其生物识别功能的遗留影像存储服务，相关系统已投入生产运行。报道引述Idemia民用身份业务人工智能与云服务副总裁Kyle Larson称，此次迁移涉及逾2000万条记录，团队将Java 8应用升级至Java 17并开发校验工具，工具在影响迁移质量前发现两处缺陷；案例研究称功能开发速度较内部试点基线快约69%。报道同时强调敏感数据治理：Idemia禁止将Kiro接入生产账户，通过数据设计、访问策略与人工智能治理三层控制，并保留智能体操作审计与五级停止机制，以防范身份凭证与个人资料进入模型上下文。", "b": "事件12-30、报道12-30。Biometric Update于美东时间12月29日15时10分（北京时间12月30日4时10分）刊发报道，文中引述对Idemia民用身份业务人工智能与云服务副总裁Kyle Larson的采访，披露人工智能编程代理进入人口级政府身份系统改造的具体案例。Idemia使用AWS旗下Kiro编程代理，对支撑美国某州身份系统生物识别功能的遗留州级影像存储服务进行现代化改造，涉及逾2000万条记录，该应用原为Java 8并存在库过时、线程安全弱点、重复代码、潜在安全隐患及对定制SOAP服务的依赖，迁移一度停滞。团队借助代理完成Java 17升级、校验工具开发与既有软件文档化；独立校验工具通过抽样检查迁移结果，在影响迁移质量前发现两处缺陷，Larson估计校验与缺陷识别节省约6个月，Java升级节省约两个月、文档与测试节省两至四周。案例研究报告14个功能与22个工作单元合计节省约37个开发人日，测试覆盖率保持88%，文档指标98.5%，功能完成速度较内部试点基线快约69%；一名开发者约5天完成SOAP到REST的多仓库迁移，一名质量保证工程师约1小时完成涵盖登记、自助终端与后台应用的测试周期，此前需一整天。治理与风险方面，AWS杰出开发布道者Darko Mesaros指出，模型读取的应用架构、认证逻辑、接口规范、测试夹具、配置文件与日志可能包含身份凭证或个人信息；Veracode 2026年生成式人工智能代码安全报告称约44%的人工智能生成代码任务在受控测试中出现可检测安全漏洞，OWASP亦提示仓库文件、议题评论与工具响应中的提示注入威胁。Idemia回应称，生产身份数据不进入开发工具，政策禁止Kiro连接生产账户，通过数据设计、访问策略与人工智能治理三层控制、默认拒绝的网关规则、审计留痕及覆盖单工具至支出额度的五级停止机制实施管控，所有人工智能辅助变更均由工程师审核批准。该案例对承载签证与出入境生物信息的身份基础设施具有合规参考价值。"}, {"a": "item-research-1", "t": "英国永居犯罪记录新规比较研究", "e": "The UK's proposed criminal record requirements for settlement", "s": "移民与边境研究", "r": 5, "k": ["英国永居", "犯罪记录", "定居政策", "轻罪罚金", "国际比较", "移民观察站", "法律确定性"], "src": "牛津大学移民观察站（Migration Observatory）", "u": "https://migrationobservatory.ox.ac.uk/resources/commentaries/the-uks-proposed-criminal-record-requirements-for-settlement/", "sum": "发布12-16。牛津大学移民观察站研究员米赫内亚·库伊布什（Mihnea Cuibus）与本·布林德尔（Ben Brindle）发表评论，分析英国政府2026年11月公布的永居（定居）改革方案拟引入的犯罪记录要求。方案拟将任何犯罪记录列为永居障碍，不仅涵盖原有严重罪行，还扩展至法院判处的罚金、附条件释放和警告；超速、人行道骑行或乱扔垃圾等定额罚款通知若未及时缴纳而诉至法院并转为罚金，也可能触发排除，庭外结案者则不计。作者指出，警方国家计算机数据库显示每年有数万条针对非英国公民的警告与定罪记录，但缺乏按移民身份细分及法院轻罪罚金的数据，无法估算受影响人数；政府亦未明确此类排除是否永久适用。", "b": "发布12-16。该评论源于英国上议院司法与内政委员会的补充书面证据请求，系统梳理拟议新规与现行规则的差异。现行制度下，被判一年及以上监禁或缓刑罚者被永久排除，其他犯罪记录由内政部酌情决定；而新方案似乎取消酌处空间，把法院罚金、附条件释放与警告一并纳入硬性排除范围。作者强调数据缺口：截至2026年6月止的一年，英格兰与威尔士共判处罚金92.36万笔，其中78%为轻微交通违法，但既无国籍与移民身份交叉统计，也无处于永居申请路径上的非公民罚金数据，因此难以量化冲击规模。横向比较方面，研究检视老欧盟十四国、挪威、瑞士、加拿大、澳大利亚、新西兰与美国，未发现另一高收入民主国家对包括法院罚金和附条件警告在内的任何犯罪记录实行无酌处余地的永久永居禁令。多数国家采用有限罪名范围、可豁免条款或延后申请而非永久禁止，例如挪威对部分罚金设六至二十四个月延迟，新西兰对一定刑期以上罪行设强制等待期但允许豁免，加拿大允许五至二十年后申请删除记录，德国、西班牙以个案权衡并设记录失效期，丹麦、荷兰对轻微罚金不作排除，法国、意大利与爱尔兰则依公共秩序作自由裁量。评论认为，新规的严格程度在国际比较中显著偏离常规，其实际影响仍取决于后续实施细则与是否承认记录已失效。"}, {"a": "item-research-2", "t": "边境局社媒监控与数字威权研究", "e": "Digital Surveillance Beyond Borders: How Frontex Exploits Liberal Vulnerabilities in its Social Media Monitoring Operations", "s": "移民与边境研究", "r": 4, "k": ["边境局", "社交媒体监控", "数字监控", "数据保护", "高风险迁移", "非自由主义", "欧盟边境治理"], "src": "Journal of Illiberalism Studies（2026年秋季刊，第6卷第3期）", "u": "https://doi.org/10.53483/acty3639", "sum": "发布12-16。都柏林圣三一学院助理教授莉兹·卡尔霍恩（Liz Calhoun）在《Journal of Illiberalism Studies》2026年秋季刊发表论文，以欧盟边境与海岸警卫局利用社交媒体数据预测「高风险」迁移模式为案例，分析自由民主制度中的数字监控扩张。作者基于多年公开的官方往来文件，梳理边境局与欧洲数据保护监督员围绕第三国公民社媒数据使用的反复交涉，指出社交平台兴起把言论自由与防范国家越权之间的张力转移到极不稳定的平台治理之上，执法机构得以自行解读并调动平台数据以推进自身议程。研究认为，边境局建立的内部化问责机制意在阻断外部监督机构介入，表明其数据议程已非偶发偏差，而是演变为形式上合法合规、实质却带有非自由主义特征的监控体系。", "b": "发布12-16。文章提出一个理解自由民主语境中数字非自由主义实践扩展的分析框架，核心命题是执法机构并非简单绕开法律，而是利用自由制度自身的结构性脆弱点扩大监控权。作者将焦点置于社交媒体与平台治理：平台的内容审核、数据可及性与商业规则高度变动，使言论自由与防止国家权力滥用的传统平衡失去稳固支点，执法部门因而获得更大的解释空间，可将平台上关于第三国公民的公开或半公开信息转化为风险预测素材。实证部分依据已公开的机构文件，重建边境局与欧洲数据保护监督员之间历时数年的往返争辩，涉及以社媒监测识别所谓高风险迁移模式的数据采集与处理。论文的关键观察在于，边境局逐步建立内部化合规与问责安排，把监督逻辑收拢至机构内部，以降低外部数据保护机构的干预能力。作者据此主张，这种内部化机制是判断监控实践性质转变的关键证据：它使本来可能被视作个案越界的数据行动，固化为一种既遵循形式合法性、又弱化外部制衡的常规治理技术。文章为评估欧盟边境数字化与移民风险画像的制度风险提供了法律与治理视角，其结论基于已披露文件的文本分析，并未对具体算法准确率或个案执法后果作量化评估。"}, {"a": "item-research-3", "t": "美墨边境走私旧车黑市治理", "e": "“Chocolate cars”: a lesser-known black market on the Mexico-United States border", "s": "移民与边境研究", "r": 4, "k": ["美墨边境", "旧车走私", "非正式经济", "关税规避", "双边执法", "边境治理", "法治挑战"], "src": "Estudios Fronterizos（第27卷）", "u": "https://doi.org/10.21670/ref.2618196", "sum": "发布12-17。华雷斯城自治大学的托尼·帕扬（Tony Payan）与莱斯大学的罗德里戈·蒙特斯·德·奥卡·阿博莱亚（Rodrigo Montes de Oca Arboleya）、阿方索·奥尔蒂斯·布伦纳（Alfonso Ortiz Brenner）在《Estudios Fronterizos》第27卷发表研究，考察美墨边境被称为「巧克力车」的旧车走私黑市。这类多为车龄较长、常属报废或事故修复状态的车辆，从美国未经合法进口程序、未缴纳关税且未满足监管标准即被运入墨西哥。作者结合市场条件建模、促成走私的官方文件梳理与关键行动者深度访谈，分析这一长期被忽视的非正式经济及其边境治理含义。研究发现，此类车辆扰乱墨西哥合法新旧汽车市场，并与更广泛的经济、政治、环境、犯罪及法治挑战相互交织；治理需同时推进监管改革、双边协作以及针对底层社会经济动因的定向干预。", "b": "发布12-17。研究以批判性视角切入美墨边境一类鲜少进入政策讨论的跨境非法贸易：被称作巧克力车的美国老旧或报废车辆，通过规避海关申报、关税缴纳与技术合规检验进入墨西哥市场。作者采用混合方法，一方面对黑市运行条件进行建模并梳理为贸易提供便利的制度与官方文件，另一方面与链条上的关键行动者开展访谈，以还原市场的组织方式与激励结构。论文指出，这一现象并非单纯的偷逃税问题，而是嵌入两国边境地区长期存在的监管落差、收入差距与执法资源不均之中。大量低价车辆冲击墨西哥正规新车与二手车经销体系，同时带来道路安全、污染物排放与报废车辆处置等环境外部性；走私链条还为更广泛的跨境有组织非法活动提供物流与腐败土壤，削弱边境法治与公众信任。作者认为，单纯依靠查扣难以奏效，有效治理需要美墨双方协调车辆登记与跨境报废信息、统一或衔接检验与关税规则，并针对需求端的经济动因实施定向措施。该研究的价值在于将边境安全讨论从毒品、人口走私等高显著性议题扩展到日常化的货物非法流动，提示边境治理评估应纳入非正式经济对制度公信力的累积侵蚀。"}, {"a": "item-research-4", "t": "黎巴嫩多姆难民返乡障碍研究", "e": "Architectures of Invisibility: Syrian Dom Refugees in North Lebanon and the Uneven Pathways of Post-Assad Return", "s": "移民与边境研究", "r": 4, "k": ["多姆难民", "黎巴嫩", "叙利亚返乡", "无国籍", "族群歧视", "人道援助", "焦点小组"], "src": "The Journal of Race, Ethnicity, and Politics", "u": "https://doi.org/10.1017/rep.2026.10120", "sum": "发布12-23。黎巴嫩美国大学移民研究所的贾斯敏·莉莲·迪亚布（Jasmin Lilian Diab）与阿斯莉·萨班（Asli Saban）在《The Journal of Race, Ethnicity, and Politics》发表研究，考察2024年12月叙利亚政局变动后，黎巴嫩北部叙利亚多姆（Dom）难民对返乡前景的评估。作者于2025年11月至12月在阿卡尔地区开展质性田野调查，包括5场焦点小组、共51名参与者，分析结构性不可见、法律排斥与根深蒂固的歧视如何塑造其日常生存与未来意愿。结果显示，因缺乏民事证件、识字率偏低与族群污名叠加，多姆难民基本被排除在人道援助体系、法律保护框架和正规劳动力市场之外，生计高度不稳定，住房与法律安全感持续恶化；女性承受不成比例的创收与无酬照护负担。研究指出，将叙利亚流离与返乡叙述为均质过程的叙事掩盖了边缘族群的分化处境。", "b": "发布12-23。研究以黎巴嫩北部的叙利亚多姆难民为对象，质疑将叙利亚难民返乡视为统一、可逆过程的政策想象。多姆群体处于族群歧视、无国籍状态、性别化剥削与极端社会经济脆弱性的交叉位置，是黎巴嫩难民格局中最被忽视的社群之一。作者基于2025年11月至12月在阿卡尔开展的质性田野调查，组织5场焦点小组讨论，覆盖51名参与者，考察结构性不可见与法律排除如何影响其生存策略与返乡判断。田野材料显示，缺少民事登记与身份证件、低识字率以及持续的族群污名构成相互强化的障碍，使多姆难民既难以进入人道援助登记与法律保护体系，也难以获得正规就业机会，只能依赖高度不稳定的临时生计；不安全住房与法律地位的不确定性进一步把慢性脆弱状态常态化。性别维度加剧了上述不平等，多姆女性在创收与无酬家庭照护之间承担双重压力，其返乡决策也受到家庭安全与证件可获性的制约。文章据此提出，后阿萨德时期的返乡政策若不以族群与证件障碍为起点，将系统性遗漏最弱势群体，并把形式上的自愿返乡转化为新的排斥过程。作者强调样本限于阿卡尔地区，结论不宜直接外推至黎巴嫩其他区域。"}, {"a": "item-research-5", "t": "印尼边境移民裁量权规范重构", "e": "Reconstructing Indonesia's Immigration Border Law: Discretion, Legal Certainty, and Accountability", "s": "移民与边境研究", "r": 4, "k": ["印尼移民法", "边境检查", "行政裁量", "法律确定性", "问责机制", "口岸执法", "规范法学"], "src": "Journal of Law Theory and Law Enforcement", "u": "https://doi.org/10.56943/jlte.v5si1.1115", "sum": "发布12-24。印度尼西亚移民与惩教理工学院的阿尔林·坦布南（Alrin Tambunan）、科斯莫约·蓬科·阿吉（Koesmoyo Ponco Aji）、德维娜·尤卡·乌塔米（Devina Yuka Utami）与阿宁迪托·里兹基·维拉普特拉（Anindito Rizki Wiraputra）在《Journal of Law Theory and Law Enforcement》发表规范法学研究，分析印尼移民边境检查中的行政裁量权及其法治约束。文章指出，2011年第6号《移民法》（经2023年与2024年法律修订）第8、9、13、16、75条及2013年第31号政府条例（经2023年第40号条例修订）确立了实质边境权力，而2014年第30号法律第22至32条仅规定一般行政裁量原则，两者均未对口岸一线检查给出可操作标准。作者以制定法与概念分析结合定性系统—规范方法，提出四层重构模型，主张在法律中厘清权限边界、明确裁量准则并强化程序保障与问责，以兼顾边境响应效率与法律确定性。", "b": "发布12-24。研究聚焦移民边境管制的法治张力：国家需要维持口岸查验的即时响应能力，但一线裁量若缺乏明确边界，又会侵蚀法律确定性与可问责性。作者指出，既有的边境合法性研究与一般迁移治理文献尚未提供区分印尼口岸检查中受约束权限、事实判断与行政裁量的教义学框架。为此，文章系统检视2011年第6号《移民法》及其2023年、2024年修订，2013年第31号政府条例及其2023年修订，以及2014年第30号法律关于一般行政裁量的条款，确认前者授予实质边境权力、后者提供一般性裁量规范，却都没有针对口岸检查设定操作标准，形成制度空白。在方法上，研究采用规范法学的制定法路径与概念路径，并辅以定性系统—规范分析，构建四层重构模型：首先在移民基本法中明确各类边境权力的法定边界，其次在2013年第31号政府条例中依2014年第30号法律第24条设定明示的裁量准则，再以标准化理由说明与数字化记录要求约束个案决定，最后通过行政、监察专员与司法审查协同机制提升可审查性。作者认为，该模型可在不削弱边境主权与通关效率的前提下，把个案放行与拒绝决定纳入可预期、可复核的法治轨道。文章属规范建言，尚未以口岸实测数据检验模型的可执行性，其价值主要在于为印尼及周边国家移民边境立法修订提供条文层面的参照。"}, {"a": "item-research-6", "t": "希腊庇护治理与难民就业困境", "e": "From Reception to Precarity: How Asylum Governance Shapes Refugee Labour-Market Incorporation in Greece", "s": "移民与边境研究", "r": 4, "k": ["希腊庇护制度", "难民就业", "接待设施", "语言障碍", "证件不确定", "非正规就业", "质性访谈"], "src": "Journal of Immigrant & Refugee Studies（Taylor & Francis）", "u": "https://doi.org/10.1080/15562948.2026.2781241", "sum": "发布12-29。希腊雅典哈罗科皮奥大学地理系的瓦西利基·阿普·卡科西穆（Vasiliki Ap. Kakosimou）在《Journal of Immigrant & Refugee Studies》发表研究，基于2022年2月至2023年6月在希腊四处大陆接待设施开展的79次质性访谈（含52名设施居民、23名工作人员与4名移民与庇护行政部门高级官员），分析庇护治理如何塑造难民融入劳动力市场的过程。文章主张，就业不稳定源自法律身份、接待安排、行政障碍、薄弱的就业中介与有限制度支持之间的相互作用；语言构成通往雇主、信息、服务与社会网络的基础设施。研究发现，指引碎片化、证件不确定、技能认证不足以及获得庇护身份后的骤然过渡，共同制约稳定就业，反而推动非正规就业与继续迁移。作者据此提出，有效融入需要将接待、语言供给与就业支持衔接为协调体系。", "b": "发布12-29。研究以希腊四处难民接待设施为田野点，在2022年2月至2023年6月完成79次质性访谈，覆盖52名设施居民、23名工作人员与4名移民与庇护行政部门高级官员，追踪庇护申请与认定阶段制度安排对难民就业路径的塑形作用。作者挑战将就业困难简单归因于个人技能或语言水平的解释，提出不稳定就业是多重制度接口失灵的复合结果：法律身份的暂时性限制求职范围，接待体系内部指引分散且信息不一致，行政程序造成证件与许可的不确定性，劳动力市场中介缺位，而机构支持强度在正式获得庇护身份后反而骤降，形成所谓认定后的过渡断层。语言在研究中不仅是沟通技能，更被视为接入雇主、劳动力市场信息、公共服务与社会关系的制度性基础设施，其供给不足会放大其他障碍。受访者因难以获得稳定合同与技能认定，往往转向非正规工作，或在跨境流动中继续寻找更有利的庇护与生计条件。文章的政策含义在于，接待、语言培训与就业服务不能彼此割裂，而应形成从安置到长期就业的连续支持链，并特别关注庇护决定作出后的衔接窗口。作者亦提示，单次访谈资料反映特定时期与设施情境，不宜直接外推至希腊全部地区。"}, {"a": "item-research-7", "t": "梅利利亚与兰佩杜萨纪念政治", "e": "The Border Remembers: Civil Society's Commemorative Acts in the Mediterranean Borderlands of Melilla and Lampedusa", "s": "移民与边境研究", "r": 4, "k": ["兰佩杜萨", "梅利利亚", "边境纪念", "公民社会", "边境景观", "安全化", "集体记忆"], "src": "Journal of Borderlands Studies（Taylor & Francis）", "u": "https://doi.org/10.1080/08865655.2026.2777370", "sum": "发布12-18。瑞士纳沙泰尔大学瑞士移民与人口研究论坛的安娜·马里诺（Anna Marino）在《Journal of Borderlands Studies》发表比较研究，分析西地中海与中地中海两处边境地带的公民社会纪念行动：2013年10月3日兰佩杜萨沉船事件纪念与2022年6月24日梅利利亚事件纪念。研究结合两地民族志观察及对公民社会行动者言论行为与符号实践的诉求分析，以边境景观视角考察纪念如何成为叙述和重释边界的实践。文章指出，两类叙事不同程度提供了相对于危机化报道的替代框架：梅利利亚明确质疑危机与安全化框定，指认责任并要求正义；兰佩杜萨侧重维护遇难者尊严、抵抗其被抹除，却在一定程度上延续人道主义话语。两地行动者均试图把移民身份重新嵌入当地边境社会的地方认同。", "b": "发布12-18。研究将纪念仪式视作边境政治的组成部分，而非单纯哀悼活动，比较兰佩杜萨2013年10月3日沉船纪念与梅利利亚2022年6月24日事件纪念两起案例。方法上，作者在两地开展民族志观察，记录仪式中的言论行为、标语与象征实践，并分析公民社会行动者借由这些符号性行动提出的责任归属与正义诉求；理论框架采用边境景观路径，强调边界不仅由管控设施界定，也由叙事与记忆不断重释。比较发现，两地叙事对主流危机化报道的抵抗程度存在差异：梅利利亚的纪念行动明确拒绝将事件简化为突发危机或安全威胁，直接指认制度性责任并要求问责与司法调查；兰佩杜萨的纪念重在赋予遇难者姓名与尊严、反对死亡被统计化抹除，但部分仍沿用把移民定位为受难者的人道主义语汇，较少触及政策责任。尽管策略不同，两地行动者都试图把移民重新写入当地社区的地方身份，使边境社会承认自身与迁移历史的关联。文章据此说明，记忆政治是理解地中海边境治理合法性与社会争议的重要维度，也是观察公民社会如何重塑边境意义的一条路径。"}, {"a": "item-research-8", "t": "气候致女性迁移驱动因素综述", "e": "Drivers of climate-induced female migration: a scoping review of global evidence", "s": "移民与边境研究", "r": 4, "k": ["气候迁移", "性别不平等", "女性迁移", "范围综述", "水资源稀缺", "生计不安全", "治理失灵"], "src": "Humanities and Social Sciences Communications（Nature Portfolio）", "u": "https://doi.org/10.1057/s41599-026-09681-9", "sum": "发布12-30。拉合尔大学拉合尔研究分析研究所的萨普娜·穆姆塔兹（Sapna Mumtaz）与赛义德·拉加布·阿里（Syed Raghab Ali），以及马来西亚苏丹再纳阿比丁大学的哈菲扎·阿纳姆·马苏德（Hafiza Anam Masood）在《Humanities and Social Sciences Communications》发表范围综述，系统梳理2010至2025年关于气候致女性迁移驱动因素的全球证据。研究遵循PRISMA-ScR框架与阿克西与奥马利方法，检索Scopus、Web of Science、Taylor & Francis Online、OpenAlex、Dimensions、PubMed与CORE等数据库，并辅以机构报告与参考文献手工检索，最终纳入16项研究。主题分析识别出六类驱动：环境冲击与退化、生计与经济不安全、水资源与资源稀缺、社会文化与性别角色、安全与心理福祉、制度与治理失灵。作者强调，环境变化极少构成迁移的唯一原因，其影响经由性别不平等、家庭内部权力关系与资源获取差异传导；现有研究多集中于南亚且以质性方法为主，其他区域尚待补充。", "b": "发布12-30。综述针对气候与迁移研究中长期存在的性别盲区，以女性为分析中心，回答环境、社会经济与制度因素如何共同影响气候相关女性迁移。研究按PRISMA-ScR规范与阿克西与奥马利的范围综述流程，覆盖2010至2025年同行评议文献，跨七个数据库检索并补充机构报告与引文追溯，最终纳入16项研究进入综合。主题分析归纳出六条相互交织的驱动路径：极端环境冲击与生态退化、家庭生计与经济不安全、水资源与资源稀缺、社会文化规范与性别角色分工、人身安全及心理福祉考量，以及制度与治理失灵。作者以女性主义政治生态学与交叉性视角解释，环境变化本身很少单独触发迁移，其作用往往通过家庭内部权力结构、资源获取差异与照护责任分配被放大或缓冲，因此同一环境冲击对男女的迁移后果并不对称。综述同时指出证据地理分布明显偏重南亚，研究方法以质性为主，缺乏其他区域与量化比较，未来需扩展跨区域与混合方法研究。该文对把性别维度纳入气候流离风险预测与适应性政策具有方法学参考意义。"}, {"a": "item-research-9", "t": "欧洲国家遣返接收机制效能评估", "e": "Readmission as a Tool for Managing Migration Processes in European Countries", "s": "移民与边境研究", "r": 4, "k": ["遣返接收", "非正规迁移", "欧盟移民法", "第三国协议", "中地中海路线", "人权保障", "比较法"], "src": "Russian Journal of Regional Studies（第34卷第4期）", "u": "https://doi.org/10.15507/2413-1407.26344.732-751", "sum": "发布12-30。俄罗斯科学院非洲研究所的加利娜·M·西多罗娃（Galina M. Sidorova）在《Russian Journal of Regional Studies》第34卷第4期（第732–751页）发表比较法研究，评估遣返接收机制在管理欧洲非正规迁移中的作用与效能。研究以比荷卢三国与意大利的国内立法、双边及欧盟遣返协议，以及国际移民组织、联合国难民署、非洲联盟与欧盟边境与海岸警卫局文件和统计数据为经验基础，采用比较法学、事件分析与交叉引证方法。结果显示，欧盟内部遣返程序比依托第三国协议的遣返更快，后者受法律框架薄弱与行政壁垒制约；截至2025年2月，欧盟非正规越境下降25%至约2.5万例，但中地中海路线上升48%。意大利与比利时案例显示，部分国家拒收本国公民，资金与证件持续短缺，一些由边境局促成的安排亦缺乏正式国际协定地位。作者认为，遣返接收可助力稳定迁移态势，但并非万能工具，须与重返社会融合、签证与贸易激励及人权保障协同。", "b": "发布12-30。文章将遣返接收置于欧洲非正规迁移治理框架中考察，关注其法律效力、执行效率与人权合规之间的张力。经验材料涵盖比荷卢三国与意大利的国内立法、欧盟及双边遣返协议，以及国际移民组织、联合国难民署、非洲联盟与欧盟边境与海岸警卫局的公开文件与统计，方法上综合比较法分析、事件分析与交叉引证。研究发现，欧盟成员国之间的遣返程序依托较成熟的共同规则，执行速度明显快于与第三国签署的接收协议，后者常因条约约束力不足、身份认定争议与行政协作障碍而受阻。统计层面呈现分化态势：截至2025年2月，欧盟非正规越境总量较此前下降约25%至2.5万例左右，但中地中海路线逆势上升48%，说明总量下降并未均匀反映在主要通道上。意大利与比利时案例进一步暴露系统性瓶颈，包括原籍国拒收本国公民、遣返资金与旅行证件短缺，以及部分经边境局推动的安排不具备正式国际协定地位。学界对遣返接收的评价亦存在分歧，一派视其为兼顾人道与效率的工具，另一派强调其对难民保护义务的潜在风险。作者结论是，遣返接收只能作为组合政策的一环，需与重返社会融合支持、签证与贸易激励以及人权监督配套，方能形成可持续治理效果。"}, {"a": "item-research-10", "t": "英国难民仓储基础设施劳工研究", "e": "Becoming Invisible Infrastructure: Refugees, Racialisation and Infrastructural Labour", "s": "移民与边境研究", "r": 4, "k": ["难民就业", "基础设施劳工", "仓储物流", "种族化", "不可见化", "英国移民政策", "劳动权益"], "src": "Antipode（第59卷第1期）", "u": "https://doi.org/10.1111/anti.70266", "sum": "发布12-27。艾丹·莫塞尔森（Aidan Mosselson）在《Antipode》第59卷第1期发表论文，以英国难民在配送中心与仓库的工作经历为素材，论证基础设施劳工具有强化种族化身份与社会分工的本体属性。文章将「不可见化」置于被迫流离者所遭受的种族化去人性化过程之中：在英国，难民被要求通过劳动证明自身存在的正当性，但仓储岗位却使其在城市公共视野中消失，工作时间反社会、作业场所隐蔽，高强度体力消耗同时造成身体损伤。作者认为，难民由此被纳入支撑英国社会秩序的基础设施，成为不可见、可弃置且人格地位始终暂定的劳动力，进而揭示就业融入叙事中被忽略的隐性代价。", "b": "发布12-27。论文从英国难民在配送中心与仓库务工的具体经验出发，提出基础设施劳工并非中性的就业类别，而是带有特定本体属性的社会关系，会调用并固化种族化身份与分工。作者把不可见化界定为被迫流离者遭受种族化去人性的重要机制：在英国政策语境中，难民须以劳动来证明自己值得留在社会，就业因而被塑造为获取社会价值的必经路径；然而当这条路径指向仓储与物流环节时，劳动反而把人推向公共视野之外。受访者多在非正常时段、远离社区视线的场所作业，重复且高强度的体力要求持续损耗身体，使其在支撑城市日常运转的同时被剥夺可见性与社会承认。文章据此指出，难民被整合进英国社会秩序的基础设施层，却以可替代、可耗损、人格地位始终临时的方式存在，就业融入与永久归属之间并不存在自动转化关系。研究把劳动过程、空间遮蔽与身份政治结合起来，为评估难民就业政策提供了超越就业率指标的政治地理学视角，强调应关注岗位质量、职业健康与公共可见性，而非仅以进入劳动力市场视为融入成功。"}];
+  var CUR = document.body.getAttribute('data-date');
+  var q = document.getElementById('q');
+  var qGo = document.getElementById('qGo');
+  var qHist = document.getElementById('qHist');
+  var res = document.getElementById('qResults');
+  var histCache = {}, idxProm = null, PATH = null;
+  // 跨天数据索引候选路径：站点日报页 / 站点首页 / 本地仓库预览
+  var PATHS = [
+    { idx:'../api/index.json', api:'../api/', rep:function(d){ return d + '.html'; } },
+    { idx:'api/index.json', api:'api/', rep:function(d){ return 'reports/' + d + '.html'; } },
+    { idx:'../../site/api/index.json', api:'../../site/api/', rep:function(d){ return '../../reports/' + d + '/migration-intel-daily-' + d + '.html'; } }
+  ];
+  function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function terms(str){ return (str||'').trim().toLowerCase().split(/\s+/).filter(Boolean); }
+  function hayOf(it){ var kk = Array.isArray(it.k) ? it.k.join(' ') : (it.k || ''); return (it.t+' '+it.e+' '+it.s+' '+it.src+' '+it.u+' '+kk+' '+it.sum+' '+it.b).toLowerCase(); }
+  function hit(it, ts){ return ts.every(function(t){ return hayOf(it).indexOf(t) >= 0; }); }
+  function hi(s, ts){
+    var out = esc(s);
+    ts.forEach(function(t){
+      if (!t) return;
+      var re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      out = out.replace(re, '<mark>$1</mark>');
+    });
+    return out;
+  }
+  function getIndex(){
+    if (idxProm) return idxProm;
+    idxProm = new Promise(function(resolve){
+      var i = 0;
+      function tryNext(){
+        if (i >= PATHS.length) return resolve(null);
+        var p = PATHS[i++];
+        fetch(p.idx).then(function(r){ if (!r.ok) throw 0; return r.json(); })
+          .then(function(j){ PATH = p; resolve(j); })
+          .catch(tryNext);
+      }
+      tryNext();
+    });
+    return idxProm;
+  }
+  function todayHtml(ts){
+    var hits = TODAY.filter(function(it){ return hit(it, ts); });
+    return '<h4>今日（' + esc(CUR) + '）· ' + hits.length + ' 条</h4>' +
+      (hits.map(function(it){
+        return '<div class="qr"><a href="#' + it.a + '">' + hi(it.t, ts) + '</a>' +
+          '<div class="qr-meta"><span>' + '★★★★★☆☆☆☆☆'.slice(5 - Math.min(5, Math.max(1, it.r|0)), 10) + '</span>' +
+          '<span>' + esc(it.s) + '</span><span>来源：' + esc(it.src) + '</span>' +
+          '<a href="' + esc(it.u) + '" target="_blank" rel="noopener">原文 ↗</a></div></div>';
+      }).join('') || '<div class="qr" style="color:#5a647c">今日无匹配</div>');
+  }
+  function render(){
+    var ts = terms(q.value);
+    if (!ts.length){ res.style.display = 'none'; res.innerHTML = ''; return; }
+    var histHint = qHist.checked
+      ? '<div class="qhint">💡 按回车或点击「检索」，在全部历史日期中继续查找…</div>'
+      : '<div class="qhint">未启用历史日期检索</div>';
+    res.innerHTML = todayHtml(ts) + '<div id="qHistBox">' + histHint + '</div>';
+    res.style.display = 'block';
+  }
+  function histItemHtml(it, ts, repUrl){
+    return '<div class="qr"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + hi(it.title_zh, ts) + '</a>' +
+      '<div class="qr-meta"><span>' + '★★★★★☆☆☆☆☆'.slice(5 - Math.min(5, Math.max(1, it.rating|0 || 3)), 10) + '</span>' +
+      '<span>' + esc(it.section_name || '') + '</span><span>来源：' + esc(it.source || '') + '</span>' +
+      '<a href="' + repUrl + '">当日日报 →</a></div></div>';
+  }
+  function searchHist(){
+    var ts = terms(q.value);
+    if (!ts.length || !qHist.checked) return;
+    var box = document.getElementById('qHistBox');
+    if (!box) return;
+    box.innerHTML = '<div class="qhint">⏳ 正在打开历史数据索引…</div>';
+    getIndex().then(function(idx){
+      if (!idx){ box.innerHTML = '<div class="qhint">⚠️ 当前环境读取不到历史数据索引（file:// 本地直开不支持跨天检索，请通过站点在线访问：https://ljixin415-moker.github.io/ ）。</div>'; return; }
+      var dates = (idx.dates || []).map(function(x){ return x.date; }).filter(function(d){ return d !== CUR; });
+      var done = 0, i = 0, total = dates.length, conc = 4;
+      function worker(){
+        if (i >= dates.length){ finish(); return; }
+        var d = dates[i++];
+        fetch(PATH.api + d + '.json').then(function(r){ return r.json(); }).then(function(j){
+          var items = [];
+          (j.sections || []).forEach(function(s){
+            (s.items || []).forEach(function(it){ it.section_name = s.section_name; items.push(it); });
+          });
+          histCache[d] = items;
+        }).catch(function(){ histCache[d] = []; }).then(function(){
+          done++;
+          var b = document.getElementById('qHistBox');
+          if (b) b.innerHTML = '<div class="qhint">⏳ 正在检索历史 ' + done + '/' + total + ' 期…</div>';
+          worker();
+        });
+      }
+      for (var w = 0; w < conc && w < total; w++) worker();
+      function finish(){
+        var html2 = '', n = 0;
+        (idx.dates || []).forEach(function(x){
+          var d = x.date;
+          if (d === CUR) return;
+          var items = histCache[d] || [];
+          var hits = items.filter(function(it){
+            return hit({ t:it.title_zh, e:it.title_en, s:it.section_name || '', src:it.source || '', u:it.url || '', k:it.keywords || [], sum:it.summary || '', b:it.brief || '' }, ts);
+          });
+          if (hits.length){
+            n += hits.length;
+            html2 += '<h4 style="margin-top:12px">📅 ' + d + ' · ' + hits.length + ' 条<a class="qr-link" href="' + PATH.rep(d) + '">当日日报 →</a></h4>' +
+              hits.map(function(it){ return histItemHtml(it, ts, PATH.rep(d)); }).join('');
+          }
+        });
+        var b = document.getElementById('qHistBox');
+        if (b) b.innerHTML = '<h4>历史日期 · ' + n + ' 条（共检索 ' + total + ' 期）</h4>' +
+          (html2 || '<div class="qr" style="color:#5a647c">历史日期无匹配</div>');
+      }
+    });
+  }
+  var deb = null;
+  q.addEventListener('input', function(){ clearTimeout(deb); deb = setTimeout(render, 200); });
+  qGo.addEventListener('click', function(){ render(); searchHist(); });
+  q.addEventListener('keydown', function(e){ if (e.key === 'Enter'){ render(); searchHist(); } });
+  qHist.addEventListener('change', function(){
+    if (!qHist.checked){ var b = document.getElementById('qHistBox'); if (b) b.innerHTML = '<div class="qhint">未启用历史日期检索</div>'; }
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('../sw.js').then(reg => {
+      reg.update();                          // 每次打开主动检查新版本
+      setInterval(() => reg.update(), 3600*1000); // 常驻页面每小时检查
+    }).catch(()=>{});
+  });
+}
+let deferredPrompt = null;
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  const btn = document.getElementById('pwa-install-btn');
+  if (btn) {
+    btn.style.display = 'inline-block';
+    btn.onclick = async () => {
+      deferredPrompt.prompt();
+      await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      btn.style.display = 'none';
+    };
+  }
+});
+</script>
+</body>
+</html>
